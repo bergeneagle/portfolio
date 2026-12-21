@@ -3112,7 +3112,7 @@ window.PEOPLE=[
 "His gravestone remembers him as a man of integrity, God-fearing and modest, loved by all and content with his lot, and a faithful shepherd to his congregation",
 "“Beloved husband, father and grandfather”",
 "As a boy in Budapest in 1944 he was in a Red Cross children’s home and the ghetto, and survived with his mother; in 1945, at about 13, he brought her food in jail and found the lawyer who freed her (Ethel’s testimony)",
-"Married; his wife is named in Ethel’s testimony"
+"Married Barbara (confirmed by the family; also named in Ethel’s testimony)"
 ],
 "stories": [],
 "recs": [
@@ -3125,7 +3125,7 @@ window.PEOPLE=[
 "placeholder": false,
 "bio": [
 "Rabbi Yehuda David Farkas, son of Rav Moshe, was born in Czechoslovakia on 14 January 1932, the eldest child of Moses (Moshe) and Ethel Farkas. He lived through the war in Budapest with his mother. A red-haired boy who could not pass as Hungarian, he was in a Red Cross children’s home and then the ghetto, and after liberation, at about 13, he brought his jailed mother food and found the lawyer who freed her. The family reached America on 14 January 1949: in the 1950 census he was “Dave,” 18, living in Chicago with his parents and his three younger siblings.",
-"He became a rabbi, and his gravestone remembers him as a faithful shepherd of his Young Israel congregation, a man of integrity, God-fearing and modest, loved by all and content with his lot. He married and had three daughters. He died on 3 Iyar 5755 (3 May 1995) and is buried at Waldheim Cemetery in Forest Park, Illinois."
+"He became a rabbi, and his gravestone remembers him as a faithful shepherd of his Young Israel congregation, a man of integrity, God-fearing and modest, loved by all and content with his lot. He married Barbara and had three daughters. He died on 3 Iyar 5755 (3 May 1995) and is buried at Waldheim Cemetery in Forest Park, Illinois."
 ],
 "tl": [
 [
@@ -3220,7 +3220,7 @@ window.PEOPLE=[
 ],
 [
 "America",
-"Moses would not work on Shabbat and bought a job at Swift & Company; they ran a nursing home, married their children, and retired to Miami Beach, where Moses died in about 1994."
+"Moses would not work on Shabbat and bought a job at Swift & Company; they ran a nursing home, married their children (David to Barbara), and retired to Miami Beach, where Moses died in about 1994."
 ]
 ],
 "note": "Taken from an automatic transcript of the video. Names and places are spelled as heard and some dates are uncertain."
@@ -3906,27 +3906,36 @@ window.PEOPLE=[
 },
 {
 "id": "barbara-farkas",
-"name": "Living relative",
+"name": "Barbara Farkas",
 "names": [
-"Living relative"
+"Barbara Farkas"
 ],
 "alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
-"ev": {},
+"ev": {
+"DEAT": {
+"date": "",
+"place": ""
+}
+},
 "marr": null,
-"note": "",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
 "geni": [],
 "parents": [],
 "facts": [
-"Details of living family members are kept private."
+"Wife of Rabbi David Farkas (confirmed by the family)",
+"Mother of three daughters; Ezra’s maternal grandmother",
+"Shown with David at her sister-in-law’s 1968 wedding in Chicago, in a photo in Ethel’s 1995 testimony",
+"Maiden name not known; the testimony does not give it",
+"Deceased (confirmed by the family); the date is not yet recorded"
 ],
 "stories": [],
 "recs": [],
-"photos": [],
-"placeholder": true,
-"living": true
+"bio": [
+"Barbara Farkas was the wife of Rabbi David Farkas and the mother of three daughters and Ezra’s maternal grandmother. Ethel’s 1995 testimony shows her with David in a photo from her sister-in-law’s wedding in Chicago in 1968. Her maiden name is not yet known."
+]
 },
 {
 "id": "bruckner-father",
