@@ -4011,8 +4011,15 @@ window.PEOPLE=[
 "recs": [
 {
 "img": "census1950-omens",
-"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11), at 1240 S. Lawndale Ave",
 "src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+},
+{
+"img": "census1950-omens-page",
+"title": "1950 census, Chicago, E.D. 103-2319, sheet 74: the full page (the Omens family are on lines 19–21)",
+"src": "1950 U.S. census (NARA, via FamilySearch)",
 "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
 "yr": "1950"
 }
@@ -6044,25 +6051,33 @@ window.PEOPLE=[
 "facts": [
 "Father of Barbara Jo Anne Farkas, née Omens; Barbara was his only child",
 "Born 10 April 1901 in Chicago (his WWII draft card, which he signed “Lew Omens”)",
-"Registered for the draft on 16 February 1942 (the “old man’s draft”), naming his wife Esther as his contact; he then worked for Sears, Roebuck & Co. at Homan and Arthington, its headquarters on Chicago’s West Side",
+"Registered for the draft on 16 February 1942 (the “old man’s draft”), giving his home as 1240 S. Lawndale Ave and naming his wife Esther as his contact; he then worked for Sears, Roebuck & Co. at Homan and Arthington, its headquarters on Chicago’s West Side",
 "Blue eyes, brown hair, light complexion (draft card)",
 "The card gives his age as 41, though the birth date makes him 40; the 1950 census age is written over and reads 42 or 49. The draft card’s date of birth is used here",
 "In the 1950 census, “Lou Omens”, head of household in Chicago; he and Esther were both proprietors of a ladies’ wear shop",
-"His parents were both born in the United States (1950 census sample line); finished 8th grade"
+"His parents were both born in the United States (1950 census sample line); finished 8th grade",
+"In 1942 and 1950 the family lived at 1240 S. Lawndale Avenue, Chicago (draft card and census)"
 ],
 "stories": [],
 "recs": [
 {
 "img": "draft-lew-omens",
-"title": "Lew Omens’s World War II draft registration card, 16 February 1942 (home address and phone blanked)",
+"title": "Lew Omens’s World War II draft registration card, 16 February 1942",
 "src": "U.S. WWII draft registration cards, 1942 (NARA, via FamilySearch)",
 "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R",
 "yr": "1942"
 },
 {
 "img": "census1950-omens",
-"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11), at 1240 S. Lawndale Ave",
 "src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+},
+{
+"img": "census1950-omens-page",
+"title": "1950 census, Chicago, E.D. 103-2319, sheet 74: the full page (the Omens family are on lines 19–21)",
+"src": "1950 U.S. census (NARA, via FamilySearch)",
 "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
 "yr": "1950"
 }
@@ -6102,8 +6117,15 @@ window.PEOPLE=[
 "recs": [
 {
 "img": "census1950-omens",
-"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11), at 1240 S. Lawndale Ave",
 "src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+},
+{
+"img": "census1950-omens-page",
+"title": "1950 census, Chicago, E.D. 103-2319, sheet 74: the full page (the Omens family are on lines 19–21)",
+"src": "1950 U.S. census (NARA, via FamilySearch)",
 "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
 "yr": "1950"
 }
