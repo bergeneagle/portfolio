@@ -4758,13 +4758,24 @@ window.PEOPLE=[
 "Disciple of the Ksav Sofer and the Maharam Schick",
 "Author of Lev HaIvri, on the will of the Chasam Sofer, and of the responsa She’elos u’Teshuvos Akiva Yosef",
 "Emigrated to the Land of Israel and became a well-known figure of the Old Yishuv in Jerusalem",
-"Printed his father Yechiel’s piyutim in Shimru Mishpat, and wrote of his mother Gitel’s death in his responsa"
+"Printed his father Yechiel’s piyutim in Shimru Mishpat, and wrote of his mother Gitel’s death in his responsa",
+"A family photograph shows him blowing the shofar on a balcony in Jerusalem (identified by Ezra Weinberger)"
 ],
 "stories": [],
 "recs": [],
 "bio": [
 "Rabbi Akiva Yosef Schlesinger (1838–1922) was a son of Rabbi Yechiel Schlesinger and Gitel Schwartz, and so a brother of Ezra’s 2× great-grandfather Ya’akov Shmuel. A disciple of the Ksav Sofer and the Maharam Schick in Pressburg, he wrote Lev HaIvri, a commentary on the will of the Chasam Sofer. He settled in Jerusalem, where he became a noted and often controversial voice of the Old Yishuv, and died there in 1922."
 ],
-"sibling": true
+"sibling": true,
+"photo": "img/g/av-akiva-yosef-schlesinger.jpg",
+"photos": [
+{
+"img": "g/akiva-yosef-schlesinger-0",
+"url": "",
+"i": 0,
+"title": "Rabbi Akiva Yosef Schlesinger blowing the shofar on a balcony in Jerusalem (family photo)",
+"src": "Family photo, shared by Ezra Weinberger"
+}
+]
 }
 ];

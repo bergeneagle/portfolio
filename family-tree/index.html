@@ -367,7 +367,7 @@ circle.tdot{stroke:#fff;filter:drop-shadow(0 1px 3px #0006)}
   <h1>The Weinberger family tree</h1>
   <p>Eight generations of the family, from Rabbi Moshe Weinberger (born 1776) to the present day, across Pressburg, Serdahely, Deutschkreutz, Vienna and Philadelphia. Drag to explore, click anyone to open their photos, records and stories, or switch to the map to follow their journeys.</p>
  </div>
- <nav class="tabs" aria-label="View"><button id="t-tree" aria-pressed="true">Tree</button><button id="t-people" aria-pressed="false">People</button><button id="t-time" aria-pressed="false">Timeline</button><button id="t-docs" aria-pressed="false">Docs<span class="lg">uments</span></button><button id="t-map" aria-pressed="false">Map</button><button id="t-ask" aria-pressed="false">Ask</button></nav>
+ <nav class="tabs" aria-label="View"><button id="t-tree" aria-pressed="true">Tree</button><button id="t-people" aria-pressed="false">People</button><button id="t-time" aria-pressed="false">Timeline</button><button id="t-docs" aria-pressed="false">Doc<span class="lg">ument</span>s</button><button id="t-map" aria-pressed="false">Map</button><button id="t-ask" aria-pressed="false">Ask</button></nav>
  <form class="find" id="find"><input id="q" list="names" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><datalist id="names"></datalist></form>
 </header>
 <main>
@@ -496,7 +496,7 @@ const open=(id,fromHash)=>{const p=by[id];if(!p)return;
  const child=Object.keys(by).find(c=>by[c].parents.includes(id)&&!by[c].sibling);
  const sibs=p.parents.length?P.filter(q=>q.id!==id&&q.parents[0]===p.parents[0]&&p.parents[0]):[];
  const spouse=child?by[child].parents.find(x=>x!==id):null;
- gallery=[...(p.photos||[]).map(x=>({img:x.img,title:x.title,src:"From the family’s Geni profile",url:x.url})),...p.recs];
+ gallery=[...(p.photos||[]).map(x=>({img:x.img,title:x.title,src:x.src||"From the family’s Geni profile",url:x.url})),...p.recs];
  const alt=p.alt.filter(n=>!(he(n)&&/[a-z]/i.test(n))),heb=alt.filter(he),lat=[...alt.filter(n=>!he(n)),...p.nick.filter(n=>!he(n))],hebn=[...heb,...p.nick.filter(he)];
  const ev=[['Born',p.ev.BIRT],['Married',p.marr],['Died',p.ev.DEAT],['Buried',p.ev.BURI]].filter(([,e])=>e&&(e.date||e.place));
  const pp=v=>`${esc(fd(v.date))}${v.date&&v.place?'<br>':''}<span class="hint">${esc(v.place)}</span>`;
@@ -685,7 +685,7 @@ const ftl=()=>{const el=$('timeline');
 // full profile
 const profile=id=>{const p=by[id];if(!p)return;view('profile');
  const R=rels(id),{heb,lat}=nameSets(p),k=ORDER.indexOf(id),prev=ORDER[(k-1+ORDER.length)%ORDER.length],next=ORDER[(k+1)%ORDER.length];
- gallery=[...(p.photos||[]).map(x=>({img:x.img,title:x.title,src:"From the family’s Geni profile",url:x.url})),...p.recs];
+ gallery=[...(p.photos||[]).map(x=>({img:x.img,title:x.title,src:x.src||"From the family’s Geni profile",url:x.url})),...p.recs];
  const ev=[['Born',p.ev.BIRT],['Married',p.marr],['Died',p.ev.DEAT],['Buried',p.ev.BURI]].filter(([,e])=>e&&(e.date||e.place));
  const pp=v=>`${esc(fd(v.date))}${v.date&&v.place?'<br>':''}<span class="hint">${esc(v.place)}</span>`;
  const tl=timeline(p),pl=placesOf(id),js=(window.JOURNEYS||[]).filter(j=>j.who===id||(id==='breindel-bruckner'&&j.id==='sara'));
