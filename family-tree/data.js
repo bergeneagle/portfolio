@@ -518,7 +518,10 @@ window.PEOPLE=[
 "marr": null,
 "note": "",
 "geni": [],
-"parents": [],
+"parents": [
+"max-hacker",
+"laura-hacker"
+],
 "name": "Sara Hacker",
 "alt": [
 "Sarah Brückner, née Hacker"
@@ -612,7 +615,8 @@ window.PEOPLE=[
 "Reached Philadelphia with daughter Gertrude in late November 1940, travelling from Vienna via Russia, China and Japan; she was at the family reunion but chose not to be photographed",
 "Sailed with Gertrud from Yokohama to Seattle on the NYK liner Hikawa Maru in 1940 (confirmed by the family)",
 "Her maiden name, Hacker, is confirmed by her Vienna emigration file (IKG processing sheet: “Sarah Brückner born Hacker”); her parents are not named in any record found so far",
-"Possible relatives, not yet confirmed: Hacker owners from Deutschkreutz in the 1938 Aryanization index were Anna, Wilhelm, Alexander, Emil, Ignaz, Julia, Laura, Rosalia, Koloman and Rosa Hacker (Sara named a son Alexander)"
+"Possible relatives, not yet confirmed: Hacker owners from Deutschkreutz in the 1938 Aryanization index were Anna, Wilhelm, Alexander, Emil, Ignaz, Julia, Laura, Rosalia, Koloman and Rosa Hacker (Sara named a son Alexander)",
+"Probably a daughter of Max (Mordechai) Hacker and Laura, née Pfalzer, of Deutschkreutz (not yet confirmed)"
 ],
 "photos": [],
 "bio": [
@@ -3097,7 +3101,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Find a Grave memorial:\nhttps://www.findagrave.com/memorial/185831023/david-farkas",
+"note": "Find a Grave memorial:\nhttps://www.findagrave.com/memorial/185831023/david-farkas\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )",
 "geni": [],
 "parents": [
 "moshe-farkas",
@@ -3112,7 +3116,9 @@ window.PEOPLE=[
 "His gravestone remembers him as a man of integrity, God-fearing and modest, loved by all and content with his lot, and a faithful shepherd to his congregation",
 "“Beloved husband, father and grandfather”",
 "As a boy in Budapest in 1944 he was in a Red Cross children’s home and the ghetto, and survived with his mother; in 1945, at about 13, he brought her food in jail and found the lawyer who freed her (Ethel’s testimony)",
-"Married Barbara (confirmed by the family; also named in Ethel’s testimony)"
+"Married Barbara (confirmed by the family; also named in Ethel’s testimony)",
+"His death notice (Chicago Tribune, 4 May 1995) calls him the beloved husband of Barbara, née Omens, the devoted son of Ethel and the late Moses, a loving father of three daughters and a fond grandfather of five",
+"Funeral at the Weinstein Brothers Devon Chapel, Chicago; buried in the B’nai Abraham Zion section of Jewish Waldheim"
 ],
 "stories": [],
 "recs": [
@@ -3153,7 +3159,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "USC Shoah Foundation Visual History Archive, testimony 1469:\nhttps://vha.usc.edu/testimony/1469\n\nCatalog record at the U.S. Holocaust Memorial Museum:\nhttps://collections.ushmm.org/search/catalog/vha1469\n\nVideo of the testimony on YouTube: https://youtu.be/tTTx9xdDhqo",
+"note": "USC Shoah Foundation Visual History Archive, testimony 1469:\nhttps://vha.usc.edu/testimony/1469\n\nCatalog record at the U.S. Holocaust Memorial Museum:\nhttps://collections.ushmm.org/search/catalog/vha1469\n\nVideo of the testimony on YouTube: https://youtu.be/tTTx9xdDhqo\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )",
 "geni": [],
 "parents": [
 "yasovich-father"
@@ -3169,7 +3175,8 @@ window.PEOPLE=[
 "Arrived in America with her family on 14 January 1949; five weeks in New York, then Chicago",
 "With Moses ran a nursing home in Chicago; moved to Miami Beach, Florida, in the late 1960s",
 "Gave a 1 hour 49 minute video testimony to the USC Shoah Foundation in Miami Beach on 13 March 1995",
-"Wife of Moses Farkas; age 42 in the 1950 Chicago census, which agrees with her 1908 birth year"
+"Wife of Moses Farkas; age 42 in the 1950 Chicago census, which agrees with her 1908 birth year",
+"Living in 1995, when her son David’s death notice called him the “devoted son of Ethel and the late Moses”"
 ],
 "stories": [],
 "recs": [
@@ -3247,7 +3254,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "",
+"note": "Source: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )",
 "geni": [],
 "parents": [
 "lazar-farkas",
@@ -3264,7 +3271,8 @@ window.PEOPLE=[
 "Recorded as Moses Farkus, head of household, age 42, in the 1950 Chicago census; a stamper at a meat-packing plant (Swift & Company, according to Ethel)",
 "In 1950 the household was Moses (42), Ethel (42), Dave (18) and three younger children, all born in “Bohemia” (Czechoslovakia) and none yet naturalized",
 "Never worked on Shabbat",
-"Died in Miami Beach in about 1994; Ethel says he was about 80, though the census suggests he was born about 1908"
+"Died in Miami Beach in about 1994; Ethel says he was about 80, though the census suggests he was born about 1908",
+"Had died by May 1995 (“the late Moses” in his son David’s death notice)"
 ],
 "stories": [],
 "recs": [],
@@ -3700,34 +3708,58 @@ window.PEOPLE=[
 },
 {
 "id": "lazar-farkas",
-"name": "Lazar Farkas",
+"name": "Lazar (Eliezer) Farkas",
 "names": [
-"Lazar Farkas"
+"Lazar Farkas",
+"Eliezer Farkas"
 ],
 "alt": [],
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "ABT 1874",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).",
 "geni": [],
-"parents": [],
+"parents": [
+"rachel-farkas"
+],
 "facts": [
 "Father of Moses Farkas; lived in Khust, where he and his wife had a small house and shop",
-"Shown with his wife and a son in a 1925 photo in Ethel’s testimony"
+"Shown with his wife and a son in a 1925 photo in Ethel’s testimony",
+"Hebrew name Eliezer; born in Khust about 1874, the son of Rachel",
+"Murdered at Auschwitz in 1944, with his wife Esther (Yad Vashem)",
+"Remembered at Yad Vashem in 1980 by his granddaughter Rochelle Phillips of Chicago, daughter of his daughter Berta",
+"A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "yv-eliezer-farkas",
+"title": "Page of Testimony for Eliezer (Lazar) Farkas of Khust, filed in 1980 by his granddaughter Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 1034936",
+"url": "https://collections.yadvashem.org/en/names/1034936"
+}
+],
 "bio": [
-"Lazar Farkas was the father of Moses Farkas. He and his wife Esther lived in Khust, in Subcarpathia, in a small, poor house with a little shop, and in 1938 they took in Moses, Ethel and David when they fled antisemitism. A 1925 photo of Lazar, his wife and one of their sons was shown in Ethel’s 1995 testimony."
+"Lazar (Eliezer) Farkas was born in Khust in about 1874, the son of Rachel. He and his wife Esther, née Rosenberg, lived there in a small, poor house with a little shop, and in 1938 they took in their son Moses, Ethel and young David when they fled antisemitism. A 1925 photo of Lazar, his wife and one of their sons was shown in Ethel’s 1995 testimony. In 1944 Lazar and Esther were deported from Khust to Auschwitz and murdered. Their granddaughter Rochelle Phillips, a daughter of their daughter Berta, filed Pages of Testimony for them in Chicago in 1980."
 ]
 },
 {
 "id": "esther-rosenberg",
-"name": "Esther Farkas",
+"name": "Esther Farkas (née Rosenberg)",
 "names": [
-"Esther Farkas"
+"Esther Farkas",
+"Esther Rosenberg"
 ],
 "alt": [
 "née Rosenberg"
@@ -3735,26 +3767,48 @@ window.PEOPLE=[
 "nick": [],
 "sex": "F",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "ABT 1878",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1020145 (Esther Farkas, born Chust 1878, mother Gitel Rosenberg, husband Eliezer, murdered at Auschwitz 1944), and https://collections.yadvashem.org/en/names/743352 (her daughter Berta, whose mother is given as “Esther Rosenberg Farkas”).",
 "geni": [],
-"parents": [],
+"parents": [
+"gitel-rosenberg"
+],
 "facts": [
 "Mother of Moses Farkas; maiden name Rosenberg",
-"Lived in Khust; cared for her grandchildren the two children when Ethel went to Budapest in 1943"
+"Lived in Khust; cared for her grandchildren the two children when Ethel went to Budapest in 1943",
+"Born in Khust about 1878; her mother was Gitel Rosenberg",
+"Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "yv-esther-farkas",
+"title": "Page of Testimony for Esther Farkas of Khust, filed in 1980 by her granddaughter Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 1020145",
+"url": "https://collections.yadvashem.org/en/names/1020145"
+}
+],
 "bio": [
-"Esther Farkas, née Rosenberg, was the wife of Lazar Farkas and mother of Moses. In Khust she gave her son’s family a room next to the family shop, and in 1943 she offered to look after her grandchildren the two children so that Ethel could go to Budapest with Moses."
+"Esther Farkas, née Rosenberg, was born in Khust in about 1878, the daughter of Gitel Rosenberg. She married Lazar (Eliezer) Farkas and was the mother of Moses and Berta, among others. In Khust she gave her son’s family a room next to the family shop, and in 1943 she offered to look after her grandchildren the two children so that Ethel could go to Budapest with Moses. She was deported to Auschwitz in 1944 and murdered there."
 ]
 },
 {
 "id": "yoshka-farkas",
-"name": "Yoshka Farkas",
+"name": "Yoshka (Joseph) Farkas",
 "names": [
-"Yoshka Farkas"
+"Yoshka Farkas",
+"Joseph Farkas",
+"Yosef Farkas"
 ],
 "alt": [],
 "nick": [],
@@ -3762,19 +3816,25 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1033435 (Chana Farkas, wife of Joseph, filed by Rochelle Phillips, “niece (mother’s brother’s wife)”), https://collections.yadvashem.org/en/names/1012436 (their daughter Gitla, “first cousin”), https://collections.yadvashem.org/en/names/1035778 and https://collections.yadvashem.org/en/names/1718156 (Chana and her son Chaim, filed by her relatives Shmuel Fuks and Lili Fuks Shpringer).",
 "geni": [],
 "parents": [
 "lazar-farkas",
 "esther-rosenberg"
 ],
 "facts": [
-"Older brother of Moses Farkas (name as heard on the transcript)",
-"In 1943 he paid 20 pengő to help Moses when the labor-service summons came"
+"Older brother of Moses Farkas (Ethel calls him Yoshka, a pet form of Joseph)",
+"In 1943 he paid 20 pengő to help Moses when the labor-service summons came",
+"Very probably the Joseph Farkas of Khust whose wife Chana is remembered at Yad Vashem by his niece Rochelle Phillips as “mother’s brother’s wife”",
+"Father of Chaim, Ruchi and Gitla, who were murdered at Auschwitz in 1944 with their mother",
+"What happened to Joseph himself is not yet known; no Page of Testimony for him has turned up"
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"bio": [
+"Yoshka, or Joseph, Farkas was an older brother of Moses and a son of Lazar and Esther Farkas of Khust. Ethel remembered him paying 20 pengő to help Moses in 1943. He married Chana, born about 1909, and they had three children, Chaim, Ruchi and Gitla. Chana and the children were deported from Khust to Auschwitz in 1944 and murdered. His fate is not yet known."
+]
 },
 {
 "id": "mendel-farkas",
@@ -3906,9 +3966,11 @@ window.PEOPLE=[
 },
 {
 "id": "barbara-farkas",
-"name": "Barbara Farkas",
+"name": "Barbara Jo Anne Farkas (née Omens)",
 "names": [
-"Barbara Farkas"
+"Barbara Jo Anne Farkas",
+"Barbara Farkas",
+"Barbara Omens"
 ],
 "alt": [],
 "nick": [],
@@ -3916,51 +3978,106 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "DEAT": {
-"date": "",
-"place": ""
+"date": "2 SEP 2022",
+"place": "Fort Lee, New Jersey"
+},
+"BIRT": {
+"date": "22 FEB 1939",
+"place": "Illinois (Chicago)"
+},
+"BURI": {
+"date": "5 SEP 2022",
+"place": "Waldheim Cemetery, Forest Park, Illinois"
 }
 },
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )\nDeath and burial: obituary pages from Gutterman and Musicant, Hackensack, NJ ( https://www.dignitymemorial.com/obituaries/hackensack-nj/barbara-farkas-10911857 ) and Weinstein & Piser, Wilmette, IL ( https://www.dignitymemorial.com/obituaries/wilmette-il/barbara-farkas-10916386 ). Neither names her parents or siblings.",
 "geni": [],
-"parents": [],
+"parents": [
+"louis-omens",
+"esther-omens"
+],
 "facts": [
 "Wife of Rabbi David Farkas (confirmed by the family)",
 "Mother of three daughters; Ezra’s maternal grandmother",
 "Shown with David at her sister-in-law’s 1968 wedding in Chicago, in a photo in Ethel’s 1995 testimony",
-"Maiden name not known; the testimony does not give it",
-"Deceased (confirmed by the family); the date is not yet recorded"
+"Maiden name Omens, from her husband’s death notice in the Chicago Tribune, 4 May 1995",
+"Born 22 February 1939; died 2 September 2022, aged 83, while living in Fort Lee, New Jersey (dates confirmed by the family)",
+"Graveside service on 5 September 2022 at Waldheim Cemetery, Forest Park, Illinois, where her husband David is buried",
+"An only child (confirmed by the family)",
+"In the 1950 census (spelled “Barbra”), aged 11, born in Illinois, living in Chicago’s Lawndale with her parents Lou and Esther Omens"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "census1950-omens",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+}
+],
 "bio": [
-"Barbara Farkas was the wife of Rabbi David Farkas and the mother of three daughters and Ezra’s maternal grandmother. Ethel’s 1995 testimony shows her with David in a photo from her sister-in-law’s wedding in Chicago in 1968. Her maiden name is not yet known."
+"Barbara Farkas was the wife of Rabbi David Farkas and the mother of three daughters and Ezra’s maternal grandmother. Ethel’s 1995 testimony shows her with David in a photo from her sister-in-law’s wedding in Chicago in 1968. She was born Barbara Omens. She was born on 22 February 1939, outlived David by 27 years, and died on 2 September 2022 at 83, while living in Fort Lee, New Jersey. She was buried at Waldheim Cemetery in Forest Park, Illinois, where David also lies."
 ]
 },
 {
 "id": "bruckner-father",
-"name": "Leopold’s father",
+"name": "Moses Bruckner",
 "names": [
-"Leopold’s father"
+"Moses Bruckner",
+"Mose Bruckner",
+"Moses Brueckner"
 ],
-"alt": [],
+"alt": [
+"Mose Bruckner",
+"Moses Brueckner"
+],
 "nick": [],
 "sex": "M",
-"occu": "",
-"ev": {},
+"occu": "Distiller (Hebrew: מבשל שיכר)",
+"ev": {
+"BIRT": {
+"date": "8 APR 1867",
+"place": "Deutschkreutz, Austria"
+},
+"DEAT": {
+"date": "1943",
+"place": "Poland"
+}
+},
 "marr": null,
-"note": "",
+"note": "Sources (Yad Vashem, Central Database of Shoah Victims’ Names):\n• Page of Testimony by his granddaughter Rifka (Rivka) Hacker, née Bruck/Bruk: born in Deutschkreutz; trade “mevashel shekhar” (distiller/brewer); lived in Vienna; murdered in Poland, 1943. https://collections.yadvashem.org/en/names/4330242\n• List of murdered Jews from Austria and Łódź ghetto list: born 8 April 1867 in Deutschkreutz; lived in Vienna; in the Łódź ghetto at Alexanderhofstrasse 37, flat 20. https://collections.yadvashem.org/en/names/15002163\n\nNeither record names Leopold; the family confirmed in December 2026 that this Moses is Leopold’s father and that Rivka Hacker is the family’s Rivka.\n\nRelated Deutschkreutz Bruckners (relationship not yet known): Mozhes Bruckner, born 1877, son of Leopold and Johanna, https://collections.yadvashem.org/en/names/1336610 ; his wife Johanna née Shusberg, https://collections.yadvashem.org/en/names/423068 ; their son David’s wife Lea née Katz, https://collections.yadvashem.org/en/names/13730365",
 "geni": [],
 "parents": [],
 "facts": [
-"Father of Leopold Bruckner and his siblings Oswald, Frida and Martha; his name is not yet known",
-"The family came from Deutschkreutz, Burgenland, where they had a spirits business and distillery"
+"Father of Leopold Bruckner, confirmed by the family (December 2026); the Yad Vashem records themselves do not name Leopold",
+"Born in Deutschkreutz on 8 April 1867 (Yad Vashem: list of murdered Jews from Austria; Lodz ghetto list)",
+"A distiller (“mevashel shekhar”) by trade, matching the family’s spirits business and distillery in Deutschkreutz",
+"Lived in Vienna before the war, as the Deutschkreutz Jews did after their expulsion in 1938",
+"Deported from Vienna to the Łódź ghetto (Alexanderhofstrasse 37, flat 20) and murdered, according to Yad Vashem in 1943",
+"A Page of Testimony was filed for him by his granddaughter Rifka (Rivka) Hacker, née Bruck/Bruk. She was a Bruckner granddaughter who married a Hacker, another tie between the Bruckner and Hacker families of Deutschkreutz"
 ],
-"stories": [],
-"recs": [],
-"placeholder": true,
+"stories": [
+{
+"title": "Remembered by his granddaughter",
+"by": "From the Page of Testimony filed at Yad Vashem by Rivka Hacker",
+"paras": [
+"Years after the war, his granddaughter Rivka Hacker, born a Bruckner, filed a Page of Testimony at Yad Vashem so that Moses would be remembered. She recorded that he was born in Deutschkreutz, made liquor for a living, and lived in Vienna before the war, and that he was murdered in Poland in 1943. Austrian victim lists give his birth date as 8 April 1867 and show that he was held in the Łódź ghetto. Most of Vienna’s deportees to Łódź were sent there in October and November 1941."
+]
+}
+],
+"recs": [
+{
+"img": "yv-moses",
+"title": "Page of Testimony for Moses Bruckner, filed in 1999 by his granddaughter Rivka Bruck, née Hacker",
+"src": "Yad Vashem, Pages of Testimony, item 4330242",
+"url": "https://collections.yadvashem.org/en/names/4330242"
+}
+],
+"placeholder": false,
 "bio": [
-"Leopold Bruckner’s father is not named in any record found so far. His children Leopold, Oswald, Frida and Martha came from Deutschkreutz in Burgenland."
+"Moses Bruckner, Leopold Bruckner’s father, was born in Deutschkreutz on 8 April 1867. He was a distiller, and the family’s spirits warehouse and distillery in Deutschkreutz were taken from them in 1938. Like the rest of the town’s Jews he was driven out to Vienna. From there he was deported to the Łódź ghetto, and he was murdered in the Holocaust. His granddaughter Rivka Hacker, born a Bruckner, filed a Page of Testimony at Yad Vashem so that he would be remembered. The family has confirmed both him and Rivka."
 ]
 },
 {
@@ -4776,6 +4893,1223 @@ window.PEOPLE=[
 "title": "Rabbi Akiva Yosef Schlesinger blowing the shofar on a balcony in Jerusalem (family photo)",
 "src": "Family photo, shared by Ezra Weinberger"
 }
+]
+},
+{
+"id": "rivka-parent",
+"name": "Rivka’s mother (née Bruckner)",
+"names": [
+"Rivka’s mother (née Bruckner)"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Worked out from Rivka’s Pages of Testimony: https://collections.yadvashem.org/en/names/4330242 (Moses, “grandfather”) and https://collections.yadvashem.org/en/names/3630761 (Ludwig Weis and Chana née Bruckner, “niece”).",
+"geni": [],
+"parents": [
+"bruckner-father"
+],
+"facts": [
+"A daughter of Moses Bruckner and a sister of Leopold; her first name is not yet known",
+"Married a Hacker, probably one of Sara Hacker’s brothers",
+"Mother of Rivka Bruck, née Hacker"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Rivka Bruck was born a Hacker, yet she called Moses Bruckner her grandfather and Chana Weis (née Bruckner) her aunt. So her mother must have been one of Moses’s daughters, a sister of Leopold, who married a Hacker. Her name is not yet known."
+],
+"placeholder": true,
+"sibling": true
+},
+{
+"id": "rivka-hacker",
+"name": "Rivka Bruck",
+"names": [
+"Rivka Bruck",
+"Rifka Bruck",
+"Rivka Hacker"
+],
+"alt": [
+"née Hacker"
+],
+"nick": [
+"Rifka"
+],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Pages of Testimony she filed: https://collections.yadvashem.org/en/names/4330242 , https://collections.yadvashem.org/en/names/3630761 , https://collections.yadvashem.org/en/names/8715499 , https://collections.yadvashem.org/en/names/8715500 , https://collections.yadvashem.org/en/names/3636861 , https://collections.yadvashem.org/en/names/13866221 . On the forms she gives her previous (maiden) name as Hacker and her family name as Bruck. Irma Zeidman, née Goldner, born in Deutschkreutz and murdered in Poland, is her cousin, but how is not yet known, so Irma is not on the tree.",
+"geni": [],
+"parents": [
+"rivka-parent"
+],
+"facts": [
+"Born Rivka Hacker; married name Bruck",
+"Granddaughter of Moses Bruckner, so a first cousin of Gertrude (Breindel), Alex and David (the family believes she was a cousin)",
+"Niece of Chana and Ludwig Weis",
+"Living in Ramat Gan, Israel, in 1999",
+"Filed Pages of Testimony at Yad Vashem in July 1999 for her grandfather Moses, her aunt and uncle Chana and Ludwig Weis and their children Paul and Liana, her cousin Irma Zeidman (née Goldner), and Egon and Lea Bruckner"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-moses",
+"title": "Her Page of Testimony for her grandfather Moses Bruckner, 1999",
+"src": "Yad Vashem, Pages of Testimony, item 4330242",
+"url": "https://collections.yadvashem.org/en/names/4330242"
+},
+{
+"img": "yv-weis",
+"title": "Her Page of Testimony for her uncle Ludwig Weis, his wife Chana née Bruckner, and their children",
+"src": "Yad Vashem, Pages of Testimony, item 3630761",
+"url": "https://collections.yadvashem.org/en/names/3630761"
+},
+{
+"img": "yv-irma-zeidman",
+"title": "Her Page of Testimony for her cousin Irma Zeidman, née Goldner, of Deutschkreutz",
+"src": "Yad Vashem, Pages of Testimony, item 3636861",
+"url": "https://collections.yadvashem.org/en/names/3636861"
+}
+],
+"bio": [
+"Rivka Bruck, born Rivka Hacker, was a granddaughter of Moses Bruckner through her mother, one of Moses’s daughters. Her father was a Hacker, very likely a brother of Sara Hacker, so the two families were joined twice. In July 1999, living in Ramat Gan, Israel, she filed Pages of Testimony at Yad Vashem for her grandfather, for her aunt Chana and Chana’s husband and children, for her cousin Irma Zeidman, and for Egon and Lea Bruckner."
+],
+"sibling": true
+},
+{
+"id": "chana-bruckner",
+"name": "Chana Weis (née Bruckner)",
+"names": [
+"Chana Weis",
+"Khana Bruckner",
+"Chana Bruckner"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "",
+"place": "Poland"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/3630761 (Ludvig Weis; wife Khana, maiden name Bruckner; filed by his niece). Children: https://collections.yadvashem.org/en/names/8715499 , https://collections.yadvashem.org/en/names/8715500 .",
+"geni": [],
+"parents": [
+"bruckner-father"
+],
+"facts": [
+"Very probably a daughter of Moses Bruckner and a sister of Leopold (her niece Rivka was Moses’s granddaughter)",
+"Married Ludwig Weis of Verbó, Slovakia",
+"Mother of Paul and Liana",
+"Murdered in the Holocaust with her husband and children"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-weis",
+"title": "Page of Testimony for Ludwig Weis, his wife Chana née Bruckner, and their children Paul and Liana, filed by their niece Rivka Bruck, 1999",
+"src": "Yad Vashem, Pages of Testimony, item 3630761",
+"url": "https://collections.yadvashem.org/en/names/3630761"
+}
+],
+"bio": [
+"Chana Bruckner married Ludwig Weis of Verbó (Vrbové), Slovakia, and they had two children, Paul and Liana. All four were murdered in the Holocaust. Her niece Rivka, a granddaughter of Moses Bruckner, remembered them at Yad Vashem, which is why Chana is shown here as Moses’s daughter and Leopold’s sister. No record names her parents directly."
+],
+"sibling": true
+},
+{
+"id": "ludwig-weis",
+"name": "Ludwig Weis",
+"names": [
+"Ludwig Weis",
+"Ludvig Weis"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "",
+"place": "Verbó (Vrbové), Nitra, Slovakia"
+},
+"DEAT": {
+"date": "",
+"place": "Poland"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/3630761",
+"geni": [],
+"parents": [],
+"facts": [
+"Born in Verbó (Vrbové), Slovakia, and lived there",
+"Husband of Chana Bruckner",
+"The Page of Testimony gives Deutschkreutz as his place of work",
+"Murdered in Poland in the Holocaust"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-weis",
+"title": "Page of Testimony for Ludwig Weis and his family, filed by his niece Rivka Bruck, 1999",
+"src": "Yad Vashem, Pages of Testimony, item 3630761",
+"url": "https://collections.yadvashem.org/en/names/3630761"
+}
+],
+"bio": [
+"Ludwig Weis was born in Verbó (today Vrbové) in Slovakia, where he lived with his wife Chana, née Bruckner, and their children Paul and Liana. He was murdered in Poland."
+],
+"sibling": true
+},
+{
+"id": "paul-weis",
+"name": "Paul Weis",
+"names": [
+"Paul Weis"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/8715499",
+"geni": [],
+"parents": [
+"chana-bruckner",
+"ludwig-weis"
+],
+"facts": [
+"Child of Ludwig Weis and Chana née Bruckner, of Verbó, Slovakia",
+"Murdered in the Holocaust as a child"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-weis",
+"title": "Page of Testimony for the Weis family, filed by their cousin Rivka Bruck, 1999",
+"src": "Yad Vashem, Pages of Testimony, item 3630761",
+"url": "https://collections.yadvashem.org/en/names/3630761"
+}
+],
+"bio": [
+"Paul Weis, a child of Ludwig and Chana Weis of Verbó, was murdered in the Holocaust with their parents."
+],
+"sibling": true
+},
+{
+"id": "liana-weis",
+"name": "Liana Weis",
+"names": [
+"Liana Weis"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/8715500",
+"geni": [],
+"parents": [
+"chana-bruckner",
+"ludwig-weis"
+],
+"facts": [
+"Child of Ludwig Weis and Chana née Bruckner, of Verbó, Slovakia",
+"Murdered in the Holocaust as a child"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-weis",
+"title": "Page of Testimony for the Weis family, filed by their cousin Rivka Bruck, 1999",
+"src": "Yad Vashem, Pages of Testimony, item 3630761",
+"url": "https://collections.yadvashem.org/en/names/3630761"
+}
+],
+"bio": [
+"Liana Weis, a child of Ludwig and Chana Weis of Verbó, was murdered in the Holocaust with their parents."
+],
+"sibling": true
+},
+{
+"id": "max-hacker",
+"name": "Max Hacker (probable)",
+"names": [
+"Max Hacker",
+"Mordechai Hacker"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Named as father on https://collections.yadvashem.org/en/names/629248 (Julius), https://collections.yadvashem.org/en/names/640431 (Kalman) and on the Pages of Testimony for Rosa Dukes, including https://collections.yadvashem.org/en/names/13733691 . Link to Sara is probable, not confirmed.",
+"geni": [],
+"parents": [],
+"facts": [
+"Probable father of Sara Hacker (not yet confirmed)",
+"Of Deutschkreutz; called Mordechai on his daughter Rosa’s page",
+"Father of Julius, Rosa and Kalman Hacker, and probably of Binyamin"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Max (Mordechai) Hacker of Deutschkreutz and his wife Laura, née Pfalzer, had children born there in the 1890s: Julius (1894), Rosa (about 1898) and Kalman (1899). Sara Hacker, Leopold Bruckner’s wife, was born in Deutschkreutz in 1897 and fits among them, so Max and Laura are shown as her probable parents. No record yet names Sara’s parents."
+]
+},
+{
+"id": "laura-hacker",
+"name": "Laura Hacker (probable)",
+"names": [
+"Laura Hacker",
+"Laura Pfalzer"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Named as mother on https://collections.yadvashem.org/en/names/629248 , https://collections.yadvashem.org/en/names/640431 and on the pages for Rosa Dukes (https://collections.yadvashem.org/en/names/13733691 ). Link to Sara is probable, not confirmed.",
+"geni": [],
+"parents": [],
+"facts": [
+"Probable mother of Sara Hacker (not yet confirmed)",
+"Maiden name Pfalzer, from her grandson Yehuda Dukes’s 1999 Page of Testimony for her daughter Rosa",
+"Mother of Julius, Rosa and Kalman Hacker"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Laura Hacker, née Pfalzer, was the wife of Max Hacker of Deutschkreutz and mother of Julius, Rosa and Kalman, and very probably of Sara, Leopold Bruckner’s wife."
+]
+},
+{
+"id": "julius-hacker",
+"name": "Julius Hacker",
+"names": [
+"Julius Hacker",
+"Yulius Haker"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Travel agent",
+"ev": {
+"BIRT": {
+"date": "1894",
+"place": "Deutschkreutz, Burgenland, Austria"
+},
+"DEAT": {
+"date": "1944",
+"place": "Poland"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/629248",
+"geni": [],
+"parents": [
+"max-hacker",
+"laura-hacker"
+],
+"facts": [
+"Son of Max and Laura Hacker; probably Sara’s brother",
+"Unmarried; a travel agent in Vienna",
+"Murdered in Poland, 1944"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-julius-hacker",
+"title": "Page of Testimony for Julius Hacker, filed in 1957 by his relative David Bruckner",
+"src": "Yad Vashem, Pages of Testimony, item 629248",
+"url": "https://collections.yadvashem.org/en/names/629248"
+}
+],
+"bio": [
+"Julius Hacker was born in Deutschkreutz in 1894 to Max and Laura Hacker. He worked as a travel agent in Vienna, was deported, and was murdered in Poland in 1944. David Bruckner, a relative, remembered him at Yad Vashem in 1957."
+],
+"sibling": true
+},
+{
+"id": "rosa-hacker",
+"name": "Rosa (Rivka) Dukes (née Hacker)",
+"names": [
+"Rosa Dukes",
+"Rivka Dukes",
+"Riza Ducks"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "Housewife",
+"ev": {
+"BIRT": {
+"date": "ABT 1898",
+"place": "Deutschkreutz, Burgenland, Austria"
+},
+"DEAT": {
+"date": "1942",
+"place": "Lublin district, Poland"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/13733691 and the related Pages of Testimony shown with it. All five scans are in the family research files.",
+"geni": [],
+"parents": [
+"max-hacker",
+"laura-hacker"
+],
+"facts": [
+"Daughter of Max (Mordechai) and Laura (née Pfalzer) Hacker; probably Sara’s sister",
+"Married Julius Dukes; they had five children",
+"Lived in Deutschkreutz and then Vienna",
+"Murdered in the Lublin district of Poland (her son’s page says 1942; other pages give 1940 to 1944)",
+"Remembered at Yad Vashem by her son Yehuda Dukes, by a brother, by a niece, and by her relative David Bruckner"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-rosa-dukes",
+"title": "One of five Pages of Testimony for Rosa Dukes, née Hacker, naming her parents Max and Laura",
+"src": "Yad Vashem, Pages of Testimony, item 13733691",
+"url": "https://collections.yadvashem.org/en/names/13733691"
+}
+],
+"bio": [
+"Rosa, also called Rivka, was born in Deutschkreutz to Max and Laura Hacker. She married Julius Dukes and they had five children. The family moved to Vienna, and Rosa was murdered in the Lublin district of Poland. Five Pages of Testimony were filed for her, from 1957 to 1999, one by her son Yehuda Dukes in Israel and one by David Bruckner. The pages give her birth year as anywhere from 1888 to 1903; 1898 comes from her son’s page."
+],
+"sibling": true
+},
+{
+"id": "kalman-hacker",
+"name": "Kalman Hacker",
+"names": [
+"Kalman Hacker",
+"Kalman Haker"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Butcher",
+"ev": {
+"BIRT": {
+"date": "1899",
+"place": "Deutschkreutz, Burgenland, Austria"
+},
+"DEAT": {
+"date": "1944",
+"place": "Poland"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/640431",
+"geni": [],
+"parents": [
+"max-hacker",
+"laura-hacker"
+],
+"facts": [
+"Son of Max and Laura Hacker; probably Sara’s brother",
+"A butcher in Deutschkreutz",
+"Married Frida, née Fischer, who was also murdered",
+"Murdered in Poland, 1944"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-kalman-hacker",
+"title": "Page of Testimony for Kalman Hacker, filed in 1957 by his relative David Bruckner",
+"src": "Yad Vashem, Pages of Testimony, item 640431",
+"url": "https://collections.yadvashem.org/en/names/640431"
+},
+{
+"img": "yv-frida-hacker",
+"title": "Page of Testimony for his wife Frida Hacker, née Fischer, filed by David Bruckner",
+"src": "Yad Vashem, Pages of Testimony"
+}
+],
+"bio": [
+"Kalman Hacker was born in Deutschkreutz in 1899 to Max and Laura Hacker and worked there as a butcher. He and his wife Frida, née Fischer, were murdered in Poland in 1944."
+],
+"sibling": true
+},
+{
+"id": "rachel-farkas",
+"name": "Rachel Farkas",
+"names": [
+"Rachel Farkas",
+"Rachel"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/1034936",
+"geni": [],
+"parents": [],
+"facts": [
+"Mother of Lazar (Eliezer) Farkas, according to his Page of Testimony",
+"Her maiden name is not known"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Rachel was the mother of Lazar (Eliezer) Farkas of Khust. Her name comes from the Page of Testimony her great-granddaughter Rochelle Phillips filed for Lazar in 1980. Nothing else about her is known yet."
+],
+"placeholder": false
+},
+{
+"id": "gitel-rosenberg",
+"name": "Gitel Rosenberg",
+"names": [
+"Gitel Rosenberg"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/1020145",
+"geni": [],
+"parents": [],
+"facts": [
+"Mother of Esther Farkas, née Rosenberg, according to Esther’s Page of Testimony"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Gitel Rosenberg was the mother of Esther Farkas, née Rosenberg, of Khust. Her name comes from the Page of Testimony her great-granddaughter Rochelle Phillips filed for Esther in 1980."
+]
+},
+{
+"id": "berta-farkas",
+"name": "Berta Berkovic (née Farkas)",
+"names": [
+"Berta Berkovic",
+"Berta Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1899",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/743352 . Her husband: https://collections.yadvashem.org/en/names/618704 .",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"Daughter of Eliezer (Lazar) Farkas and Esther, née Rosenberg; an older sister of Moses Farkas",
+"Married Morris (Chaim Moshe) Berkovic of Khust",
+"Deported from Khust to Auschwitz in 1944 and murdered",
+"Mother of Herman, Ezra, Efrayim, Jankel, Sheindl, Helena and Yehuda, all murdered at Auschwitz in 1944, and of [daughter] (Phillips), who survived and lived in the Chicago area"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-berta-berkovic",
+"title": "Page of Testimony for Berta Berkovic, née Farkas, filed in 1980 by her daughter Rochelle Phillips; it names her parents Eliezer Farkas and Esther Rosenberg Farkas",
+"src": "Yad Vashem, Pages of Testimony, item 743352",
+"url": "https://collections.yadvashem.org/en/names/743352"
+},
+{
+"img": "yv-moshe-berkovic",
+"title": "Page of Testimony for her husband Morris (Chaim Moshe) Berkovic",
+"src": "Yad Vashem, Pages of Testimony, item 618704",
+"url": "https://collections.yadvashem.org/en/names/618704"
+}
+],
+"bio": [
+"Berta Farkas was born in Khust in 1899, a daughter of Lazar (Eliezer) Farkas and Esther, née Rosenberg, which makes her Moses Farkas’s older sister. She married Morris (Chaim Moshe) Berkovic, also of Khust. In 1944 they were deported to Auschwitz and murdered. Their daughter Rochelle Phillips survived and, living in the Chicago area in 1980, filed Pages of Testimony for her parents and grandparents."
+],
+"sibling": true
+},
+{
+"id": "moshe-berkovic",
+"name": "Morris (Chaim Moshe) Berkovic",
+"names": [
+"Morris Berkovic",
+"Chaim Moshe Berkovic",
+"Moshe Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1896",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/618704 . Family: https://collections.yadvashem.org/en/names/2038219 (David), https://collections.yadvashem.org/en/names/2038263 (Rivka), https://collections.yadvashem.org/en/names/623855 (Pearl), https://collections.yadvashem.org/en/names/15071239 (Gitella Fuks), https://collections.yadvashem.org/en/names/618983 (Tovya Rosenberg, husband of Sheindl Reiza)",
+"geni": [],
+"parents": [],
+"facts": [
+"Born in Khust in 1896, son of David and Sara Rivka Berkovic",
+"Husband of Berta Farkas",
+"Murdered at Auschwitz in 1944",
+"His parents David and Rivka (born about 1880) Berkovic, his brother Ezra (with wife Pearl and sons Zelig and Chaim), and his sisters Gitella Fuks and Sheindl Reiza Rosenberg were also murdered; Rochelle Phillips filed pages for them too"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-moshe-berkovic",
+"title": "Page of Testimony for Morris (Chaim Moshe) Berkovic, filed in 1980 by his daughter Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 618704",
+"url": "https://collections.yadvashem.org/en/names/618704"
+}
+],
+"bio": [
+"Morris (Chaim Moshe) Berkovic was born in Khust in 1896 to David and Sara Rivka Berkovic. He married Berta Farkas, Moses Farkas’s sister, and was murdered at Auschwitz in 1944."
+],
+"sibling": true,
+"spouse": []
+},
+{
+"id": "frida-fischer",
+"name": "Frida Hacker (née Fischer)",
+"names": [
+"Frida Hacker",
+"Frida Fischer"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Poland"
+}
+},
+"marr": null,
+"note": "Source: Page of Testimony filed by David Bruckner, Yad Vashem; the scan is in the family research files. Her husband: https://collections.yadvashem.org/en/names/640431",
+"geni": [],
+"parents": [],
+"spouse": [
+"kalman-hacker"
+],
+"sibling": true,
+"facts": [
+"Wife of Kalman Hacker of Deutschkreutz",
+"Murdered in the Holocaust"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-frida-hacker",
+"title": "Page of Testimony for his wife Frida Hacker, née Fischer, filed by David Bruckner",
+"src": "Yad Vashem, Pages of Testimony"
+}
+],
+"bio": [
+"Frida Hacker, née Fischer, was the wife of Kalman Hacker, a butcher in Deutschkreutz. Both were murdered in the Holocaust. Their relative David Bruckner remembered them at Yad Vashem in 1957."
+]
+},
+{
+"id": "chana-farkas-j",
+"name": "Chana Farkas",
+"names": [
+"Chana Farkas",
+"Khana Farkash"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "Housewife",
+"ev": {
+"BIRT": {
+"date": "ABT 1909",
+"place": "Krajnikovo, near Khust (one page says Khust)"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Sources: https://collections.yadvashem.org/en/names/1033435 , https://collections.yadvashem.org/en/names/1035778 , https://collections.yadvashem.org/en/names/1749479 . The 1956 and 1980 pages were filed separately; that they describe the same Chana is very likely (same town, husband Joseph or Yosef, the same children) but not proven.",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Joseph (Yoshka) Farkas",
+"Daughter of Betzalel and Esther (from the Pages of Testimony filed by her own family; her maiden name is not given)",
+"Mother of Chaim, Ruchi and Gitla",
+"Murdered at Auschwitz in 1944 with her three children"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-chana-farkas",
+"title": "Page of Testimony for Chana Farkas, wife of Joseph, filed in 1980 by Rochelle Phillips, “niece (mother’s brother’s wife)”",
+"src": "Yad Vashem, Pages of Testimony, item 1033435",
+"url": "https://collections.yadvashem.org/en/names/1033435"
+},
+{
+"img": "yv-khana-fuks",
+"title": "Page of Testimony for Khana Farkash, born 1909, with her three children, filed in 1956 by her brother-in-law Shmuel Fuks",
+"src": "Yad Vashem, Pages of Testimony, item 1035778",
+"url": "https://collections.yadvashem.org/en/names/1035778"
+}
+],
+"bio": [
+"Chana Farkas, born about 1909, was the daughter of Betzalel and Esther and the wife of Joseph (Yoshka) Farkas of Khust. She was deported to Auschwitz in 1944 with her children Chaim, Ruchi and Gitla, and all four were murdered. Her husband’s niece Rochelle Phillips and her own relatives, the Fuks family, remembered her at Yad Vashem."
+],
+"sibling": true,
+"spouse": [
+"yoshka-farkas"
+]
+},
+{
+"id": "chaim-farkas",
+"name": "Chaim Farkas",
+"names": [
+"Chaim Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1932",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Sources: https://collections.yadvashem.org/en/names/1718156 (born 1932 in Krajnikovo, son of Yosef and Khana, a pupil) and https://collections.yadvashem.org/en/names/13745495 ; https://collections.yadvashem.org/en/names/1035778",
+"geni": [],
+"parents": [
+"yoshka-farkas",
+"chana-farkas-j"
+],
+"facts": [
+"Child of Joseph (Yoshka) and Chana Farkas of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944 with their mother"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-khana-fuks",
+"title": "Listed on his mother’s 1956 Page of Testimony, aged 12",
+"src": "Yad Vashem, Pages of Testimony, item 1035778",
+"url": "https://collections.yadvashem.org/en/names/1035778"
+}
+],
+"bio": [
+"Chaim was a child of Joseph (Yoshka) and Chana Farkas of Khust, and a first cousin of Rabbi David Farkas. In 1944 he was deported to Auschwitz with his mother and siblings and murdered."
+],
+"sibling": true
+},
+{
+"id": "ruchi-farkas",
+"name": "Ruchi Farkas",
+"names": [
+"Ruchi Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1934",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Sources: https://collections.yadvashem.org/en/names/14777157 (Rukhi Farkas, born about 1935, a pupil, murdered at Auschwitz 1944; the list does not name her parents) ; https://collections.yadvashem.org/en/names/1035778",
+"geni": [],
+"parents": [
+"yoshka-farkas",
+"chana-farkas-j"
+],
+"facts": [
+"Child of Joseph (Yoshka) and Chana Farkas of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944 with their mother"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-khana-fuks",
+"title": "Listed on her mother’s 1956 Page of Testimony, aged 10",
+"src": "Yad Vashem, Pages of Testimony, item 1035778",
+"url": "https://collections.yadvashem.org/en/names/1035778"
+}
+],
+"bio": [
+"Ruchi was a child of Joseph (Yoshka) and Chana Farkas of Khust, and a first cousin of Rabbi David Farkas. In 1944 she was deported to Auschwitz with her mother and siblings and murdered."
+],
+"sibling": true
+},
+{
+"id": "gitla-farkas",
+"name": "Gitla Farkas",
+"names": [
+"Gitla Farkas",
+"Gitelle Farkas",
+"Gitu Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1941",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Sources: https://collections.yadvashem.org/en/names/1012436 and https://collections.yadvashem.org/en/names/13749749 (Gitu Farkas, born 1941) ; https://collections.yadvashem.org/en/names/1035778",
+"geni": [],
+"parents": [
+"yoshka-farkas",
+"chana-farkas-j"
+],
+"facts": [
+"Child of Joseph (Yoshka) and Chana Farkas of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944 with their mother"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-gitla-farkas",
+"title": "Page of Testimony for Gitla (Gitelle) Farkas, daughter of Joseph and Chana, filed in 1980 by her first cousin Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 1012436",
+"url": "https://collections.yadvashem.org/en/names/1012436"
+}
+],
+"bio": [
+"Gitla was a child of Joseph (Yoshka) and Chana Farkas of Khust, and a first cousin of Rabbi David Farkas. In 1944 she was deported to Auschwitz with her mother and siblings and murdered."
+],
+"sibling": true
+},
+{
+"id": "herman-berkovic",
+"name": "Herman Berkovic",
+"names": [
+"Herman Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+},
+"BIRT": {
+"date": "ABT 1920",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/618593",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944 (aged 24)",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-herman-berkovic",
+"title": "Page of Testimony for Herman Berkovic, filed in 1980 by his sister Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 618593",
+"url": "https://collections.yadvashem.org/en/names/618593"
+}
+],
+"bio": [
+"Herman Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. He was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "ezra-berkovic",
+"name": "Ezra Berkovic",
+"names": [
+"Ezra Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/618875",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Ezra Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. He was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "efrayim-berkovic",
+"name": "Efrayim Berkovic",
+"names": [
+"Efrayim Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/791615",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Efrayim Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. He was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "jankel-berkovic",
+"name": "Jankel Berkovic",
+"names": [
+"Jankel Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/904781",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Jankel Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. He was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "sheindl-berkovic",
+"name": "Sheindl Berkovic",
+"names": [
+"Sheindl Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/743356",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [],
+"bio": [
+"Sheindl Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. She was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "helena-berkovic",
+"name": "Helena Berkovic",
+"names": [
+"Helena Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+},
+"BIRT": {
+"date": "1 FEB 1925",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/646122",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-helena-berkovic",
+"title": "Page of Testimony for Helena Berkovic, filed in 1980 by her sister Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 646122",
+"url": "https://collections.yadvashem.org/en/names/646122"
+}
+],
+"bio": [
+"Helena Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. She was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "yehuda-berkovic",
+"name": "Yehuda Berkovic",
+"names": [
+"Yehuda Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+},
+"BIRT": {
+"date": "ABT 1930",
+"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+}
+},
+"marr": null,
+"note": "Source: https://collections.yadvashem.org/en/names/618617",
+"geni": [],
+"parents": [
+"berta-farkas",
+"moshe-berkovic"
+],
+"facts": [
+"Child of Morris (Chaim Moshe) Berkovic and Berta, née Farkas, of Khust; a first cousin of Rabbi David Farkas",
+"Murdered at Auschwitz in 1944 (aged 14)",
+"Remembered at Yad Vashem by the surviving sister, Rochelle Phillips, in 1980"
+],
+"stories": [],
+"recs": [
+{
+"img": "yv-yehuda-berkovic",
+"title": "Page of Testimony for Yehuda Berkovic, filed in 1980 by his sister Rochelle Phillips",
+"src": "Yad Vashem, Pages of Testimony, item 618617",
+"url": "https://collections.yadvashem.org/en/names/618617"
+}
+],
+"bio": [
+"Yehuda Berkovic was a child of Morris and Berta Berkovic of Khust, and so a grandchild of Lazar and Esther Farkas. He was deported to Auschwitz with the family in 1944 and murdered. A sister, [daughter], survived and later lived in the Chicago area."
+],
+"sibling": true
+},
+{
+"id": "louis-omens",
+"name": "Lew (Louis) Omens",
+"names": [
+"Lew Omens",
+"Lou Omens",
+"Louis Omens",
+"Lewis Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Proprietor of a ladies’ wear shop",
+"ev": {
+"BIRT": {
+"date": "10 APR 1901",
+"place": "Chicago, Cook County, Illinois"
+}
+},
+"marr": null,
+"note": "Sources: WWII draft registration card, Chicago Local Board 114, registered 16 Feb 1942 ( https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R ); 1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, line 19 ( https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ).",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Barbara Jo Anne Farkas, née Omens; Barbara was his only child",
+"Born 10 April 1901 in Chicago (his WWII draft card, which he signed “Lew Omens”)",
+"Registered for the draft on 16 February 1942 (the “old man’s draft”), naming his wife Esther as his contact; he then worked for Sears, Roebuck & Co. at Homan and Arthington, its headquarters on Chicago’s West Side",
+"Blue eyes, brown hair, light complexion (draft card)",
+"The card gives his age as 41, though the birth date makes him 40; the 1950 census age is written over and reads 42 or 49. The draft card’s date of birth is used here",
+"In the 1950 census, “Lou Omens”, head of household in Chicago; he and Esther were both proprietors of a ladies’ wear shop",
+"His parents were both born in the United States (1950 census sample line); finished 8th grade"
+],
+"stories": [],
+"recs": [
+{
+"img": "draft-lew-omens",
+"title": "Lew Omens’s World War II draft registration card, 16 February 1942 (home address and phone blanked)",
+"src": "U.S. WWII draft registration cards, 1942 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R",
+"yr": "1942"
+},
+{
+"img": "census1950-omens",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+}
+],
+"bio": [
+"Lew (Louis) Omens was born in Chicago on 10 April 1901 to American-born parents. When he registered for the World War II draft in February 1942 he was working for Sears, Roebuck & Co. at its West Side headquarters, and he named his wife Esther as his contact. Their only child, Barbara, was born in 1939. By 1950 Lew and Esther ran their own ladies’ wear shop, and the family lived in Chicago’s Lawndale neighborhood."
+]
+},
+{
+"id": "esther-omens",
+"name": "Esther Omens",
+"names": [
+"Esther Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "Proprietor of a ladies’ wear shop",
+"ev": {
+"BIRT": {
+"date": "ABT 1910",
+"place": "Russia"
+}
+},
+"marr": null,
+"note": "Source: 1950 U.S. census, Chicago, Cook County, Illinois, E.D. 103-2319, sheet 74, lines 19–21 (FamilySearch, image 26 of 30: https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Her name was first remembered by the family.",
+"geni": [],
+"parents": [],
+"facts": [
+"Mother of Barbara Jo Anne Farkas, née Omens, and wife of Lou Omens",
+"Named by her husband Lew as his contact on his 1942 draft card",
+"Listed as Esther, wife, 40, born in Russia and a naturalized citizen, in the 1950 census of Chicago",
+"Ran a ladies’ wear shop with her husband; worked 50 weeks in 1949",
+"Her maiden name is not yet known"
+],
+"stories": [],
+"recs": [
+{
+"img": "census1950-omens",
+"title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11)",
+"src": "1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, lines 19–21 (NARA, via FamilySearch)",
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
+"yr": "1950"
+}
+],
+"bio": [
+"Esther Omens was born in Russia in about 1910 and came to the United States, where she became a citizen. She married Lou Omens and they had one child, Barbara, born in Chicago in 1939. In 1950 the family lived in Lawndale, and Esther and Lou were both proprietors of their ladies’ wear shop."
 ]
 }
 ];
