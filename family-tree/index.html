@@ -95,6 +95,7 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 #lb .count{font-size:13px;color:#a9bcb0;flex:none}
 .tabs{display:flex;gap:4px;background:#ffffff1f;border-radius:24px;padding:4px}
 .tabs button{border:0;background:none;color:var(--on);font:600 15px Inter,sans-serif;height:40px;padding:0 20px;border-radius:20px}
+.tabs .lg{display:inline}
 .tabs button[aria-pressed=true]{background:var(--on);color:var(--deep)}
 .hdr-r{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 #mapview{position:absolute;inset:0}
@@ -132,6 +133,14 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 .pfopen{margin-top:10px;border:0;background:#fff;color:var(--deep);border-radius:20px;padding:0 16px;min-height:38px;font:600 14px Inter,sans-serif}
 .pane{position:absolute;inset:0;overflow-y:auto;background:var(--bg)}
 .wrap{max-width:1180px;margin:0 auto;padding:22px clamp(16px,3vw,32px) 60px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-top:16px}
+.dcard{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;color:inherit;text-decoration:none}
+.dcard:hover,.dcard:focus-visible{border-color:var(--ink)}
+.dth{flex:0 0 84px;height:104px;border-radius:8px;overflow:hidden;background:var(--line)}.dth img{width:100%;height:100%;object-fit:cover;display:block}
+.dtx{display:flex;flex-direction:column;gap:4px;min-width:0}.dmeta{font-size:12.5px;color:var(--mute)}.dmeta i{font-style:normal;color:var(--deep,#2a6)}
+.dt{font-size:15px;line-height:1.3}.dsrc{font-size:12.5px;color:var(--mute);line-height:1.35}
+.dwho{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}.dwho button{font:12px Inter,sans-serif;border:1px solid var(--line);background:none;border-radius:12px;padding:2px 8px;cursor:pointer;color:inherit}
+@media(max-width:700px){.dgrid{grid-template-columns:1fr}}
 .pptop{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end}
 .pptop h2{font-size:32px;flex:1 1 300px}
 .pptop p{margin:6px 0 0;color:var(--mute);font-size:15px}
@@ -261,7 +270,9 @@ details.tr .md{max-height:620px;overflow-y:auto;padding-bottom:12px}
  header p{display:none}
  header>div:first-child{width:100%}
  .tabs{width:100%;order:2}
- .tabs button{flex:1;padding:0 6px;font-size:14px;height:38px}
+ .tabs{gap:2px;padding:3px}
+ .tabs button{flex:1 1 auto;padding:0 4px;font-size:13px;height:38px;min-width:0;letter-spacing:-.1px}
+ .tabs .lg{display:none}
  .find{width:100%;order:3}.find input{width:100%;height:40px}
  .lines{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none}
  .lines button{flex:none}
@@ -356,7 +367,7 @@ circle.tdot{stroke:#fff;filter:drop-shadow(0 1px 3px #0006)}
   <h1>The Weinberger family tree</h1>
   <p>Eight generations of the family, from Rabbi Moshe Weinberger (born 1776) to the present day, across Pressburg, Serdahely, Deutschkreutz, Vienna and Philadelphia. Drag to explore, click anyone to open their photos, records and stories, or switch to the map to follow their journeys.</p>
  </div>
- <nav class="tabs" aria-label="View"><button id="t-tree" aria-pressed="true">Tree</button><button id="t-people" aria-pressed="false">People</button><button id="t-time" aria-pressed="false">Timeline</button><button id="t-map" aria-pressed="false">Map</button><button id="t-ask" aria-pressed="false">Ask</button></nav>
+ <nav class="tabs" aria-label="View"><button id="t-tree" aria-pressed="true">Tree</button><button id="t-people" aria-pressed="false">People</button><button id="t-time" aria-pressed="false">Timeline</button><button id="t-docs" aria-pressed="false">Docs<span class="lg">uments</span></button><button id="t-map" aria-pressed="false">Map</button><button id="t-ask" aria-pressed="false">Ask</button></nav>
  <form class="find" id="find"><input id="q" list="names" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><datalist id="names"></datalist></form>
 </header>
 <main>
@@ -375,6 +386,7 @@ circle.tdot{stroke:#fff;filter:drop-shadow(0 1px 3px #0006)}
  <section id="people" class="pane" hidden aria-label="Everyone in the tree"></section>
  <section id="timeline" class="pane" hidden aria-label="Family timeline"></section>
  <section id="profile" class="pane" hidden aria-label="Profile"></section>
+ <section id="docs" class="pane" hidden aria-label="Document archive"></section>
  <section id="ask" class="pane" hidden aria-label="Ask about the family"></section>
  <aside id="panel" aria-live="polite"></aside>
 </main>
@@ -545,17 +557,18 @@ const addScript=(src,next,rej)=>{const e=document.createElement('script');e.src=
 const loadD3=()=>d3p||(d3p=new Promise((res,rej)=>addScript('lib/d3.min.js',()=>addScript('lib/topojson-client.min.js',res,rej),rej)));
 const loadMap=()=>mapLoaded||(mapLoaded=loadD3().then(()=>new Promise((res,rej)=>addScript('map.js',res,rej))));
 const view=v=>{curView=v;const m=v==='map';if(!m)window.FT?.map?.stopTour?.();$('mapview').hidden=!m;$('stage').hidden=v!=='tree';document.querySelector('.ctl').hidden=v!=='tree';$('key').hidden=v!=='tree';
- $('people').hidden=v!=='people';$('timeline').hidden=v!=='timeline';$('t-time').setAttribute('aria-pressed',v==='timeline');$('profile').hidden=v!=='profile';$('ask').hidden=v!=='ask';$('t-ask').setAttribute('aria-pressed',v==='ask');
+ $('people').hidden=v!=='people';$('timeline').hidden=v!=='timeline';$('t-time').setAttribute('aria-pressed',v==='timeline');$('profile').hidden=v!=='profile';$('ask').hidden=v!=='ask';$('t-ask').setAttribute('aria-pressed',v==='ask');$('docs').hidden=v!=='docs';$('t-docs').setAttribute('aria-pressed',v==='docs');
  $('t-tree').setAttribute('aria-pressed',v==='tree');$('t-map').setAttribute('aria-pressed',m);$('t-people').setAttribute('aria-pressed',v==='people'||v==='profile');
- if(v==='people'||v==='profile'||v==='timeline'||v==='ask')panel.classList.remove('open');
+ if(v==='people'||v==='profile'||v==='timeline'||v==='ask'||v==='docs')panel.classList.remove('open');
  if(v==='ask')FT.ask?.show();
- if(v==='people')people();if(v==='timeline')ftl();
+ if(v==='people')people();if(v==='timeline')ftl();if(v==='docs')docs();
  if(m)return loadMap().then(()=>FT.map.start());return Promise.resolve();};
 $('t-tree').onclick=()=>{close();view('tree');};
 $('t-map').onclick=()=>{close();view('map');history.replaceState(null,'','#map');};
 $('t-people').onclick=()=>{location.hash='people';};
 $('t-time').onclick=()=>{location.hash='timeline';};
 $('t-ask').onclick=()=>{location.hash='ask';};
+$('t-docs').onclick=()=>{location.hash='documents';};
 const showPlace=id=>{const q=(window.PLACES||[]).find(x=>x.id===id);if(!q)return;
  document.querySelectorAll('.node.sel').forEach(n=>n.classList.remove('sel'));
  panel.style.setProperty('--c','var(--deep)');
@@ -608,6 +621,26 @@ const people=()=>{const q=($('pq')?.value||'').trim().toLowerCase();
  const groups={};vis.forEach(id=>(groups[genOf(id)]??=[]).push(id));
  $('plist').innerHTML=Object.keys(groups).sort((a,b)=>a-b).map(g=>`<h3 class="gh">${GL[g]}</h3><div class="cards">${groups[g].map(id=>{const p=by[id],n=nrec(p);return `<a class="card" href="#profile-${id}" style="--c:${col(id)}"><span class="av">${photoOf(p)}</span><span><b>${esc(p.name)}</b><span class="yr">${esc(years(p))||'&nbsp;'}</span><p>${esc(teaser(p))}</p>${n?`<span class="n">${n} photos and records</span>`:''}</span></a>`}).join('')}</div>`).join('')||'<p class="hint" style="margin-top:24px">Nobody matches that name.</p>';};
 
+
+// document archive: every record in the tree, searchable
+let dcat='',DOCS=null;
+const DCATS=[['Yad Vashem',r=>/^yv-/.test(r.img)],['Census',r=>/census/.test(r.img)],['Ships & passenger lists',r=>/manifest|passenger|liner/i.test(r.title)],['Citizenship',r=>/naturaliz|social security/i.test(r.title)],['Military',r=>/draft|welfare board|compensation|army/i.test(r.title)],['Vienna & Burgenland files',r=>/^(bb-|leo-ari|leo-jta)/.test(r.img)],['Books & newspapers',r=>/^enc|news|link/.test(r.img)],['Testimony',r=>/testimony/i.test(r.title)],['Other',r=>true]];
+const docList=()=>{if(DOCS)return DOCS;const m=new Map();P.forEach(p=>p.recs.forEach(r=>{if(!r.img)return;const d=m.get(r.img)||{...r,who:[]};if(!d.who.includes(p.id))d.who.push(p.id);m.set(r.img,d);}));
+ DOCS=[...m.values()].map(d=>({...d,cat:DCATS.find(([,f])=>f(d))[0],year:(()=>{const Y=/\b(1[89]\d\d|20[0-2]\d)\b/g,t=d.title.replace(/\(photo \d+\)/,'').match(Y),r=d.src.match(Y);return t?+t[t.length-1]:r&&r.length===1?+r[0]:0;})(),tr:!!TR.rec[d.img]}));
+ DOCS.sort((a,b)=>(a.year||9999)-(b.year||9999)||a.title.localeCompare(b.title));return DOCS;};
+const docs=()=>{const all=docList(),q=($('dq')?.value||'').trim().toLowerCase();
+ if(!$('dq')){$('docs').innerHTML=`<div class="wrap"><div class="pptop"><div style="flex:1 1 300px"><h2>Documents</h2><p>Every record in the tree in one place: ${all.length} documents, from Yad Vashem pages and Vienna emigration files to ship manifests and army papers. Open any one to read it, with an English translation where there is one.</p></div><input id="dq" type="search" placeholder="Search documents or people" aria-label="Search documents"></div><div class="lines" id="dcats"></div><div id="dlist" class="dgrid"></div><div id="dtr"></div></div>`;
+  $('dq').addEventListener('input',docs);
+  $('dcats').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;dcat=dcat===b.dataset.cat?'':b.dataset.cat;docs();});
+  $('dlist').addEventListener('click',e=>{const pf=e.target.closest('[data-prof]');if(pf){e.stopPropagation();location.hash='profile-'+pf.dataset.prof;return;}const d=e.target.closest('[data-doc]');if(!d)return;gallery=DVIS.map(r=>({img:r.img,title:r.title,src:r.src,url:r.url}));lb(+d.dataset.doc);});}
+ const cats=DCATS.map(c=>c[0]).filter(c=>all.some(d=>d.cat===c));
+ $('dcats').innerHTML=`<button data-cat="" aria-pressed="${!dcat}">All (${all.length})</button>`+cats.map(c=>`<button data-cat="${esc(c)}" aria-pressed="${dcat===c}">${esc(c)} (${all.filter(d=>d.cat===c).length})</button>`).join('');
+ DVIS=all.filter(d=>(!dcat||d.cat===dcat)&&(!q||[d.title,d.src,d.cat,...d.who.map(i=>by[i].name)].some(t=>t.toLowerCase().includes(q))));
+ $('dlist').innerHTML=DVIS.map((d,i)=>`<div class="dcard" role="button" tabindex="0" data-doc="${i}"><span class="dth"><img src="img/${esc(d.img)}-t.jpg" alt="" loading="lazy"></span><span class="dtx"><span class="dmeta">${d.year?`<b>${d.year}</b> · `:''}${esc(d.cat)}${d.tr?' · <i>English translation</i>':''}</span><b class="dt">${esc(d.title)}</b><span class="dsrc">${esc(d.src)}</span><span class="dwho">${d.who.map(i=>`<button data-prof="${i}">${esc(by[i].name)}</button>`).join('')}</span></span></div>`).join('')||'<p class="hint" style="margin-top:24px">No documents match.</p>';
+ const tds=(TR.docs||[]).filter(t=>!q||(t.title+' '+(by[t.person]?.name||'')).toLowerCase().includes(q));
+ $('dtr').innerHTML=tds.length&&!dcat?`<h3 class="gh">Full translations and summaries</h3><div class="dgrid">${tds.map(t=>`<a class="dcard" href="#profile-${esc(t.person)}"><span class="dtx"><span class="dmeta">Translation</span><b class="dt">${esc(t.title)}</b><span class="dsrc">On ${esc(by[t.person]?.name||'')}’s profile</span></span></a>`).join('')}</div>`:'';};
+let DVIS=[];
+addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.dcard[data-doc]')){e.preventDefault();e.target.click();}});
 
 // family timeline
 const WORLD=[['1867','December','Hungary’s Jews are emancipated, the year the Compromise creates Austria-Hungary'],
@@ -716,7 +749,7 @@ const go=()=>{const v=$('q').value.trim().toLowerCase();if(!v)return;const p=P.f
 $('find').addEventListener('submit',e=>{e.preventDefault();go();});$('q').addEventListener('change',go);
 
 const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith('profile-'))document.title='Weinberger family tree';
- if(h==='map')view('map');else if(h==='people')view('people');else if(h==='timeline')view('timeline');else if(h==='ask')view('ask');else if(h.startsWith('profile-')&&by[h.slice(8)])profile(h.slice(8));else if(by[h])open(h);else if(curView!=='tree'&&curView!=='map')view('tree');};
+ if(h==='map')view('map');else if(h==='people')view('people');else if(h==='timeline')view('timeline');else if(h==='ask')view('ask');else if(h==='documents')view('docs');else if(h.startsWith('profile-')&&by[h.slice(8)])profile(h.slice(8));else if(by[h])open(h);else if(curView!=='tree'&&curView!=='map')view('tree');};
 Object.assign(FT,{P,rels,allEvents,goPlace,view,fd,yr,years,photoOf,col,TR});
 addEventListener('hashchange',fromHash);fromHash();
 addEventListener('claude:export',e=>e.detail.setRows('#world',P.map(p=>({Name:p.name,Born:fd(p.ev.BIRT?.date)+' '+(p.ev.BIRT?.place||''),Died:fd(p.ev.DEAT?.date)+' '+(p.ev.DEAT?.place||''),Records:p.recs.map(r=>r.title).join('; ')}))));
