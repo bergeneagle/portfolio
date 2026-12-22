@@ -97,6 +97,7 @@ window.PLACES = [
   ['1940','The whole family reunited on N. Marshall St., Philadelphia, by 27 Nov: first Alex and David, then Sarah and Gertrud',['leopold-bruckner','sara-hacker','breindel-bruckner','alex-bruckner','david-bruckner']],
   ['1944','Alex registered for the draft while a student at Dobbins Vocational School, and entered the Army here, 25 Jul',['alex-bruckner']],
   ['1947–50','Akiva married Breindel (Gertrude) Bruckner (Pennsylvania county marriage record)',['akiva-weinberger','breindel-bruckner']],
+  ['1950','Census: Leopold (wine maker), Sara, Alex (television repairman) and David (movie usher) at 4813 N. Marshall St., 18 Apr',['leopold-bruckner','sara-hacker','alex-bruckner','david-bruckner']],
   ['1952','Akiva naturalized, 15 Dec; living on Ruscomb St.',['akiva-weinberger']]]},
  {id:'teaneck',name:'Teaneck',alt:'New Jersey',lat:40.8976,lon:-74.0159,ev:[
   ['1999','Akiva Josef Weinberger died, 30 Mar',['akiva-weinberger']]]},

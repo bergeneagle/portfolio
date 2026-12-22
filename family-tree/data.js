@@ -150,13 +150,25 @@ window.PEOPLE=[
 "src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
 "yr": "1944",
 "url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "jdc-bruckner",
+"title": "JDC card, case no. 220: beneficiaries Gertrude and Sara Bruckner",
+"src": "American Jewish Joint Distribution Committee (JDC) records, card file (image from the family)"
+},
+{
+"img": "jdc-bruckner-full",
+"title": "JDC card, case no. 220, full microfilm frame",
+"src": "American Jewish Joint Distribution Committee (JDC) records, card file (image from the family)"
 }
 ],
 "stories": [],
 "facts": [
 "Born 21 Mar 1924 in Deutschkreutz, Austria; listed as a student in Vienna, 1939",
 "Called Gertrud or Trude in the Vienna emigration file; emigrated with her mother Sarah",
-"Leopold’s 1944 naturalization petition gives her birth date as 21 Jul 1924 and says she was then living in New York"
+"Leopold’s 1944 naturalization petition gives her birth date as 21 Jul 1924 and says she was then living in New York",
+"Not living with her parents and brothers at the 1950 census",
+"Named with her mother Sara as beneficiaries on a JDC card, case no. 220. The depositor and the addresses are blank and the card is undated; it probably concerns money deposited toward their passage in 1940 (not yet confirmed)"
 ],
 "photos": [],
 "bio": [
@@ -186,7 +198,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "30 MAR 1999",
-"place": "Teaneck, NJ, United States"
+"place": "Teaneck, NJ, United States",
+"heb": "Hebrew date 13 Nissan 5759, or 14 Nissan if death came after sundown"
 }
 },
 "marr": null,
@@ -483,6 +496,20 @@ window.PEOPLE=[
 "src": "Arisierungsakten, Landeshauptmannschaft Niederösterreich",
 "yr": "1938",
 "sum": "An archive finding aid, not the file itself: the list of Nazi “Aryanization” files for northern Burgenland, kept in the Lower Austrian Provincial Archive. It lists file No. 433, “Bruckner & Spiegel; Spiegel Emanuel”, Deutschkreutz (box 2), which is Leopold’s business, and many Hacker files from Deutschkreutz and nearby towns that may be Sarah’s relatives."
+},
+{
+"img": "census1950-bruckner",
+"title": "1950 census: the Bruckner household, 4813 N. Marshall St., Philadelphia (lines 17–20)",
+"src": "1950 U.S. Census, Philadelphia, Pennsylvania, E.D. 51-2838, sheet 15, lines 17–20 (scan from the family)",
+"url": "docs/census1950-bruckner.pdf",
+"yr": "1950"
+},
+{
+"img": "census1950-bruckner-page",
+"title": "1950 census, full page (sheet 15)",
+"src": "1950 U.S. Census, Philadelphia, Pennsylvania, E.D. 51-2838, sheet 15, lines 17–20 (scan from the family)",
+"url": "docs/census1950-bruckner.pdf",
+"yr": "1950"
 }
 ],
 "stories": [
@@ -512,7 +539,8 @@ window.PEOPLE=[
 "Living in Pennsylvania from October 1940; his witnesses had known him in Philadelphia since 1 Nov 1940",
 "In 1944 he lived at 652 W. Rockland St., Philadelphia, and worked as a winery foreman. Described as 5 ft 4 in, 185 lb, brown eyes and brown hair; “stateless, last of Austria”",
 "Married Sarah Hacker at Deutschkreutz on 12 Nov 1923 (petition for naturalization)",
-"Petitioned for naturalization in Philadelphia on 21 Sep 1944 (petition No. 181143) and took the oath of allegiance on 21 Nov 1944 (certificate No. 6328956). Witnesses: Charles G. Cooper, court officer, and Hermina Gottlieb, housewife"
+"Petitioned for naturalization in Philadelphia on 21 Sep 1944 (petition No. 181143) and took the oath of allegiance on 21 Nov 1944 (certificate No. 6328956). Witnesses: Charles G. Cooper, court officer, and Hermina Gottlieb, housewife",
+"1950 census: head of household at 4813 N. Marshall St., Philadelphia; wine maker at a wine plant, 40 hours a week; naturalized. His age is given as 54 (he would have been 55)"
 ],
 "photos": [
 {
@@ -661,6 +689,23 @@ window.PEOPLE=[
 "src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
 "yr": "1944",
 "url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "census1950-bruckner",
+"title": "1950 census: the Bruckner household, 4813 N. Marshall St., Philadelphia (lines 17–20)",
+"src": "1950 U.S. Census, Philadelphia, Pennsylvania, E.D. 51-2838, sheet 15, lines 17–20 (scan from the family)",
+"url": "docs/census1950-bruckner.pdf",
+"yr": "1950"
+},
+{
+"img": "jdc-bruckner",
+"title": "JDC card, case no. 220: beneficiaries Gertrude and Sara Bruckner",
+"src": "American Jewish Joint Distribution Committee (JDC) records, card file (image from the family)"
+},
+{
+"img": "jdc-bruckner-full",
+"title": "JDC card, case no. 220, full microfilm frame",
+"src": "American Jewish Joint Distribution Committee (JDC) records, card file (image from the family)"
 }
 ],
 "stories": [],
@@ -672,7 +717,9 @@ window.PEOPLE=[
 "Her maiden name, Hacker, is confirmed by her Vienna emigration file (IKG processing sheet: “Sarah Brückner born Hacker”); her parents are not named in any record found so far",
 "Possible relatives, not yet confirmed: Hacker owners from Deutschkreutz in the 1938 Aryanization index were Anna, Wilhelm, Alexander, Emil, Ignaz, Julia, Laura, Rosalia, Koloman and Rosa Hacker (Sara named a son Alexander)",
 "Probably a daughter of Max (Mordechai) Hacker and Laura, née Pfalzer, of Deutschkreutz (not yet confirmed)",
-"Married Leopold Bruckner at Deutschkreutz on 12 Nov 1923; entered the U.S. at Seattle on 17 Nov 1940 (Leopold’s 1944 naturalization petition)"
+"Married Leopold Bruckner at Deutschkreutz on 12 Nov 1923; entered the U.S. at Seattle on 17 Nov 1940 (Leopold’s 1944 naturalization petition)",
+"1950 census: at 4813 N. Marshall St., Philadelphia, keeping house; naturalized. Her age is given as 51 (she would have been 53)",
+"Named with her daughter Gertrude as beneficiaries on a JDC card, case no. 220. The depositor and the addresses are blank and the card is undated; it probably concerns money deposited toward their passage in 1940 (not yet confirmed)"
 ],
 "photos": [],
 "bio": [
@@ -707,7 +754,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "18 JUN 1944",
-"place": "Auschwitz, Oswiecim, Malopolskie, Poland"
+"place": "Auschwitz, Oswiecim, Malopolskie, Poland",
+"heb": "Hebrew date 27 Sivan 5704, or 28 Sivan if death came after sundown"
 }
 },
 "marr": {
@@ -890,7 +938,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "18 JUN 1944",
-"place": "KZ Auschwitz-Birkenau, Oswiecim, Lesser Poland Voivodeship, Poland"
+"place": "KZ Auschwitz-Birkenau, Oswiecim, Lesser Poland Voivodeship, Poland",
+"heb": "Hebrew date 27 Sivan 5704, or 28 Sivan if death came after sundown"
 }
 },
 "marr": {
@@ -1051,7 +1100,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "25 FEB 1925",
-"place": ""
+"place": "",
+"heb": "Hebrew date 1 Adar 5685, or 2 Adar if death came after sundown"
 },
 "BURI": {
 "date": "",
@@ -1355,7 +1405,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "1 SEP 1923",
-"place": "Bratislava, Bratislava Region, Slovakia"
+"place": "Bratislava, Bratislava Region, Slovakia",
+"heb": "Hebrew date 20 Elul 5683, or 21 Elul if death came after sundown"
 }
 },
 "marr": {
@@ -1549,7 +1600,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "4 SEP 1912",
-"place": "Bratislava, Bratislava Region, Slovakia"
+"place": "Bratislava, Bratislava Region, Slovakia",
+"heb": "Hebrew date 22 Elul 5672, or 23 Elul if death came after sundown"
 }
 },
 "marr": {
@@ -1679,7 +1731,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "1 MAR 1893",
-"place": ""
+"place": "",
+"heb": "Hebrew date 13 Adar 5653, or 14 Adar if death came after sundown"
 },
 "BURI": {
 "date": "",
@@ -1774,7 +1827,8 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "22 MAR 1903",
-"place": "Negrești-Oaș, Satu Mare County, Romania"
+"place": "Negrești-Oaș, Satu Mare County, Romania",
+"heb": "Hebrew date 23 Adar 5663, or 24 Adar if death came after sundown"
 }
 },
 "marr": null,
@@ -1860,7 +1914,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "18 MAY 1891",
-"place": "Kolomyia, Ukraine"
+"place": "Kolomyia, Ukraine",
+"heb": "Hebrew date 10 Iyar 5651, or 11 Iyar if death came after sundown"
 },
 "BURI": {
 "date": "",
@@ -2131,7 +2186,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "8 OCT 1862",
-"place": "Szikszó, Hungary"
+"place": "Szikszó, Hungary",
+"heb": "Hebrew date 14 Tishrei 5623, or 15 Tishrei if death came after sundown"
 }
 },
 "marr": {
@@ -2191,7 +2247,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "18 APR 1883",
-"place": "Bratislava, Bratislava Region, Slovakia"
+"place": "Bratislava, Bratislava Region, Slovakia",
+"heb": "Hebrew date 11 Nissan 5643, or 12 Nissan if death came after sundown"
 }
 },
 "marr": null,
@@ -2660,7 +2717,8 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "11 MAR 1905",
-"place": "Pressburgh / Bratislava, Czechoslovakia"
+"place": "Pressburgh / Bratislava, Czechoslovakia",
+"heb": "Hebrew date 4 Adar II 5665, or 5 Adar II if death came after sundown"
 }
 },
 "marr": null,
@@ -2710,7 +2768,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "25 JAN 1850",
-"place": "Šaštín, Šaštín - Stráže, Trnava Region, Slovakia"
+"place": "Šaštín, Šaštín - Stráže, Trnava Region, Slovakia",
+"heb": "Hebrew date 12 Shevat 5610, or 13 Shevat if death came after sundown"
 }
 },
 "marr": null,
@@ -2841,7 +2900,8 @@ window.PEOPLE=[
 "Overseas 1 Jan to 10 Jul 1945; wounded in Germany and awarded the Purple Heart (National Jewish Welfare Board cards)",
 "Sailed home from Le Havre with Company G, 347th Infantry, 87th Infantry Division, staged at Camp Lucky Strike; landed in New York 10 or 11 Jul 1945",
 "Not on the published Company G roster, so he may have joined the unit only after V-E Day for the trip home",
-"In England by 4 Mar 1940 (his father’s declaration of intention); listed as serving in the U.S. Army in 1944 (his father’s naturalization petition)"
+"In England by 4 Mar 1940 (his father’s declaration of intention); listed as serving in the U.S. Army in 1944 (his father’s naturalization petition)",
+"1950 census: living with his parents at 4813 N. Marshall St., age 24, never married; television repairman at a retail television store, 40 hours a week; naturalized"
 ],
 "stories": [],
 "recs": [
@@ -2929,6 +2989,13 @@ window.PEOPLE=[
 "src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
 "yr": "1940",
 "url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "census1950-bruckner",
+"title": "1950 census: the Bruckner household, 4813 N. Marshall St., Philadelphia (lines 17–20)",
+"src": "1950 U.S. Census, Philadelphia, Pennsylvania, E.D. 51-2838, sheet 15, lines 17–20 (scan from the family)",
+"url": "docs/census1950-bruckner.pdf",
+"yr": "1950"
 }
 ],
 "photos": [],
@@ -2970,7 +3037,8 @@ window.PEOPLE=[
 "facts": [
 "Brother of Breindel (Gertrude). Not in the Geni export; added from the records",
 "Listed with his parents in the 1939 Vienna petitions, and sailed from the U.K. with Alex",
-"In England by 4 Mar 1940 (his father’s declaration of intention); living in Philadelphia in 1944"
+"In England by 4 Mar 1940 (his father’s declaration of intention); living in Philadelphia in 1944",
+"1950 census: living with his parents at 4813 N. Marshall St., age 20, never married; usher at a movie house, 28 hours a week; not yet naturalized"
 ],
 "stories": [],
 "recs": [
@@ -3003,6 +3071,13 @@ window.PEOPLE=[
 "src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
 "yr": "1940",
 "url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "census1950-bruckner",
+"title": "1950 census: the Bruckner household, 4813 N. Marshall St., Philadelphia (lines 17–20)",
+"src": "1950 U.S. Census, Philadelphia, Pennsylvania, E.D. 51-2838, sheet 15, lines 17–20 (scan from the family)",
+"url": "docs/census1950-bruckner.pdf",
+"yr": "1950"
 }
 ],
 "photos": [],
@@ -3165,7 +3240,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "3 MAY 1995",
-"place": ""
+"place": "",
+"heb": "Hebrew date 3 Iyar 5755 (from his headstone); if death came after sundown, the regular date is the evening before"
 },
 "BURI": {
 "date": "",
@@ -3486,7 +3562,13 @@ window.PEOPLE=[
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"DEAT": {
+"date": "28 FEB 2012",
+"place": "Brooklyn, New York (very likely; not yet confirmed)",
+"heb": "Hebrew date 5 Adar 5772, or 6 Adar if death came after sundown"
+}
+},
 "marr": null,
 "note": "",
 "geni": [],
@@ -3604,7 +3686,8 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "25 MAY 1944",
-"place": "Auschwitz-Birkenau"
+"place": "Auschwitz-Birkenau",
+"heb": "Hebrew date 3 Sivan 5704, or 4 Sivan if death came after sundown"
 }
 },
 "marr": null,
@@ -3673,7 +3756,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "18 JUN 1944",
-"place": "Auschwitz-Birkenau"
+"place": "Auschwitz-Birkenau",
+"heb": "Hebrew date 27 Sivan 5704, or 28 Sivan if death came after sundown"
 }
 },
 "marr": null,
@@ -4051,7 +4135,8 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "2 SEP 2022",
-"place": "Fort Lee, New Jersey"
+"place": "Fort Lee, New Jersey",
+"heb": "Hebrew date 6 Elul 5782, or 7 Elul if death came after sundown"
 },
 "BIRT": {
 "date": "22 FEB 1939",
@@ -4525,7 +4610,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "1 NOV 1930",
-"place": "Budapest, Hungary"
+"place": "Budapest, Hungary",
+"heb": "Hebrew date 10 Cheshvan 5691, or 11 Cheshvan if death came after sundown"
 }
 },
 "marr": null,
@@ -4640,7 +4726,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "30 DEC 1933",
-"place": "Budapest, Hungary"
+"place": "Budapest, Hungary",
+"heb": "Hebrew date 12 Tevet 5694, or 13 Tevet if death came after sundown"
 }
 },
 "marr": null,
@@ -4677,7 +4764,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "27 MAY 1944",
-"place": "Auschwitz"
+"place": "Auschwitz",
+"heb": "Hebrew date 5 Sivan 5704, or 6 Sivan if death came after sundown"
 }
 },
 "marr": null,
@@ -4741,7 +4829,8 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "27 MAY 1944",
-"place": "Auschwitz"
+"place": "Auschwitz",
+"heb": "Hebrew date 5 Sivan 5704, or 6 Sivan if death came after sundown"
 }
 },
 "marr": null,
@@ -6104,7 +6193,8 @@ window.PEOPLE=[
 "Lew Omens",
 "Lou Omens",
 "Louis Omens",
-"Lewis Omens"
+"Lewis Omens",
+"Nachum Leib Omens"
 ],
 "alt": [],
 "nick": [],
@@ -6114,12 +6204,23 @@ window.PEOPLE=[
 "BIRT": {
 "date": "10 APR 1901",
 "place": "Chicago, Cook County, Illinois"
+},
+"DEAT": {
+"date": "24 DEC 1993",
+"place": "",
+"heb": "Hebrew date 10 Tevet 5754 (from his headstone); if death came after sundown, the regular date is the evening before"
+},
+"BURI": {
+"date": "",
+"place": "Waldheim Cemetery, Forest Park, Cook County, Illinois"
 }
 },
 "marr": null,
-"note": "Sources: WWII draft registration card, Chicago Local Board 114, registered 16 Feb 1942 ( https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R ); 1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, line 19 ( https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ).",
+"note": "Sources: WWII draft registration card, Chicago Local Board 114, registered 16 Feb 1942 ( https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R ); 1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, line 19 ( https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Headstone: https://www.findagrave.com/memorial/130231385/lew-omens (photo from the family).",
 "geni": [],
-"parents": [],
+"parents": [
+"abraham-omens"
+],
 "facts": [
 "Father of Barbara Jo Anne Farkas, née Omens; Barbara was his only child",
 "Born 10 April 1901 in Chicago (his WWII draft card, which he signed “Lew Omens”)",
@@ -6128,10 +6229,20 @@ window.PEOPLE=[
 "The card gives his age as 41, though the birth date makes him 40; the 1950 census age is written over and reads 42 or 49. The draft card’s date of birth is used here",
 "In the 1950 census, “Lou Omens”, head of household in Chicago; he and Esther were both proprietors of a ladies’ wear shop",
 "His parents were both born in the United States (1950 census sample line); finished 8th grade",
-"In 1942 and 1950 the family lived at 1240 S. Lawndale Avenue, Chicago (draft card and census)"
+"In 1942 and 1950 the family lived at 1240 S. Lawndale Avenue, Chicago (draft card and census)",
+"Hebrew name Nachum Leib ben Avraham (headstone)",
+"Died 10 Tevet 5754, which is 24 December 1993 (headstone); buried beside his wife Esther",
+"His headstone gives his birth year as 1901, matching his draft card",
+"Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas"
 ],
 "stories": [],
 "recs": [
+{
+"img": "grave-omens",
+"title": "Headstone of Lew and Esther Omens",
+"src": "Family photo; Find a Grave memorial 130231385",
+"url": "https://www.findagrave.com/memorial/130231385/lew-omens"
+},
 {
 "img": "draft-lew-omens",
 "title": "Lew Omens’s World War II draft registration card, 16 February 1942",
@@ -6155,14 +6266,15 @@ window.PEOPLE=[
 }
 ],
 "bio": [
-"Lew (Louis) Omens was born in Chicago on 10 April 1901 to American-born parents. When he registered for the World War II draft in February 1942 he was working for Sears, Roebuck & Co. at its West Side headquarters, and he named his wife Esther as his contact. Their only child, Barbara, was born in 1939. By 1950 Lew and Esther ran their own ladies’ wear shop, and the family lived in Chicago’s Lawndale neighborhood."
+"Lew (Louis) Omens was born in Chicago on 10 April 1901 to American-born parents. When he registered for the World War II draft in February 1942 he was working for Sears, Roebuck & Co. at its West Side headquarters, and he named his wife Esther as his contact. Their only child, Barbara, was born in 1939. By 1950 Lew and Esther ran their own ladies’ wear shop, and the family lived in Chicago’s Lawndale neighborhood. He died on 24 December 1993 (10 Tevet 5754), six months after Esther, and is buried beside her; his Hebrew name was Nachum Leib son of Avraham."
 ]
 },
 {
 "id": "esther-omens",
 "name": "Esther Omens",
 "names": [
-"Esther Omens"
+"Esther Omens",
+"Esther bat David"
 ],
 "alt": [],
 "nick": [],
@@ -6170,23 +6282,44 @@ window.PEOPLE=[
 "occu": "Proprietor of a ladies’ wear shop",
 "ev": {
 "BIRT": {
-"date": "ABT 1910",
+"date": "ABT 1903",
 "place": "Russia"
+},
+"DEAT": {
+"date": "16 JUN 1993",
+"place": "",
+"heb": "Hebrew date 27 Sivan 5753 (from her headstone); if death came after sundown, the regular date is the evening before"
+},
+"BURI": {
+"date": "",
+"place": "Waldheim Cemetery, Forest Park, Cook County, Illinois"
 }
 },
 "marr": null,
-"note": "Source: 1950 U.S. census, Chicago, Cook County, Illinois, E.D. 103-2319, sheet 74, lines 19–21 (FamilySearch, image 26 of 30: https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Her name was first remembered by the family.",
+"note": "Source: 1950 U.S. census, Chicago, Cook County, Illinois, E.D. 103-2319, sheet 74, lines 19–21 (FamilySearch, image 26 of 30: https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Her name was first remembered by the family. Headstone: https://www.findagrave.com/memorial/130231385/lew-omens (photo from the family).",
 "geni": [],
-"parents": [],
+"parents": [
+"david-esther-father"
+],
 "facts": [
 "Mother of Barbara Jo Anne Farkas, née Omens, and wife of Lou Omens",
 "Named by her husband Lew as his contact on his 1942 draft card",
 "Listed as Esther, wife, 40, born in Russia and a naturalized citizen, in the 1950 census of Chicago",
 "Ran a ladies’ wear shop with her husband; worked 50 weeks in 1949",
-"Her maiden name is not yet known"
+"Her maiden name is not yet known",
+"Hebrew name Esther bat David (headstone)",
+"Died 27 Sivan 5753, which is 16 June 1993 (headstone)",
+"Her headstone gives her birth year as 1903 (the last digit is partly hidden by grass); the 1950 census age of 40 would put it about 1910. The headstone year is used here",
+"Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas"
 ],
 "stories": [],
 "recs": [
+{
+"img": "grave-omens",
+"title": "Headstone of Lew and Esther Omens",
+"src": "Family photo; Find a Grave memorial 130231385",
+"url": "https://www.findagrave.com/memorial/130231385/lew-omens"
+},
 {
 "img": "census1950-omens",
 "title": "1950 census, Chicago: Lou Omens (head), Esther (wife) and Barbra (daughter, 11), at 1240 S. Lawndale Ave",
@@ -6203,7 +6336,72 @@ window.PEOPLE=[
 }
 ],
 "bio": [
-"Esther Omens was born in Russia in about 1910 and came to the United States, where she became a citizen. She married Lou Omens and they had one child, Barbara, born in Chicago in 1939. In 1950 the family lived in Lawndale, and Esther and Lou were both proprietors of their ladies’ wear shop."
+"Esther Omens was born in Russia in about 1910 and came to the United States, where she became a citizen. She married Lou Omens and they had one child, Barbara, born in Chicago in 1939. In 1950 the family lived in Lawndale, and Esther and Lou were both proprietors of their ladies’ wear shop. She died on 16 June 1993 (27 Sivan 5753); her headstone, shared with Lew, gives her Hebrew name as Esther daughter of David."
 ]
+},
+{
+"alt": [],
+"nick": [],
+"occu": "",
+"ev": {},
+"marr": null,
+"geni": [],
+"parents": [],
+"stories": [],
+"recs": [
+{
+"img": "grave-omens",
+"title": "Headstone of Lew and Esther Omens",
+"src": "Family photo; Find a Grave memorial 130231385",
+"url": "https://www.findagrave.com/memorial/130231385/lew-omens"
+}
+],
+"id": "abraham-omens",
+"name": "Abraham Omens",
+"names": [
+"Abraham Omens",
+"Avraham Omens"
+],
+"sex": "M",
+"facts": [
+"Father of Lew (Nachum Leib) Omens, named on Lew’s headstone as Avraham",
+"Born in the United States, according to the 1950 census sample line for Lew"
+],
+"bio": [
+"Abraham (Avraham) Omens was the father of Lew Omens, and so Barbara Farkas’s grandfather. He is known from Lew’s Hebrew name on his headstone, Nachum Leib son of Avraham. The 1950 census says both of Lew’s parents were born in the United States."
+],
+"note": "Source: headstone of Lew Omens ( https://www.findagrave.com/memorial/130231385/lew-omens ); 1950 census sample line for Lew Omens."
+},
+{
+"alt": [],
+"nick": [],
+"occu": "",
+"ev": {},
+"marr": null,
+"geni": [],
+"parents": [],
+"stories": [],
+"recs": [
+{
+"img": "grave-omens",
+"title": "Headstone of Lew and Esther Omens",
+"src": "Family photo; Find a Grave memorial 130231385",
+"url": "https://www.findagrave.com/memorial/130231385/lew-omens"
+}
+],
+"id": "david-esther-father",
+"name": "David",
+"names": [
+"David"
+],
+"sex": "M",
+"facts": [
+"Father of Esther Omens, named on her headstone (Esther bat David)",
+"His surname, which would be Esther’s maiden name, is not yet known"
+],
+"bio": [
+"David was the father of Esther Omens, Barbara Farkas’s mother. His name is known from Esther’s headstone. He was presumably from Russia, where Esther was born, but his surname is not yet known."
+],
+"note": "Source: headstone of Esther Omens ( https://www.findagrave.com/memorial/130231385/lew-omens )."
 }
 ];
