@@ -143,12 +143,20 @@ window.PEOPLE=[
 "img": "bb-03",
 "title": "Emigration questionnaire, Leopold Bruckner, June 1939",
 "src": "Bruckner family emigration file, IKG Vienna (translated)"
+},
+{
+"img": "leo-nat-1",
+"title": "Leopold’s petition for naturalization, 1944, listing Gertrude",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1944",
+"url": "docs/leopold-bruckner-naturalization.pdf"
 }
 ],
 "stories": [],
 "facts": [
 "Born 21 Mar 1924 in Deutschkreutz, Austria; listed as a student in Vienna, 1939",
-"Called Gertrud or Trude in the Vienna emigration file; emigrated with her mother Sarah"
+"Called Gertrud or Trude in the Vienna emigration file; emigrated with her mother Sarah",
+"Leopold’s 1944 naturalization petition gives her birth date as 21 Jul 1924 and says she was then living in New York"
 ],
 "photos": [],
 "bio": [
@@ -337,7 +345,7 @@ window.PEOPLE=[
 ],
 "nick": [],
 "sex": "M",
-"occu": "",
+"occu": "Winery foreman (1944)",
 "ev": {
 "BIRT": {
 "date": "11 JUN 1894",
@@ -348,7 +356,10 @@ window.PEOPLE=[
 "place": ""
 }
 },
-"marr": null,
+"marr": {
+"date": "12 NOV 1923",
+"place": "Deutschkreutz, Burgenland, Austria"
+},
 "note": "",
 "geni": [],
 "parents": [
@@ -357,6 +368,27 @@ window.PEOPLE=[
 "name": "Leopold Bruckner",
 "alt": [],
 "recs": [
+{
+"img": "leo-decl",
+"title": "Declaration of intention No. 140208, Bronx, 4 Mar 1940, with his certificate of arrival (SS Europa, New York, 27 Jul 1939)",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1940",
+"url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "leo-nat-1",
+"title": "Petition for naturalization No. 181143, Philadelphia, 1944, page 1",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1944",
+"url": "docs/leopold-bruckner-naturalization.pdf"
+},
+{
+"img": "leo-nat-2",
+"title": "Petition for naturalization No. 181143, page 2: witnesses and oath of allegiance, 21 Nov 1944",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1944",
+"url": "docs/leopold-bruckner-naturalization.pdf"
+},
 {
 "img": "leo-news",
 "title": "Newspaper clipping: “Reunion Delayed by Prison Camp” / “Refugee Family Reunited”, Philadelphia, 27 Nov 1940",
@@ -474,13 +506,25 @@ window.PEOPLE=[
 "His business was the firm Bruckner & Spiegel in Deutschkreutz (confirmed by the family). Its Aryanization file is No. 433, “Bruckner & Spiegel; Spiegel Emanuel”, box 2, in the Lower Austrian Provincial Archive",
 "Living in Vienna from June 1938; held in the Dachau and Buchenwald camps in early 1939, while the family tried to buy passage to Shanghai to free him",
 "Sister Frida Bruckner lived at 785 Hewitt Place, New York; brothers Oswald and Oskar wrote petitions on his behalf",
-"By November 1940 he was in Philadelphia at 4833 N. Marshall St., working for the Atlas Import & Export Co. on W. Rockland St.; an American sponsor had guaranteed his livelihood when he arrived in September 1939. His family was reunited there in late November 1940"
+"By November 1940 he was in Philadelphia at 4833 N. Marshall St., working for the Atlas Import & Export Co. on W. Rockland St.; an American sponsor had guaranteed his livelihood when he arrived (the 1940 newspaper says September 1939, but his certificate of arrival shows he landed in New York on 27 Jul 1939). His family was reunited there in late November 1940",
+"Sailed from Southampton on the SS Europa and landed in New York on 27 Jul 1939 (certificate of arrival No. 2-704459)",
+"Declared his intention to become a citizen on 4 Mar 1940 at the Supreme Court, Bronx County, New York (declaration No. 140208). He then gave Gertrude as living in Germany (Vienna) and Alexander and David as living in England",
+"Living in Pennsylvania from October 1940; his witnesses had known him in Philadelphia since 1 Nov 1940",
+"In 1944 he lived at 652 W. Rockland St., Philadelphia, and worked as a winery foreman. Described as 5 ft 4 in, 185 lb, brown eyes and brown hair; “stateless, last of Austria”",
+"Married Sarah Hacker at Deutschkreutz on 12 Nov 1923 (petition for naturalization)",
+"Petitioned for naturalization in Philadelphia on 21 Sep 1944 (petition No. 181143) and took the oath of allegiance on 21 Nov 1944 (certificate No. 6328956). Witnesses: Charles G. Cooper, court officer, and Hermina Gottlieb, housewife"
 ],
-"photos": [],
+"photos": [
+{
+"img": "leo-photo-1940",
+"title": "Leopold Bruckner, signed photo from his declaration of intention, 4 Mar 1940",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)"
+}
+],
 "bio": [
 "Leopold (Leo) Bruckner was born in Deutschkreutz on 11 June 1894. His business was Bruckner & Spiegel, a liqueur, spirits and ice firm in Deutschkreutz with its own distillery, run with the Spiegel family. He spoke German and Hungarian, and married Sara Hacker of the same town; their children were Gertrud (Breindel), Alexander and David.",
 "After the Anschluss in March 1938 the business was seized and placed under a commissar (the Nazi file on it, No. 433 “Bruckner & Spiegel; Spiegel Emanuel”, survives in the Lower Austrian archive), and the family moved to Vienna. By 3 May 1938 an American trade commissioner was reporting to Washington that “Bruckner Leopold, Deutsch Kreutz, 1894” was among about 70 Burgenland Jews arrested in the city as “without means.” He spent some 14 months in Dachau and Buchenwald while his brother Oswald petitioned for money to buy him a ticket to Shanghai, which would have won his release.",
-"He was back in Vienna by June 1939, holding a U.S. visa and a British transit visa, and reached America that September with a sponsor’s guarantee. By November 1940 he was working for the Atlas Import & Export Co. in Philadelphia, and his wife and three children had all joined him. “My first concern,” he told a reporter, “will be to become a citizen of the United States.” He died in August 1971."
+"He was back in Vienna by June 1939, holding a U.S. visa and a British transit visa. He sailed from Southampton on the Europa and landed in New York on 27 July 1939, and on 4 March 1940 he declared his intention to become a citizen in the Bronx; by then his sons were in England and his wife and daughter were still in Vienna. He moved to Philadelphia in October 1940, and by November he was working for the Atlas Import & Export Co. there, and his wife and three children had all joined him. “My first concern,” he told a reporter, “will be to become a citizen of the United States.” He did so on 21 November 1944, while working as a winery foreman and living on W. Rockland St. He died in August 1971."
 ],
 "tl": [
 [
@@ -499,7 +543,8 @@ window.PEOPLE=[
 "1971",
 "Died in August"
 ]
-]
+],
+"photo": "img/av-leopold.jpg"
 },
 {
 "id": "sara-hacker",
@@ -515,7 +560,10 @@ window.PEOPLE=[
 "place": "Deutschkreutz, Burgenland, Austria"
 }
 },
-"marr": null,
+"marr": {
+"date": "12 NOV 1923",
+"place": "Deutschkreutz, Burgenland, Austria"
+},
 "note": "",
 "geni": [],
 "parents": [
@@ -606,6 +654,13 @@ window.PEOPLE=[
 "title": "IKG processing sheet, Sarah née Hacker",
 "src": "Bruckner family emigration file, IKG Vienna (translated)",
 "yr": "1939–40"
+},
+{
+"img": "leo-nat-1",
+"title": "Leopold’s petition for naturalization, 1944: their marriage and her arrival at Seattle",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1944",
+"url": "docs/leopold-bruckner-naturalization.pdf"
 }
 ],
 "stories": [],
@@ -616,7 +671,8 @@ window.PEOPLE=[
 "Sailed with Gertrud from Yokohama to Seattle on the NYK liner Hikawa Maru in 1940 (confirmed by the family)",
 "Her maiden name, Hacker, is confirmed by her Vienna emigration file (IKG processing sheet: “Sarah Brückner born Hacker”); her parents are not named in any record found so far",
 "Possible relatives, not yet confirmed: Hacker owners from Deutschkreutz in the 1938 Aryanization index were Anna, Wilhelm, Alexander, Emil, Ignaz, Julia, Laura, Rosalia, Koloman and Rosa Hacker (Sara named a son Alexander)",
-"Probably a daughter of Max (Mordechai) Hacker and Laura, née Pfalzer, of Deutschkreutz (not yet confirmed)"
+"Probably a daughter of Max (Mordechai) Hacker and Laura, née Pfalzer, of Deutschkreutz (not yet confirmed)",
+"Married Leopold Bruckner at Deutschkreutz on 12 Nov 1923; entered the U.S. at Seattle on 17 Nov 1940 (Leopold’s 1944 naturalization petition)"
 ],
 "photos": [],
 "bio": [
@@ -2784,7 +2840,8 @@ window.PEOPLE=[
 "Trained with Company A, 35th Infantry Training Battalion, Camp Croft; naturalized at Spartanburg, 29 Sep 1944",
 "Overseas 1 Jan to 10 Jul 1945; wounded in Germany and awarded the Purple Heart (National Jewish Welfare Board cards)",
 "Sailed home from Le Havre with Company G, 347th Infantry, 87th Infantry Division, staged at Camp Lucky Strike; landed in New York 10 or 11 Jul 1945",
-"Not on the published Company G roster, so he may have joined the unit only after V-E Day for the trip home"
+"Not on the published Company G roster, so he may have joined the unit only after V-E Day for the trip home",
+"In England by 4 Mar 1940 (his father’s declaration of intention); listed as serving in the U.S. Army in 1944 (his father’s naturalization petition)"
 ],
 "stories": [],
 "recs": [
@@ -2865,6 +2922,13 @@ window.PEOPLE=[
 "title": "Petition to emigrate to Shanghai, lists sons Alexander and David",
 "src": "Bruckner family emigration file, IKG Vienna (translated)",
 "yr": "1939"
+},
+{
+"img": "leo-decl",
+"title": "Leopold’s declaration of intention, 1940, listing the boys in England",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1940",
+"url": "docs/leopold-bruckner-naturalization.pdf"
 }
 ],
 "photos": [],
@@ -2905,7 +2969,8 @@ window.PEOPLE=[
 "sibling": true,
 "facts": [
 "Brother of Breindel (Gertrude). Not in the Geni export; added from the records",
-"Listed with his parents in the 1939 Vienna petitions, and sailed from the U.K. with Alex"
+"Listed with his parents in the 1939 Vienna petitions, and sailed from the U.K. with Alex",
+"In England by 4 Mar 1940 (his father’s declaration of intention); living in Philadelphia in 1944"
 ],
 "stories": [],
 "recs": [
@@ -2931,6 +2996,13 @@ window.PEOPLE=[
 "title": "Petition to emigrate to Shanghai, lists sons Alexander and David",
 "src": "Bruckner family emigration file, IKG Vienna (translated)",
 "yr": "1939"
+},
+{
+"img": "leo-decl",
+"title": "Leopold’s declaration of intention, 1940, listing the boys in England",
+"src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)",
+"yr": "1940",
+"url": "docs/leopold-bruckner-naturalization.pdf"
 }
 ],
 "photos": [],
