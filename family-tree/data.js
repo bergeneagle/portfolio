@@ -2881,6 +2881,11 @@ window.PEOPLE=[
 "BIRT": {
 "date": "22 FEB 1926",
 "place": "Deutschkreutz, Austria"
+},
+"DEAT": {
+"date": "20 DEC 2001",
+"place": "",
+"heb": "Hebrew date 5 Tevet 5762, or 6 Tevet if death came after sundown"
 }
 },
 "marr": null,
@@ -2901,7 +2906,8 @@ window.PEOPLE=[
 "Sailed home from Le Havre with Company G, 347th Infantry, 87th Infantry Division, staged at Camp Lucky Strike; landed in New York 10 or 11 Jul 1945",
 "Not on the published Company G roster, so he may have joined the unit only after V-E Day for the trip home",
 "In England by 4 Mar 1940 (his father’s declaration of intention); listed as serving in the U.S. Army in 1944 (his father’s naturalization petition)",
-"1950 census: living with his parents at 4813 N. Marshall St., age 24, never married; television repairman at a retail television store, 40 hours a week; naturalized"
+"1950 census: living with his parents at 4813 N. Marshall St., age 24, never married; television repairman at a retail television store, 40 hours a week; naturalized",
+"Died 20 Dec 2001 (veterans’ death record, which gives the same birth date and Army service dates, 25 Jul 1944 to 24 Jun 1946)"
 ],
 "stories": [],
 "recs": [
@@ -3001,7 +3007,7 @@ window.PEOPLE=[
 "photos": [],
 "bio": [
 "Alexander (Alex) Bruckner was born in Deutschkreutz on 22 February 1926. In 1938 he was driven to Vienna with his family; by 1940 he and his brother David were in London, probably sent there on a Kindertransport, though that is not yet documented. The two boys sailed from Liverpool on the Samaria on 7 November 1940 and landed in New York on 19 November, a week before their mother and sister reached Philadelphia.",
-"At 18 he registered for the draft while a student at Dobbins Vocational School. He entered the Army on 25 July 1944 at New Cumberland, Pennsylvania, and trained with Company A, 35th Infantry Training Battalion, at Camp Croft, South Carolina, where he was naturalized at Spartanburg on 29 September. He served in Europe from 1 January to 10 July 1945 as a private first class and automatic rifleman, was wounded in Germany, and received the Purple Heart. In July 1945 he sailed home from Le Havre with Company G, 347th Infantry, 87th Infantry Division, landing in New York on 10 or 11 July, and he was discharged at Fort Meade, Maryland, on 24 June 1946. When and where he was wounded is not known, nor whether he fought with the 87th, which went through the Battle of the Bulge and across Germany to Plauen, or joined Company G only after V-E Day: he is not on the company’s published roster."
+"At 18 he registered for the draft while a student at Dobbins Vocational School. He entered the Army on 25 July 1944 at New Cumberland, Pennsylvania, and trained with Company A, 35th Infantry Training Battalion, at Camp Croft, South Carolina, where he was naturalized at Spartanburg on 29 September. He served in Europe from 1 January to 10 July 1945 as a private first class and automatic rifleman, was wounded in Germany, and received the Purple Heart. In July 1945 he sailed home from Le Havre with Company G, 347th Infantry, 87th Infantry Division, landing in New York on 10 or 11 July, and he was discharged at Fort Meade, Maryland, on 24 June 1946. When and where he was wounded is not known, nor whether he fought with the 87th, which went through the Battle of the Bulge and across Germany to Plauen, or joined Company G only after V-E Day: he is not on the company’s published roster. He died on 20 December 2001."
 ],
 "tl": [
 [
