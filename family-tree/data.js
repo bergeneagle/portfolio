@@ -1191,7 +1191,15 @@ window.PEOPLE=[
 "alt": [
 "שמואל לוי שמי וינברגר"
 ],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "stories": [],
 "facts": [
 "His father Rabbi Pinchas was chief rabbi of the Avas district for 35 years, born at Sasvár (Šaštín) and died at Avasfelsőfalu on 27 Feb 1893 (civil death record)"
@@ -1344,7 +1352,15 @@ window.PEOPLE=[
 "alt": [
 "הדסה ליכטנשטיין"
 ],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "stories": [],
 "facts": [],
 "photos": [
@@ -2028,7 +2044,15 @@ window.PEOPLE=[
 "alt": [
 "רבי הלל ליכטנשטיין אב\"ד מרגרטן, קלויזנבורג, וקולומיאה"
 ],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "stories": [],
 "facts": [],
 "photos": [
@@ -2529,7 +2553,15 @@ window.PEOPLE=[
 "alt": [
 "הרה\"ג רבי יחיאל שלזינגר תלמיד מרן החת\"ס"
 ],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "stories": [],
 "facts": [],
 "photos": [
@@ -4452,7 +4484,15 @@ window.PEOPLE=[
 "Mother of Alte Lichtenstein, born in Kolomea about 1872"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "bio": [
 "Sara, née Schlesinger, was Rabbi Hillel Lichtenstein’s wife in his Kolomea years, after his first wife Raizel died in 1862. Her daughter Alte’s 1889 marriage record names her as the mother. How she was related to the Pressburg Schlesingers is not known."
 ]
@@ -5055,7 +5095,15 @@ window.PEOPLE=[
 "A family photograph shows him blowing the shofar on a balcony in Jerusalem (identified by Ezra Weinberger)"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "chart-lichtenstein-en",
+"title": "Family chart of Rabbi Hillel Lichtenstein of Kolomea, English version (drawn from the Hebrew chart)",
+"src": "English version of the undated Hebrew family chart, which is the same image as the one on Rabbi Hillel’s Geni profile. Names marked (?) are blurred on the original",
+"url": "docs/lichtenstein-chart-english.pdf",
+"yr": ""
+}
+],
 "bio": [
 "Rabbi Akiva Yosef Schlesinger (1838–1922) was a son of Rabbi Yechiel Schlesinger and Gitel Schwartz, and so a brother of Ezra’s 2× great-grandfather Ya’akov Shmuel. A disciple of the Ksav Sofer and the Maharam Schick in Pressburg, he wrote Lev HaIvri, a commentary on the will of the Chasam Sofer. He settled in Jerusalem, where he became a noted and often controversial voice of the Old Yishuv, and died there in 1922."
 ],
