@@ -3314,6 +3314,12 @@ window.PEOPLE=[
 "img": "david-farkas-grave",
 "title": "Gravestone of Rabbi David Farkas, 1932 to 1995",
 "src": "Family photo"
+},
+{
+"img": "notice-david-farkas",
+"title": "Death notice of Rabbi David Farkas, Chicago Tribune, 4 May 1995 (names of living relatives covered)",
+"src": "Chicago Tribune, 4 May 1995",
+"yr": "1995"
 }
 ],
 "placeholder": false,
@@ -4219,6 +4225,12 @@ window.PEOPLE=[
 "src": "1950 U.S. census (NARA, via FamilySearch)",
 "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT",
 "yr": "1950"
+},
+{
+"img": "notice-david-farkas",
+"title": "Death notice of Rabbi David Farkas, Chicago Tribune, 4 May 1995 (names of living relatives covered)",
+"src": "Chicago Tribune, 4 May 1995",
+"yr": "1995"
 }
 ],
 "bio": [
