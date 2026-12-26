@@ -1379,7 +1379,8 @@ window.PEOPLE=[
 "His father Rabbi Pinchas was chief rabbi of the Avas district for 35 years, born at Sasvár (Šaštín) and died at Avasfelsőfalu on 27 Feb 1893 (civil death record)",
 "Marked as Rabbi Hillel Lichtenstein’s son-in-law on the family chart",
 "His gravestone gives 16 Jan 1860, but his ages in the 1879 and 1896 records point to about 1857",
-"His gravestone says he descended from the Maharal of Prague; no line of descent is given, so this is family tradition"
+"His gravestone says he descended from the Maharal of Prague; no line of descent is given, so this is family tradition",
+"Possible, unconfirmed: the Dunajská Streda memorial book (p. 354) lists a Scheindel, widow of a Shmuel Levi Weinberger, murdered 18 Jun 1944; she may have been his second wife"
 ],
 "photos": [
 {
@@ -3964,7 +3965,8 @@ window.PEOPLE=[
 "Went to Uruguay (family account)",
 "Likely the Rabbi Yechiel Weinberger who helped rebuild the Dunajská Streda community after the war (USHMM Encyclopedia)",
 "Founded Kahal Beis Hillel d’Serdahely in Brooklyn; by June 1999 he had died and his son Rabbi Hillel Weinberger led it (1999 invitation)",
-"Dates (medium confidence): born 1915; died 1995. Source: Geni page title (not checked) (“Dates found for undated relatives” (Dec 2026))"
+"Dates (medium confidence): born 1915; died 1995. Source: Geni page title (not checked) (“Dates found for undated relatives” (Dec 2026))",
+"His first wife Beila, daughter of Shmuel, and their children Reizel, Chaim Menachem and Hadassah were murdered on 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -3977,6 +3979,9 @@ window.PEOPLE=[
 "1980",
 "Memorialised his murdered family in a book printed in New York"
 ]
+],
+"spouse": [
+"beila-weinberger-yechiel"
 ]
 },
 {
@@ -4008,7 +4013,8 @@ window.PEOPLE=[
 "Son of Rabbi Hillel and Leah; brother of Akiva Josef Weinberger",
 "Survived the camps, lived in Uruguay after the war and moved to New York in 1964 (Zadey’s story, 2009, when he had just turned 93)",
 "Signed a Yad Vashem Page of Testimony for his father as “P. Weinberger, son” in 1998, then living in Brooklyn",
-"Very likely the Pinchas Weinberger who died in Brooklyn on 28 Feb 2012, aged 96, and is buried in the Satmar cemetery at Kiryas Joel (not yet confirmed)"
+"Very likely the Pinchas Weinberger who died in Brooklyn on 28 Feb 2012, aged 96, and is buried in the Satmar cemetery at Kiryas Joel (not yet confirmed)",
+"His first wife Bracha Tzirl (Isabella), née Stern, and their sons Yishayahu Shlomo (Zalman) and Meir Shmuel (Levi) were murdered in June 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html); Yad Vashem https://collections.yadvashem.org/en/names/1954606)"
 ],
 "stories": [],
 "recs": [
@@ -4032,6 +4038,9 @@ window.PEOPLE=[
 "2012",
 "Very likely died in Brooklyn, 28 Feb (not yet confirmed)"
 ]
+],
+"spouse": [
+"bracha-tzirl-stern"
 ]
 },
 {
@@ -4120,6 +4129,10 @@ window.PEOPLE=[
 "date": "25 MAY 1944",
 "place": "Auschwitz-Birkenau",
 "heb": "Hebrew date 3 Sivan 5704, or 4 Sivan if death came after sundown"
+},
+"BIRT": {
+"date": "1917",
+"place": "Bratislava"
 }
 },
 "marr": null,
@@ -4134,13 +4147,17 @@ window.PEOPLE=[
 "Daughter of Rabbi Hillel and Leah",
 "Married Rabbi Mordechai Azriel Weinberger of Margareten, son of Rabbi Shmuel Zalman",
 "Murdered with her husband and children at Auschwitz on 25 May 1944",
-"Another son-in-law of her father-in-law, Rabbi Shmuel Zalman Weinberger of Margareten, was a grandson of Rabbi Yisrael Chaim Friedman of Rachov, author of Likutei Maharyach (Sefer Marmarosh, Rachov chapter, https://www.jewishgen.org/yizkor/maramures/mar401.html)"
+"Another son-in-law of her father-in-law, Rabbi Shmuel Zalman Weinberger of Margareten, was a grandson of Rabbi Yisrael Chaim Friedman of Rachov, author of Likutei Maharyach (Sefer Marmarosh, Rachov chapter, https://www.jewishgen.org/yizkor/maramures/mar401.html)",
+"Born 1917 in Bratislava (her brother Pinchas’s Page of Testimony, Yad Vashem https://collections.yadvashem.org/en/names/610137)"
 ],
 "stories": [],
 "recs": [],
 "bio": [
 "Beila Weinberger, a daughter of Rabbi Hillel and Leah, was named for her grandmother Beila Ehrenreich. She married Rabbi Mordechai Azriel Weinberger, who had succeeded his father Rabbi Shmuel Zalman as rabbi of Margareten (Marghita).",
 "She was murdered at Auschwitz with her husband and their children on 3 Sivan 5704 (25 May 1944)."
+],
+"spouse": [
+"mordechai-azriel-weinberger"
 ]
 },
 {
@@ -11283,7 +11300,8 @@ window.PEOPLE=[
 "facts": [
 "Daughter of Rabbi Shmuel Levi Weinberger and Hadassah Lichtenstein; sister of Rabbi Hillel Weinberger",
 "Born in Kolomea on 8 Dec 1884 (birth record no. 701)",
-"Married Rabbi Michael Pressburger in 1905"
+"Married Rabbi Michael Pressburger in 1905",
+"Listed in the Pápa ghetto in 1944 (Yad Vashem https://collections.yadvashem.org/en/names/7113636)"
 ],
 "stories": [],
 "recs": [
@@ -13388,6 +13406,319 @@ window.PEOPLE=[
 "Son of Rabbi Yosef Lichtenstein of Sighet (Sefer Marmarosh, p. 38)",
 "After the Holocaust he was among those active in rebuilding the Jewish community of Sighet and running its institutions",
 "He has the same name as his mother’s father, Rabbi Zecharia Mendel Hirsch of Sighet, and was probably named for him"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "bracha-tzirl-stern",
+"name": "Bracha Tzirl (Isabella) Weinberger, née Stern",
+"names": [
+"Bracha Tzirl (Isabella) Weinberger, née Stern"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1 OCT 1920",
+"place": "Secureni"
+},
+"DEAT": {
+"date": "JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [],
+"facts": [
+"First wife of Pinchas Weinberger, son of Rabbi Hillel; born 1 Oct 1920 in Secureni, daughter of Yosef Zerach and Feiga Stern (Yad Vashem https://collections.yadvashem.org/en/names/1954606, which names her husband Pinchas)",
+"Murdered in 1944 with her two sons: the memorial book gives 3 Jun 1944, Yad Vashem 12 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"spouse": [
+"pinchas-weinberger-jr"
+]
+},
+{
+"id": "yishayahu-weinberger",
+"name": "Yishayahu Shlomo (Zalman) Weinberger",
+"names": [
+"Yishayahu Shlomo (Zalman) Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "3 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"pinchas-weinberger-jr",
+"bracha-tzirl-stern"
+],
+"facts": [
+"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "meir-shmuel-weinberger",
+"name": "Meir Shmuel (Levi) Weinberger",
+"names": [
+"Meir Shmuel (Levi) Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "3 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"pinchas-weinberger-jr",
+"bracha-tzirl-stern"
+],
+"facts": [
+"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "beila-weinberger-yechiel",
+"name": "Beila Weinberger (wife of Yechiel)",
+"names": [
+"Beila Weinberger (wife of Yechiel)"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "18 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [],
+"facts": [
+"First wife of Rabbi Yechiel Weinberger; daughter of Shmuel. The memorial book calls her the town rabbi’s daughter-in-law, and Yechiel was the only married son besides Pinchas, whose wife is named separately, so she was Yechiel’s wife",
+"Murdered 18 Jun 1944 with her children Reizel, Chaim Menachem and Hadassah (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
+"Probably née Zeitlin, from a Geni page title that could not be opened (unconfirmed)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"spouse": [
+"yechiel-weinberger"
+]
+},
+{
+"id": "reizel-weinberger-y",
+"name": "Reizel Weinberger",
+"names": [
+"Reizel Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "18 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"yechiel-weinberger",
+"beila-weinberger-yechiel"
+],
+"facts": [
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "chaim-menachem-weinberger",
+"name": "Chaim Menachem Weinberger",
+"names": [
+"Chaim Menachem Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "18 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"yechiel-weinberger",
+"beila-weinberger-yechiel"
+],
+"facts": [
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "hadassah-weinberger-y",
+"name": "Hadassah Weinberger",
+"names": [
+"Hadassah Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "18 JUN 1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"yechiel-weinberger",
+"beila-weinberger-yechiel"
+],
+"facts": [
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "mordechai-azriel-weinberger",
+"name": "Rabbi Mordechai Azriel (Marton) Weinberger",
+"names": [
+"Rabbi Mordechai Azriel (Marton) Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1907",
+"place": "Marghita"
+},
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [],
+"facts": [
+"Husband of Beila, daughter of Rabbi Hillel Weinberger; rabbi in Margareten (Marghita)",
+"Born 1907 in Marghita, son of Rabbi Shmuel Zalman Weinberger and Roiza Necha (Yad Vashem https://collections.yadvashem.org/en/names/681620)",
+"Murdered at Auschwitz in 1944 with his wife and children"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"spouse": [
+"beila-weinberger"
+]
+},
+{
+"id": "shmuel-zalman-weinberger-b",
+"name": "Shmuel Zalman Weinberger (son of Beila)",
+"names": [
+"Shmuel Zalman Weinberger (son of Beila)"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"mordechai-azriel-weinberger",
+"beila-weinberger"
+],
+"facts": [
+"Son of Rabbi Mordechai Azriel and Beila Weinberger; murdered in 1944 (Yad Vashem https://collections.yadvashem.org/en/names/13725351)"
+],
+"stories": [],
+"recs": [],
+"photos": []
+},
+{
+"id": "levi-weinberger-b",
+"name": "Levi Weinberger (son of Beila)",
+"names": [
+"Levi Weinberger (son of Beila)"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "1944",
+"place": "Auschwitz"
+}
+},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"mordechai-azriel-weinberger",
+"beila-weinberger"
+],
+"facts": [
+"Son of Rabbi Mordechai Azriel Weinberger, and so of Beila; murdered in 1944 (Yad Vashem https://collections.yadvashem.org/en/names/8854371, which names only the father)"
 ],
 "stories": [],
 "recs": [],
