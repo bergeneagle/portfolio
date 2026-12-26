@@ -4685,7 +4685,8 @@ window.PEOPLE=[
 "facts": [
 "Brother of Ethel Farkas",
 "Ran the family business at home because their father was ill; married about two years before Ethel",
-"Possibly the Samuel Josovic who ran the family store in Vlachovo in 1937 (a guess)"
+"Possibly the Samuel Josovic who ran the family store in Vlachovo in 1937 (a guess)",
+"His surname would be Josovits only if the probable match for Ethel’s parents holds"
 ],
 "stories": [],
 "recs": [
@@ -5186,11 +5187,13 @@ window.PEOPLE=[
 },
 {
 "id": "alte-lichtenstein",
-"name": "Alte Lichtenstein",
+"name": "Alte (Raizel) Rosenzweig, née Lichtenstein",
 "names": [
+"Alte (Raizel) Rosenzweig, née Lichtenstein"
+],
+"alt": [
 "Alte Lichtenstein"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -5214,7 +5217,8 @@ window.PEOPLE=[
 "facts": [
 "Half-sister of Hadassah Lichtenstein: same father, different mother",
 "Born in Kolomea about 1872 (aged 17 in 1889)",
-"Married Efrajim Juda Rosenzweig, 23, of Tiszafüred, son of Samu Rosenzweig and Hani Reichman, at Bodrogkeresztúr on 18 June 1889"
+"Married Efrajim Juda Rosenzweig, 23, of Tiszafüred, son of Samu Rosenzweig and Hani Reichman, at Bodrogkeresztúr on 18 June 1889",
+"Called Resie Raizel in Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy, with the same husband, date and place of marriage as the 1889 marriage record"
 ],
 "stories": [],
 "recs": [],
@@ -5364,7 +5368,8 @@ window.PEOPLE=[
 "facts": [
 "Husband of Szeréna (Zali) Heller",
 "Died in Budapest on 1 Nov 1930 (10 Cheshvan 5691)",
-"Called Yaakov; lived in Budapest. His wife Sarah (Szeréna) was a daughter of Rabbi Chaim Yosef Tzvi Heller of Sighet. Olami (pp. 366–378) lists eleven children, among them Yechiel; Chana; Rachel (husband Tzvi Chaim Pastinger); Hillel, murdered in Budapest on 27 Tevet 5705 (12 Jan 1945) with his wife, head nurse of the Jewish hospital; Pinchas, murdered; Yosef Tzvi; Moshe Aharon of Montreal; Tcharna Fradel (husband Eliezer Yaakov Reich); Yissachar Dov; and Eliezer"
+"Called Yaakov; lived in Budapest. His wife Sarah (Szeréna) was a daughter of Rabbi Chaim Yosef Tzvi Heller of Sighet. Olami (pp. 366–378) lists eleven children, among them Yechiel; Chana; Rachel (husband Tzvi Chaim Pastinger); Hillel, murdered in Budapest on 27 Tevet 5705 (12 Jan 1945) with his wife, head nurse of the Jewish hospital; Pinchas, murdered; Yosef Tzvi; Moshe Aharon of Montreal; Tcharna Fradel (husband Eliezer Yaakov Reich); Yissachar Dov; and Eliezer",
+"Olami (pp. 366, 374) names his wife as Sarah, née Kahana-Heller"
 ],
 "stories": [],
 "recs": [],
@@ -7477,12 +7482,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-bendit",
-"name": "Bendit Horowitz",
+"name": "Baruch Bendit",
 "names": [
-"Bendit Horowitz"
+"Baruch Bendit"
 ],
 "alt": [
-"Bendit (Horowitz)"
+"Bendit (Horowitz)",
+"Bendit Horowitz"
 ],
 "nick": [],
 "sex": "M",
@@ -7496,8 +7502,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Son-in-law of Zelki Segal of Lichtenstadt",
-"Of the Horowitz family, according to the 1825 record",
-"Great-great-grandfather of Rabbi Hillel Lichtenstein"
+"Great-great-grandfather of Rabbi Hillel Lichtenstein",
+"Corrected: the Horowitz name belongs to his father-in-law, Zelki Segal of Lichtenstadt, not to him (Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record), p. 96). His full first name was Baruch Bendit. His mother may have been called Daila; the sentence is unclear"
 ],
 "stories": [],
 "recs": [],
@@ -7544,9 +7550,13 @@ window.PEOPLE=[
 "marr": null,
 "note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100, printing a family record written in 1825 by Zalman Lichtenstein (attached to Rabbi Hillel’s Geni profile)",
 "geni": [],
-"parents": [],
+"parents": [
+"lch-itzik-spitz",
+"lch-rivka-hamburger"
+],
 "facts": [
-"Daughter of Itzik Spitz; wife of Yitzchak Lichtenstein of Triesch"
+"Daughter of Itzik Spitz; wife of Yitzchak Lichtenstein of Triesch",
+"Daughter of Itzik Spitz HaLevi of Eisenstadt and Rivka, née Hamburger (Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record), pp. 97–98)"
 ],
 "stories": [],
 "recs": [],
@@ -7599,15 +7609,20 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"photos": []
+"photos": [],
+"spouse": [
+"lch-slawa-beck"
+]
 },
 {
 "id": "lch-hillel-eibenschitz",
-"name": "Rabbi Hillel of Eibenschitz",
+"name": "Rabbi Hillel Pollak of Eibenschitz",
 "names": [
+"Rabbi Hillel Pollak of Eibenschitz"
+],
+"alt": [
 "Rabbi Hillel of Eibenschitz"
 ],
-"alt": [],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -7616,15 +7631,20 @@ window.PEOPLE=[
 "note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100, printing a family record written in 1825 by Zalman Lichtenstein (attached to Rabbi Hillel’s Geni profile)",
 "geni": [],
 "parents": [
-"lch-yitzchak-gaya"
+"lch-yitzchak-gaya",
+"lch-slawa-beck"
 ],
 "facts": [
 "Of Eibenschitz (Ivančice), Moravia",
-"Father of Slawa, Rabbi Hillel Lichtenstein’s grandmother, and probably the Hillel he was named for"
+"Father of Slawa, Rabbi Hillel Lichtenstein’s grandmother, and probably the Hillel he was named for",
+"Called Hillel Pollak (Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record), p. 99, note 23)"
 ],
 "stories": [],
 "recs": [],
-"photos": []
+"photos": [],
+"spouse": [
+"lch-hitzel-reichels"
+]
 },
 {
 "id": "lch-shlomo-zalman",
@@ -7654,12 +7674,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-slawa",
-"name": "Slawa Lichtenstein (married name)",
+"name": "Slawa Lichtenstein, née Pollak",
 "names": [
-"Slawa Lichtenstein (married name)"
+"Slawa Lichtenstein, née Pollak"
 ],
 "alt": [
-"Slawa"
+"Slawa",
+"Slawa Lichtenstein (married name)"
 ],
 "nick": [],
 "sex": "F",
@@ -7669,10 +7690,12 @@ window.PEOPLE=[
 "note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100, printing a family record written in 1825 by Zalman Lichtenstein (attached to Rabbi Hillel’s Geni profile)",
 "geni": [],
 "parents": [
-"lch-hillel-eibenschitz"
+"lch-hillel-eibenschitz",
+"lch-hitzel-reichels"
 ],
 "facts": [
-"Daughter of Rabbi Hillel of Eibenschitz; wife of Shlomo Zalman Lichtenstein"
+"Daughter of Rabbi Hillel of Eibenschitz; wife of Shlomo Zalman Lichtenstein",
+"Her father was called Hillel Pollak (Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record), p. 99 and note 23; also Gross)"
 ],
 "stories": [],
 "recs": [],
@@ -7688,7 +7711,8 @@ window.PEOPLE=[
 "Liba Lichtenstein (married name)"
 ],
 "alt": [
-"Liba"
+"Liba",
+"Liba Lichtenstein (married name)"
 ],
 "nick": [],
 "sex": "F",
@@ -7767,7 +7791,8 @@ window.PEOPLE=[
 "lch-liba"
 ],
 "facts": [
-"A daughter of Rabbi Baruch Bendit Lichtenstein; mother of Moshe Natan Levinson"
+"A daughter of Rabbi Baruch Bendit Lichtenstein; mother of Moshe Natan Levinson",
+"Lead, not confirmed: Gross’s only other daughter of Baruch Bendit is Slava, wife of Tzvi Streiker; neither source links her to Levinson"
 ],
 "stories": [],
 "recs": [],
@@ -8240,11 +8265,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-stauber",
-"name": "Moshe Meir HaKohen (Stauber?)",
+"name": "Rabbi Moshe Meir HaKohen Steiner",
 "names": [
+"Rabbi Moshe Meir HaKohen Steiner"
+],
+"alt": [
 "Moshe Meir HaKohen (Stauber?)"
 ],
-"alt": [],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -8255,7 +8282,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Son-in-law of Rabbi Baruch Bendit of Kolomea",
-"Surname something like Stauber; town unclear (the lettering is blurred; reading unsure)"
+"Surname something like Stauber; town unclear (the lettering is blurred; reading unsure)",
+"Surname read as Steiner (שטיינער) on the enlarged Lichtenstein descendants chart. Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy has Yosef Meir Moshe HaKohen Steiner, son of Pinchas Steiner and Sala Kalisch, died 27 May 1938"
 ],
 "stories": [],
 "recs": [
@@ -8296,7 +8324,8 @@ window.PEOPLE=[
 "lch-baruch-kolomea"
 ],
 "facts": [
-"A daughter of Baruch Bendit Lichtenstein of Kolomea; the chart names no women, so she appears only through her husband, Moshe Meir HaKohen (Stauber?)"
+"A daughter of Baruch Bendit Lichtenstein of Kolomea; the chart names no women, so she appears only through her husband, Moshe Meir HaKohen (Stauber?)",
+"Lead, not confirmed: probably Gittel, née Lichtenstein, born 1883. Gross names her as Steiner’s wife but makes her Rabbi Hillel’s daughter; the chart makes Steiner the son-in-law of Hillel’s son Baruch Bendit"
 ],
 "stories": [],
 "recs": [
@@ -10647,12 +10676,14 @@ window.PEOPLE=[
 },
 {
 "id": "lch-zvi-hirsch",
-"name": "Herman Tzvi Kohn of Derecske (probable)",
+"name": "Rabbi Herman Tzvi Hirsch Kohn of Derecske",
 "names": [
-"Herman Tzvi Kohn of Derecske (probable)",
+"Rabbi Herman Tzvi Hirsch Kohn of Derecske",
 "Zvi Hirsch"
 ],
-"alt": [],
+"alt": [
+"Herman Tzvi Kohn of Derecske (probable)"
+],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -10664,7 +10695,8 @@ window.PEOPLE=[
 "facts": [
 "Son-in-law of Baruch Bendit of Krasna; of Brooklyn",
 "Surname unclear (the lettering is blurred; reading unsure)",
-"Probably Herman Tzvi Kohn of Derecske, from his wife’s Page of Testimony (probable, not proven)"
+"Probably Herman Tzvi Kohn of Derecske, from his wife’s Page of Testimony (probable, not proven)",
+"Also in Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy as Tzvi Hirsh Kahan, husband of Rivka, daughter of Baruch Bendit of Krasna"
 ],
 "stories": [],
 "recs": [
@@ -10689,11 +10721,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-dau-kr2",
-"name": "Rebeka Kohn, née Lichtenstein (probable)",
+"name": "Rivka (Rebeka) Kohn, née Lichtenstein",
 "names": [
+"Rivka (Rebeka) Kohn, née Lichtenstein"
+],
+"alt": [
 "Rebeka Kohn, née Lichtenstein (probable)"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -10715,7 +10749,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "A daughter of Baruch Bendit Lichtenstein of Krasna; the chart names no women, so she appears only through her husband, Zvi Hirsch",
-"Dates (medium confidence): born 1885; died 29 Jun 1944, Auschwitz. Source: her son’s Page of Testimony (probable, like her husband’s identity) (“Dates found for undated relatives” (Dec 2026))"
+"Dates (medium confidence): born 1885; died 29 Jun 1944, Auschwitz. Source: her son’s Page of Testimony (probable, like her husband’s identity) (“Dates found for undated relatives” (Dec 2026))",
+"Also in Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy: Rivka, daughter of Baruch Bendit of Krasna, married Tzvi Hirsh Kahan. With the Page of Testimony, that makes two sources"
 ],
 "stories": [],
 "recs": [
@@ -10780,11 +10815,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-dau-zh",
-"name": "Daughter of Zvi Hirsch",
+"name": "Miriam Jungreis, née Kohn (probable)",
 "names": [
+"Miriam Jungreis, née Kohn (probable)"
+],
+"alt": [
 "Daughter of Zvi Hirsch"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -10797,7 +10834,8 @@ window.PEOPLE=[
 "lch-dau-kr2"
 ],
 "facts": [
-"A daughter of Zvi Hirsch; the chart names no women, so she appears only through her husband, Avraham Jungreis"
+"A daughter of Zvi Hirsch; the chart names no women, so she appears only through her husband, Avraham Jungreis",
+"Probably Miriam Jungreis of Szeged, mother of Rebbetzin Esther Jungreis: the Lichtenstein descendants chart makes Rabbi Avraham Jungreis of Szeged Zvi Hirsch’s son-in-law, and Rabbi Avraham and Miriam Jungreis of Szeged were Esther’s parents (https://en.wikipedia.org/wiki/Esther_Jungreis). That both are the same Avraham is inferred from name, title and town"
 ],
 "stories": [],
 "recs": [
@@ -13869,11 +13907,13 @@ window.PEOPLE=[
 },
 {
 "id": "sarel-gidong",
-"name": "Sarel Gidong",
+"name": "Sarel Gidong, née Zinreich",
 "names": [
+"Sarel Gidong, née Zinreich"
+],
+"alt": [
 "Sarel Gidong"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -13889,7 +13929,8 @@ window.PEOPLE=[
 "Wife of Rabbi Aharon Moshe Aryeh Leib Gidong; named in a note Rabbi Pinchas Weinberger wrote in his own copy",
 "Shown as the daughter of Rabbi David Zinreich of Sered, following Olami (1998). An older family source made her the daughter of David’s son, Rabbi Yaakov Zinreich, which would add one generation. The author also thinks Rabbi Gidong may have married more than once",
 "The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)"
+"Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)",
+"Born a Zinreich in both versions of the debated step (Olami p. 153)"
 ],
 "stories": [],
 "recs": [],
@@ -13970,7 +14011,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "A leader of Moravian Jewry; husband of Sherl",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Olami p. 159 says his surname is unknown and gives two opinions: Yaakov Koppel Schlesinger (died Vienna 1750), or Yaakov ben Yehuda Leib of Boskowitz, called Donat"
 ],
 "stories": [],
 "recs": [],
@@ -13986,7 +14028,8 @@ window.PEOPLE=[
 "Sherl, née Spitz"
 ],
 "alt": [
-"Sherl"
+"Sherl",
+"Sherl, née Spitz"
 ],
 "nick": [],
 "sex": "F",
@@ -14001,7 +14044,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Wife of Yaakov, a leader of Moravian Jewry",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Her husband’s surname is not known (Olami pp. 154, 160)"
 ],
 "stories": [],
 "recs": [],
@@ -14038,11 +14082,13 @@ window.PEOPLE=[
 },
 {
 "id": "malka-spitz",
-"name": "Malka Spitz",
+"name": "Malka Spitz, née Bacharach",
 "names": [
+"Malka Spitz, née Bacharach"
+],
+"alt": [
 "Malka Spitz"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -14061,7 +14107,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Wife of Rabbi Yekutiel Zalman Spitz of Eisenstadt; died 30 Aug 1727",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Born a Bacharach, daughter of Rabbi Shimshon Bacharach (Olami p. 160)"
 ],
 "stories": [],
 "recs": [],
@@ -14106,11 +14153,13 @@ window.PEOPLE=[
 },
 {
 "id": "teila-brin",
-"name": "Teila Bacharach, née Brin",
+"name": "Chaila (Cheile) Bacharach, née Brin",
 "names": [
+"Chaila (Cheile) Bacharach, née Brin"
+],
+"alt": [
 "Teila Bacharach, née Brin"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -14121,7 +14170,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Wife of Rabbi Shimshon Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Corrected from “Teila”: Olami p. 160 reads חיילא, daughter of Rabbi Yitzchak Brin; Dutch Jewry has “Cheile Bruenn, daughter of Isaac Bruenn” (https://www.dutchjewry.org/genealogy/roos/165.shtml)"
 ],
 "stories": [],
 "recs": [],
@@ -14170,11 +14220,13 @@ window.PEOPLE=[
 },
 {
 "id": "sarah-berlin",
-"name": "Sarah Bacharach, née Berlin",
+"name": "Sarah Bacharach, née Brilin",
 "names": [
+"Sarah Bacharach, née Brilin"
+],
+"alt": [
 "Sarah Bacharach, née Berlin"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -14185,7 +14237,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Wife of Rabbi Yair Chaim Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Corrected from “Berlin”: Olami p. 162 reads ברילין. Daughter of Rabbi Meshulam Eliezer Brilin of Fulda (Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2301-bacharach-jair-hayyim ; https://www.dutchjewry.org/genealogy/roos/165.shtml)"
 ],
 "stories": [],
 "recs": [],
@@ -14245,7 +14298,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Wife of Rabbi Moshe Shimshon Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Daughter of Yitzchak ben Phoebus of Ungarisch-Brod; no surname recorded. Died 11 Adar 5422 (2 Mar 1662) (Olami pp. 163–164; Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2303)"
 ],
 "stories": [],
 "recs": [],
@@ -14348,11 +14402,13 @@ window.PEOPLE=[
 },
 {
 "id": "feigele-maharal",
-"name": "Feigele Katz",
+"name": "Feigele (Vögele) Katz, née Loew",
 "names": [
+"Feigele (Vögele) Katz, née Loew"
+],
+"alt": [
 "Feigele Katz"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -14365,7 +14421,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Daughter of the Maharal of Prague; wife of Rabbi Yitzchak HaKohen Katz",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Daughter of the Maharal, Rabbi Yehuda Loew; also called Vögele (https://en.wikipedia.org/wiki/Eva_Bacharach)"
 ],
 "stories": [],
 "recs": [],
@@ -14820,6 +14877,94 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
+"photos": []
+},
+{
+"id": "lch-hitzel-reichels",
+"names": [
+"Hitzel Pollak, née Reichels"
+],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record)",
+"geni": [],
+"parents": [],
+"name": "Hitzel Pollak, née Reichels",
+"alt": [],
+"recs": [],
+"stories": [],
+"facts": [
+"Wife of Rabbi Hillel Pollak and mother of Slawa; daughter of Rabbi Wolf Reichels of Schaffa and Chaila (p. 99)"
+],
+"photos": []
+},
+{
+"id": "lch-slawa-beck",
+"names": [
+"Slawa, née Beck"
+],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record)",
+"geni": [],
+"parents": [],
+"name": "Slawa, née Beck",
+"alt": [],
+"recs": [],
+"stories": [],
+"facts": [
+"Wife of Rabbi Yitzchak of Gaya and mother of Rabbi Hillel Pollak; daughter of Ber Beck of Prossnitz (p. 99)"
+],
+"photos": []
+},
+{
+"id": "lch-itzik-spitz",
+"names": [
+"Itzik Spitz HaLevi of Eisenstadt"
+],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record)",
+"geni": [],
+"parents": [],
+"name": "Itzik Spitz HaLevi of Eisenstadt",
+"alt": [],
+"recs": [],
+"stories": [],
+"facts": [
+"Father of Miriam Spitz (pp. 97–98)"
+],
+"photos": []
+},
+{
+"id": "lch-rivka-hamburger",
+"names": [
+"Rivka Spitz, née Hamburger"
+],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Rabbi Y. L. Rakow, “Megilat HaYuchsin”, Tzefunot 14, pp. 95–100 (1825 Lichtenstein family record)",
+"geni": [],
+"parents": [],
+"name": "Rivka Spitz, née Hamburger",
+"alt": [],
+"recs": [],
+"stories": [],
+"facts": [
+"Mother of Miriam Spitz (pp. 97–98)"
+],
 "photos": []
 }
 ];
