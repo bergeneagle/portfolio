@@ -976,7 +976,7 @@ window.PEOPLE=[
 "img": "yv-1998",
 "title": "Page of Testimony, 1998, by his son P. Weinberger",
 "src": "Yad Vashem Central Database of Shoah Victims’ Names",
-"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (very likely Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
+"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
 },
 {
 "img": "yv-1958",
@@ -1172,7 +1172,7 @@ window.PEOPLE=[
 "img": "yv-1998",
 "title": "Page of Testimony, 1998, by her son P. Weinberger",
 "src": "Yad Vashem Central Database of Shoah Victims’ Names",
-"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (very likely Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
+"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
 },
 {
 "img": "enc2",
@@ -4079,7 +4079,7 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "28 FEB 2012",
-"place": "Brooklyn, New York (very likely; not yet confirmed)",
+"place": "Brooklyn, New York",
 "heb": "Hebrew date 5 Adar 5772, or 6 Adar if death came after sundown"
 }
 },
@@ -4095,7 +4095,7 @@ window.PEOPLE=[
 "Son of Rabbi Hillel and Leah; brother of Akiva Josef Weinberger",
 "Survived the camps, lived in Uruguay after the war and moved to New York in 1964 (Zadey’s story, 2009, when he had just turned 93)",
 "Signed a Yad Vashem Page of Testimony for his father as “P. Weinberger, son” in 1998, then living in Brooklyn",
-"Very likely the Pinchas Weinberger who died in Brooklyn on 28 Feb 2012, aged 96, and is buried in the Satmar cemetery at Kiryas Joel (not yet confirmed)",
+"Died in Brooklyn on 28 Feb 2012, aged 96, and is buried in the Satmar cemetery at Kiryas Joel. The family confirms that this Rabbi Pinchas Weinberger was Akiva’s brother; no record found so far states the link",
 "His first wife Bracha Tzirl (Isabella), née Stern, and their sons Yishayahu Shlomo (Zalman) and Meir Shmuel (Levi) were murdered in June 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html); Yad Vashem https://collections.yadvashem.org/en/names/1954606)"
 ],
 "stories": [],
@@ -4104,12 +4104,12 @@ window.PEOPLE=[
 "img": "yv-1998",
 "title": "Page of Testimony for his father, signed by him in 1998",
 "src": "Yad Vashem Central Database of Shoah Victims’ Names",
-"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (very likely Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
+"sum": "Filed in English on 12 February 1998 by his son, P. Weinberger (Pinchas), of Brooklyn. It gives born 1894 in Negrești, Romania; parents Shmuel Levi and Hadassah Lichtenstein; wife Leah Schlesinger; chief rabbi of Dunaszerdahely; gassed at Auschwitz, May–June 1944."
 }
 ],
 "bio": [
 "Pinchas Weinberger, born about 1915–16, was a son of Rabbi Hillel and Leah and one of the three brothers who survived the camps. According to the family’s 2009 account he lived in Uruguay after the war and moved to New York in 1964. In 1998, living in Brooklyn, he filed a Page of Testimony at Yad Vashem for his father.",
-"He is very likely the Satmar chassid Rabbi Pinchas Weinberger who led Kollel Shomrei HaChomos, died in Brooklyn on 28 February 2012 at 96, and is buried in Kiryas Joel, though this is not yet confirmed. A family note credits “Rabbi Pinchas Weinberger, Reb Yechiel’s brother” with redoing the text of his great-grandmother Ruchome’s gravestone."
+"He was the Satmar chassid Rabbi Pinchas Weinberger who led Kollel Shomrei HaChomos, died in Brooklyn on 28 February 2012 at 96, and is buried in Kiryas Joel. The family confirms that he was Akiva’s brother, though no record found so far states the link. A family note credits “Rabbi Pinchas Weinberger, Reb Yechiel’s brother” with redoing the text of his great-grandmother Ruchome’s gravestone."
 ],
 "tl": [
 [
@@ -4118,7 +4118,7 @@ window.PEOPLE=[
 ],
 [
 "2012",
-"Very likely died in Brooklyn, 28 Feb (not yet confirmed)"
+"Died in Brooklyn, 28 Feb; buried at Kiryas Joel"
 ]
 ],
 "spouse": [
