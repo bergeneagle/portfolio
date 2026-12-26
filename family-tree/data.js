@@ -897,7 +897,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "3 JAN 1895",
-"place": "Negrești-Oaș or Nagybánya (sources differ)"
+"place": "Nagybánya"
 },
 "DEAT": {
 "date": "18 JUN 1944",
@@ -1007,14 +1007,18 @@ window.PEOPLE=[
 ],
 "stories": [],
 "facts": [
-"Born 7 Tevet 5655 (3 Jan 1895); sources differ on Negrești-Oaș or Nagybánya as his birthplace (Geni has 22 Dec 1894)",
-"Father of 8 children: Hadassah, Yaakov Shmuel, Beila, Moshe Zev, Levi, and the survivors Yechiel, Pinchas and Akiva Yosef (toratcha.com biography, Dunajská Streda Yizkor book p. 320, Yad Vashem)",
+"Father of 8 children: Hadassah, Yaakov Shmuel, Beila, Moshe Zev, Levi, and the survivors Yechiel, Pinchas and Akiva Yosef (toratcha.com biography, Dunajská Streda Yizkor book p. 320, Yad Vashem) [Serdahely memorial book, p. 320, scan: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html]",
 "Listed among the spiritual leaders of the Dunaszerdahely Orthodox community in 1944 (USHMM Encyclopedia of Camps and Ghettos, vol. III, p. 337)",
 "The ghetto was closed on 8 June 1944 and its people deported to Auschwitz-Birkenau on 15 June; he was killed on 27 Sivan 5704 (18 June 1944)",
 "Five Pages of Testimony at Yad Vashem (1957, 1958, 1998, 1999, 2009) agree on his parents Shmuel Levi Weinberger and Hadassah Lichtenstein and his wife Leah Schlesinger",
 "The Pages of Testimony filed by the family give slightly different dates: born 5 Tevet 5655 (1 Jan 1895), in Negrești per the 1998 page, and killed 20 Sivan 5704 (11 June 1944). The biography and the community’s yahrzeit give 7 Tevet and 27 Sivan (18 June 1944)",
 "The Bratislava birth index also has two children not yet matched: Hedwig, a girl, born 19 Nov 1919 (possibly Beila), and Vilmos, a boy, born 3 Feb 1921 (probably Moshe Zev, unproven)",
-"His children’s birth records give his birthplace as Felsőfalu, which is Negrești (Avasfelsőfalu)"
+"His children’s birth records give his birthplace as Felsőfalu, which is Negrești (Avasfelsőfalu)",
+"Born 7 Tevet 5655 (3 Jan 1895) in Nagybánya, according to the Serdahely memorial book (p. 111) [scan of p. 111: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=116]; some Pages of Testimony and his children’s birth records point to Negrești (Felsőfalu) instead",
+"Ordained at 17. Married Leah Schlesinger in 1914; after her father lost his wealth in the great fire in Pressburg’s Jewish street, Leah ran his one remaining shop for years so Hillel could study [Serdahely memorial book, pp. 111–114, scan from p. 111: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=116]",
+"Taught in Pressburg, where he was spiritual head of Yesodei HaTorah; moved to Serdahely in Kislev 5685 (Dec 1924). Kolomea elected him rabbi in 1934, and he declined. His yeshiva Beis Hillel was forced to close in 1941 [Serdahely memorial book, pp. 111–114, scan from p. 111: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=116]",
+"On the last journey he hardly ate or drank, so that more would be left for the children. His writings, called “Ahava” (for Amar Hillel ben Hadassah), were lost except one booklet from age 11 [Serdahely memorial book, pp. 111–114, scan from p. 111: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=116]",
+"The memorial book counts six sons and two daughters, matching the eight children on the tree (Serdahely memorial book, pp. 111–114) [scan of p. 111: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=116]"
 ],
 "photos": [
 {
@@ -1379,8 +1383,12 @@ window.PEOPLE=[
 "His father Rabbi Pinchas was chief rabbi of the Avas district for 35 years, born at Sasvár (Šaštín) and died at Avasfelsőfalu on 27 Feb 1893 (civil death record)",
 "Marked as Rabbi Hillel Lichtenstein’s son-in-law on the family chart",
 "His gravestone gives 16 Jan 1860, but his ages in the 1879 and 1896 records point to about 1857",
-"His gravestone says he descended from the Maharal of Prague; no line of descent is given, so this is family tradition",
-"Possible, unconfirmed: the Dunajská Streda memorial book (p. 354) lists a Scheindel, widow of a Shmuel Levi Weinberger, murdered 18 Jun 1944; she may have been his second wife"
+"His gravestone says he descended from the Maharal of Prague; the memorial book says the descent is on his mother’s side, but gives no line",
+"Posts, from the Serdahely memorial book (pp. 106–110) [scan of p. 106: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=111]: six years on the rabbinical court in Kolomea; rabbi of Kerestur from 1889; took his father’s seat in Negresht in 1893; went to Nagybánya in 1895, leaving Negresht to his brother Rabbi Yehuda; called to Serdahely on 8 Elul 5666 (29 Aug 1906)",
+"The memorial book places his descent from the Maharal of Prague on his mother’s side [Serdahely memorial book, pp. 106–110, scan from p. 106: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=111]",
+"A pupil of “his uncle”, the author of Responsa Mahariatz (Rabbi Yehoshua Aharon Tzvi Weinberger), of Shosburg and Margareten, and of the Maharam Schick in Khust [Serdahely memorial book, pp. 106–110, scan from p. 106: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=111]",
+"Member of the presidium at the Agudat Yisrael conference in Pressburg, 1920; left some forty works, most of them lost. His Responsa Maharash Levi was printed with Ohel Pinchas in New York in 1973 by his grandson Rabbi Yechiel [Serdahely memorial book, p. 226, scan: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=231]",
+"His second wife Scheindel was murdered at Auschwitz in 1944 (memorial book, p. 354) [Serdahely memorial book, p. 354, scan: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=359; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html]"
 ],
 "photos": [
 {
@@ -1448,6 +1456,10 @@ window.PEOPLE=[
 "bio": [
 "Rabbi Shmuel Levi (Samuel Levy) Weinberger was born in Negrești on 16 January 1860, the son of Rabbi Pinchas Weinberger and Leah Grosz. On 20 August 1879 he married Hadassah, daughter of the famous Rabbi Hillel Lichtenstein of Kolomea.",
 "He became rabbi of Serdahely (Dunajská Streda), where his son Hillel served as dayan and later succeeded him. He died on 25 February 1925 and is buried in Dunajská Streda."
+],
+"spouse": [
+"hadassah-lichtenstein",
+"scheindel-weinberger"
 ]
 },
 {
@@ -3966,7 +3978,9 @@ window.PEOPLE=[
 "Likely the Rabbi Yechiel Weinberger who helped rebuild the Dunajská Streda community after the war (USHMM Encyclopedia)",
 "Founded Kahal Beis Hillel d’Serdahely in Brooklyn; by June 1999 he had died and his son Rabbi Hillel Weinberger led it (1999 invitation)",
 "Dates (medium confidence): born 1915; died 1995. Source: Geni page title (not checked) (“Dates found for undated relatives” (Dec 2026))",
-"His first wife Beila, daughter of Shmuel, and their children Reizel, Chaim Menachem and Hadassah were murdered on 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"His first wife Beila, daughter of Shmuel, and their children Reizel, Chaim Menachem and Hadassah were murdered on 18 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
+"Portrait: shown with his father Rabbi Hillel in the Serdahely memorial book (p. 112) [scan of p. 112: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=117]",
+"Led the mourning at the community’s symbolic funeral on 27 Sivan 5706 (26 Jun 1946) (Alfred Engel, Kehilat Dunaserdahely (Tel Aviv, 1975), original Serdahely memorial book, p. 292) [scan of p. 292: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=297]; in 1973 he printed his grandfather’s Responsa Maharash Levi in New York"
 ],
 "stories": [],
 "recs": [],
@@ -3982,7 +3996,8 @@ window.PEOPLE=[
 ],
 "spouse": [
 "beila-weinberger-yechiel"
-]
+],
+"photo": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCADwAPADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5Vu7GOfUFcSDFQ6jpg8xWjcEAc1LNd6TFa5V3Mp4BqlKbiG282Ziyt90CgBssRMSheR0pk9tJCgLng1JH5gVW2nOc0uoymbaqg570AJbCCFgZWHNPu7bzLgSQuMYqmbeMqp3HHvUxgEaiQTcemaAGrLcRNsxRKqyqXkYb8dKl82KVdoI3VCsCB98jfN6UAR2cQDkODinzgRPlVPWpZbkWy5RMikhla7PAUfWgB0lwXsQEU5p0d95duFlFI8c0TYbaV9qQeSWxIpyKALkF5aRyhtreta1ve/aXUwqQQeM1z0dzEZtoj6e1bWlNJPeDZtVRzQBrSxarPdZcLs24rLuLHybdvtQJJPQV1YuLf+z/ADA48xevNc5fXdzczl4FDKOCKAOW1VTHbqoPy5qskmJQF67a1NTsJ54g8alcHJ3VimeO3u9kiMeMZFAEjSFICy880gd8CbFRySKYvKjPJPenFJ4QNzqUoAmMzSDAHJ4q0tui6btjOWJziqcQDSb4+oFSxXIMgZP9YDg+lAF0WUy2ImnXCHiqeoINOiVrc7i/pXVvqmmT+GBbSp/pA9K5aZC/EZyfegBsBnuIBC+MEZNWreIs32OIjmq7K9rAHj5kPGKvaZGkc3nyBhKfWgCRrWaOP+zgy881BJYPbyBi6k1fdLc6gbl5ecetZE9wj3vyuSM0AOurp4iFZCVoe7c2YSFCPrU9xcxmJc7DTvMjSITTqpHZVoAoTWEkcQXqAc5p0t0x2IwJVexq3BM8zNG/OBmqsbxSSv5gB29h1oA0EuRcwCGNQCB1NJBAJp9sroMVTgu7dJG3KQOnFNnezVTKvmg0AaM2nRBtpmTPbBp0WhQSKFln/Wsi3EUz7y8mPenTXEkN3+6dzFigDUl07TrN+JM/jVa4itVUSBiaqMyTDzHZtvakDknZtY+lAGtD/ZtxbhXIziiO101JvklAz2zWM6qjfuywamrAp/eB33dcUAdldaPYDRlmgl3OT0zWJLAsV2BgHim2csvBWRiB/CamwHvd+4fQ0AQeRm5zGowR0q/pKW635ikLbiO1VDHdfbSIULE9hV/R9L1iXUxstnCserCgDcisbcBo0kYhqp/ZW09WCqWycit+HwtrS6pGm4KrdjV7WvDmo2UiLvj+Yc5oA468jubiyPmPGoxxiuMuEkt7wq6q3vXqq+FrOWPZcXW1jyeaoXug+HLNCkswc+oNAHlz2yGVpN3bOBUSxtLaFyW4OK7eax8O27NKj/KeMGsq5OnQWZihwcnPFAFMW6Q6EJcHceKgTy0g2EYJ71q299ZG0W1kHfvSapBZuVaBl6dqAKkMyW/yyYKnvQZEmf8AdnAqCGHzCQ7VFLC8BwjcUASXV2bZxlS1X7bVVmgw6BWIxWcZQwAlTJp67R0QigCOYTpctJvJjPakSJvILk8mnKrmZlZhjHFMIma1O09DQALYySQhmc5zWvYWWLkFzvOOh6VlpNMtsEAOa15ZJNN0Rb58+YeNtAEOq6ZqWgyiS45B44qvbJG2b2L75HKmup1+eXUbpVnwUrLuLCKC1DxMABQBnrD+78wKAc96fM7eRtCoamS4t5LYxODkelZrxyvc5gDEUAQreyQHY0Yx7CnxedcXXQCHHepl0/UJJg6w5X3Fbdp4X1O+jDoyxr3B4oA5tmdLnyxgx1egW7lbbAEzXQx+E4LWX/TJlbPoavWdl4fsLrMrPuHK/WgDl/7I1W5kHl2z56dK2bfwH4iuIxtZEY85PSutt/EZhYkLbiRR3/u1XfxbDcqxR2SEHoDzmgCDTPhxqUDrcXU8ZHQoDWnJ4Y8OwX/lTykOBk4Ncxd+MLq0vt0M0jydMZ4xWLqPiC8u73zI3O4jmgD0qKbwjp0DSQlWuV6bqrHxslpb+aYYg4PGBXlBmnN0zySMBjOD60j3Mk1n5krHAbGKAPRr74gy3MouEO2YdAK5rVvF2v6rfDMpAXpzWLayWrOoOc4qaSFluWZDjI4oAsSa5fSwGK4nZZAOoNZ6zXEsTTtMxh6YY85rJnju/N2HO7dwfWtAW95FGk1ypjiPGw96ALCPYyQmO7ZsDkYrPPlGcmDcUH96rM8CmTEQ3LjPFU0lnG5Hj2g8DigByiGfPzBZBUASfODKSAfWrENhF8xeTD9etRrbuuX3ZoAkZnC4Q806Lc0gMpqENJH15FNZ5DhwMCgC7dKQQYwDUbXM6oFCr706KcND8/WoEYyzlccUALHGXm3Bjk1KUmhJUdD60gRo5MKKilmneXaaAJoRcA72C8HIq5FcvqN55F5gKo4HaqkYlEO4mhY2Vt5JEhoA6SO5WaEyTnFU3sry5kCxSgQk9zS6cIpLd0vTtcDIFJYq4Mk8shEXKgZoAstbWlgq/aPnJ4LL0q2txpdpEJI4i+e4FU5o/L0hljy6Mc5brVWzvWtrN4GRWDDqaAOgtdSinGLdUxVK916W2uGjZyG/2OlZOl7bdZ5CxG4E0yCNJ9Plb72W6nrQA9NTe5mZjK5x6molv57i5McpAA71W2NESkYqHyzLNnJXHNAGsY4LhthmdcdDmo5FkiYyId0mMADpiq4bzBtf5eMCrlqgtYfs8jbmJyCaAKMkrWkPnTJuLnHNS28PkutzKQQ3IFaU1tHfBVbaqLzk9KhufsayLBHFK5xjIGRQBTuEFxqvmDhAueOlQTQxvBvBwAcbe9asVkylYwwQE5+arl5otp5iTxyAyY6A8ZoA5+FoVuVQoc/Srd1FcSkPCwQD1rZsvC+rXWoJIkIUDkkjgiuqvPAE95aLcqDHGo5ToSaAOBsViluLVJ0+dJQzn1Ga7D4hW1hqM9rfaQUW1EQjZB/erHk0O/s7lv8ARnGOMkdqzmEwumiKy7B1U9M0AZ7JNp9t9hXa903zBu2KYFaUETKBIB17VJK6S3BjjDeeO5p6pIRslHTvQBmpEiynz2Ptil8+BX8hQcetWZ0jB3t0FQlUa3NwAPSgCGXyiPkPNPgXzWw64pbayWT58mrjRrDhepoAheyw4VRwauDTBFD5ijmlSZQgJ5NWHvlW3wSPpQBiyzskxynFMSSOSXJXk1JNcxm5AZRg+laFta20kitkCgDOlLpIBg4pBI320IyE8dq3NQt4Y0QxAFqhEYJEkEYafHIoAdcRqZQznbIeMVPYWEzXTQTnEOMg1WKvcakJ5DwBxjpmpmm1KOYLOMRngEelAA87RyNa8FAevtVS78qRgIuo61bu4AiAgEg8571ntIqAREfMxwKAAyAxBQMZ4NIpe2YQr/qzzVj7MYpgkjLuIzTHtpZgXidQB2PWgCYRJt3jnNVp4dsg24AJqCJrmK5AlyUJwMV01xoBGkLeSXUR77QeaAMK6jiYRqowRycU+dV3LKSdoXFW7aza6ZpAQqqMYbqarXS7IdrcsWxx0oAsWl1YT2P2W7YqAcgr1rch1PTo7RLKxt1aYnG5hXNC0gjmCg5BGd3aur8FeHb3XNdCQwFox/EBQA2Twre3l2t5dyqsJGcIav8A/COx+XCYBIUDDr1r2Kw+H0MsSwnejJyQ9a0HhiyW4QfZ9yKcYUUAc7a6SU8PwJJBnAGwoOc+9Mkmu4bpEvosXY4UL93b717LB4YnttFFzbWTSRkfdIyRXO3Phi8nk86TTpfs+fvbeRQB53qsDTxqxgiAPXiuPm0iKXWJUMca4TPSvbNR8LPdRLbWun3PmDndtOK821LR5rfxVPbXEMkDLGeX4oA8A1Z/snimVF28MRxUMlzLtJxT/EVkR4pneJ84c9arRCfAEmMUAVpJS7bXPFPBUReSvSrEsNvuBUjfVNtyXSnqhOMUAWo5TDFiiNmZzIep6ZqG4YrqS2bA5xuz7VeZFaBZY+ADgg0AViZYidw4NRSOWPWtK42PCDkdKpRRBm+8OelAEdrHGZyZuuKmzkkxkhAauHSpoYBcTupU8DFWYrK3liaJeJMZoAlsBBPbFpTkgVYt5bSFjNBgv0waz7Ux2UTiUkoTj8aasPlMblCTuPAoAtRolpGEc5XPWpbu+t2kRT2rHE1xcBQ+Rz3q7NZKRGSw3UATXeowxlQV3ZHSsy48ozpKVIyasXccVtcrLICwxwKYlxBNGRNGVHbNAEuowQHy7kSnOOgNa+n6TZz6R9uuYpkHQN/DWfoljDfeIrS2uCwt3lCknpjNfoba/s/eFvEf7PlrpmixxfbHQN5o9aAPzyjjRb94vLLw9iBWvoGg6fqN7Ir3ko4OxGPGa3/ix4O1n4TeMm0i5VHQjg1xFve3ASO7tX2TO33fWgDuLzwf9n8LS3NzdxRXa52jOAVrI8J+FJPFSz2tkQXQHLN3+lYXiBPEU98ia1LPb2JTIBJBJruvhT4q0Hw85hvtwycKw7/WgDk7/wAL6rpMv9nPA8sbSbdqjL5r7J+AHwd1OLwjFqTWYjZxkeaOat/Bz4e6f4u+Ii+KruCO4sgMquMrX1pAlrZRraW0CxRrwAgwBQB5evwkE0yy3mxTn5tnpW9Z/CrwzY36zxxbkxyG9a7fDiYAMSvvQ6s/yqcL3oApQaNpNtB5a28QjH94cVBJb+HTGYWaxQdMEqKs38MNzZ/YhNhm4yp5r5s/aA0Wfw54ce70/WJ4blfnX5sDNAH0db2mgoBbQRWbN14CkmvOPif8INN8W6Zd3trbpBerEduwYzgV8F6R8efihpFw1wbt55YThRuzkCvsD4T/AB01bXfhJP4p8WR/ZvJU5EnG7FAH55+MdFvNC8aXum6lFJFKkpA3DGRmsNtoj255r0j43fEHRfiP8T7jU9JgWFI2KHaMZNeeR2rOhVjzQBQePfzu6UzayKJgdxB4q1JbFM4PNPhhRrPaM9c4NAERkZisvl7n9akKyS3O0HaoGSKebgW0wKxZB45FNnWVZSwG3IzigBVFu9uy7juFNSCMxllY8U1BC9sTnnPNWITCsXAOKAJLR2ZPLkdmTtmppJRbuzgkZFOijUwExD5euar3BWSEBvv5xQBFDI0sR388095Z4psJho6Xy/Kfy8Y4p1vbSSE+W4A9GoAlieKSQKFIqxcwqLhSWIAFOie2jv8Ay3UAY4NMvcSoHU4OaAK8yT3ChlxhexoE8NzcfZp0ClR1FXYrSS5n8pXCsq5NUl+zT3rRAYkHy5FAGnpssY2xOMJG24MOtfpZ+zHrJ1b4JweZOXMTbQc84r81rFY7fNvIN7t6V9Q/sq/Ea48N+NG8O6rNs0uYERKTzvI4oA5H9s8CT40qArNGE79c18/6bpcckcOoXUnlpA4dM8AkV9zftW/B7XfFl5F4p8O2/mybBlQMnGK+I9Y0XW7SZ9A1ezns44xuMrgqM0AWPF/im98WXUIvIo0jgQIvlDggVn+GtC1fxP4kh0fQbCaYk4d0XIAr074H/BjV/iVcNBpwBgQ4eZumPrXrcstp+zl8SY9CsrGC6uJ1w7sAcZ9KAPpL4B+GpPBPwxg0Z1Z7hvmZ27H0r2AZaLIAz71w/wALdVn1vwcmpyQhIZiW+Yc5rumBK4FACIMpz1prA7SIj8x61JnIyKjYEHfH170Acrd6Vq66nLLps2Mr8pc8bq+OfjP4Q+OniX4h/wBhaleQyafI3yeU3OK+5dVtZ7zSpYrSTZNt+Ug45rzLwd4C8RweP5tZ8T3BmjGfKDNn6UAeUfDL9ku2sbaG68VkSMQGKnmtX9qDwTD4f/Zukg8I25gMTAMIhjK45r6ZZZucHAB4HtWL4x0K38S+BtR0iaNX8yBgoI74oA/FyySO5uGkiXYVOJCf71aZiuVbzAwwK1PHXhq88G/ELUfDlzH5RM7OvbjNZ8YSWEJ5nI460ANEZlXczDNMSGYXbZxnHQU9YDA+4v8ALUX2yKC7JJJBFAEtm4mn8i5QbFOQadqM8U+odMbV2gCoFuUklJjGGNMAxe7z1NAFSKSKK8MWCQTU7M/9oLDGPkapXjhF4Co69amnhWOZJFFAD2+029yLaIZRhTngdINkmNwO7NTC483AhTMmOaidZiAJQTFnj1zQAkMdxeP9o24KjAX1rTOlQHSvtUsuyfONoNOtg0LBiB52OPTFLeRxyL9tlkIXoUBoAzGKGYNJxnikuMrcrDvATqKv6hFbJeKTE4A9qrT2tlcuJ9zBh2oAjeO88vfbSYboee1Phs1Z4orcZuJGwfXNZ5nmttVDHcYOmBX07+zl8IbDxv4mh1XUomWGM713dCaAOx+Fn7Mg1fwT/wAJJqi4Yxl1VupwM14p4uguvCXxBN3pb+TLaS5VDxnBr9QLKxtdJ0aKwiTbAi+WFX0r5n+O/wCzwNf1Y+JtDUhQNzxr1JoA1/gZ+0roXjy1h8MeI2it9aiULmbARgBjvXo/jb4OeB/iRbumq2UIgZceZbAAk+ua/OjxZ4J17SNRW5021u7K6tjnzIwVJx716b8Lvjf8eLq/i0jTrGWe1iARndSeB3oA+t/CHw90j4NeHLjTvDjqtq2Srsfmz6V5nP8ACHUvHvxHPi7xKQbCJ9wLdSK4/wCJPxm1XTvDqWd+0iX4O5h7+lWfBXx9vNa8F/2dc5iuyNsa9M0AfUnhu706Gzj07SVEdnCNm3pzXUKd65zhfevDvh1rF8NPA1QGO+d9wU8ZWva4ZIry3BU/w84oAs5B+UHj1pvyxgqM81AkTC32IeM9TVnjAHU0AQtGwiyhO7NLgmMecSD7VJ7morieOCMNMePX0oAl+Ykbfu1G7pE6rgncajjv7GUfur6Bh7MKUSwyP5COHfGdw5oA+Af24vh61h41h8cWVswhdArlBxnvXyLaMFZZdxwwzX68/GfwXD45+D2p6TcwoZI4jKrsPQE1+RjWc9rqGowyj5be4MQA9jQBPcsskYG8/SqEqAqMdatw2zz3O9M4A6VI8ECowk4NAENrGo/et09qmneMRbo1O6mRmKKyyDxu71P5ivOrKBtx0oAZaYMRkkByKm85Jo8YPFRy3HPlquBUazeUMYHNAF/SLqGLUGDqMY71tQLBcTNIuA5P3T0xWNb6e0i/aEHPWr0kLJpiXSttlVuSOlAF2eKKH93zs6575pixWTRZu2J9FFLK09xFHdlD5ZAXbj9asGwjt3UuclhnFAFa71J5ZGjliQNjjiubmN69qzoVB3YArp5TYSTHUpY2SIjaEI5zVnRvD9pqcqAvtj37jz2oAreAvDt54p8Z2GhiHzJWlG4DnjNfqZ4K+Huk+DfCFlZ6bF5c4jUuR3OK8P8A2dPg/wCHItfj8cWTRuqJs8tuu7HWvqlgQd45bOAPagB4AMS7+eOc01ghYqRuBH3T0pxUsPmpFxvIA7UAc7rXgnwzryMb/ToPmGCVUAmuF8T2fhv4S+DJ9Q8O6dbids7i4GcV62pwnzDPNeD/ALQsN1daLIuStqY8YHrQB8f+NvGOmeN/FRkmRVkEmWArvPCfgqz1CWz1yyIRLdgzKO+K8q07wpbJdTzSTLHdbiQGOOK7XS/E2oeH9Dmhsp1K7SDzQB7ZffEawuPiHZpYlUESCJlX1r6P8MXJbw/Fcu4G8Z5r88PAniLTLvxeJ9S3/aTLnPbrX1ivxGsLmOy8OaXKVuePnzxigD3tbuEuEXvUqqyn5TxWNorI9rDFMczbAS3rW2MbuTz6UAJuAO1qgvLSO8tJYnOPMQrn0pt9eWtjbPNdvsjQbixrz0fGDwpqGv8A9i2WqW9vcBtpMrgUAeG/HDwd8TvAnhy613wlqbyaYj+ZIC/zDvXzt4c/av8Ailo13FM86S2UcgSUMct71+jeq22i+KNFu9A1G/huLV4dz7GByK/KX4y+HPD3h34v3mmeFZWez8wl1J4zmgD6J+IP7bMmq+Cv7J0KFhc3EXlysBzkjmvkwPcNfXEt2vNwxlbPqeaht7WEzkxIgcDgsO9X7RLm8gMF1ETKDwyjjFAEulkXEjeSuD0xV2bSYliL3RxKe1QRiPTpFSP5Zc960bmOTUIld5VWX60Ac9c2UPMaNz1pllCCWZugrV/stkuWZpQQR0zSQaefKeIsAx5DdqAMaQ7mI28A9afBatdXAAHAq4ipArRTRlyT95Rmuh0DSBc3O6IgBRuINAEllaNBpudhweD9KmOkfatKEcYb7MG3e+a6q3sobqzcR7QVGMH1qTSUSGxe0kAMxP4YoA5F7lYpxZMg85F49MVlLevNeMsmRg45rsNU0mCCfzmXIJyWHWs9tKsr2QND8igcmgDAunvNXuI3jhChjt2AV7V4W+E98/gxbvY4uMb8D0rU+D/wa1LXLT+2NXg8mOFg21hjNfQ0k+n6FpUZgjUunyGP2oA8o+FnjHV/BfitIrkypa52GM9PrivtDRNVt9W0aO9t5Fbeu7APIr5T8QxaRqmopc2sIikPbGOa6fwt4wvPBt9DHfysYW6AnjFAH0lEWYb5ODTg285A4rN0fV7LxBpEd7ayAo3JArRVz5m3GFoARpEjQ4BJrwj46tq934dkkQKkUYzg9692bZGwJGcmvGv2hdN1W98Gu+mypGI13MCcZFAHwfezPqWszTSNJAE+X0yay7i4ubeBIiZDE0mC3tW7Ktzr0csUISKaFvnxxnFZGoXdw2niyREZkOMj1oA67SLTSdP1O3kICoyhmc17N4T0mLUNYttRtg/2RWH+/n/CvCdHhuLrQ47bVlZREd6MOtesfDz4kQWmvR2qwH7Qg2dPk2+v1oA+19HFvFo1u7yBpAoAwea0FuYXvhCW/egZ9sVwXgy+t9RjNzbTlgVyVY9/auhtre9a7a5IKpnAz1zQB4t+0r428QaDZ21hpeTBPIIyE+9k1yumfssReLPC8PiPUNUurbVJohLF5TEfMema9z8Z+B9J1iKPUtWiM93E2/Z1GK828Y/tKaB4AaPSltZlhhXbyOcigD5x+IWhftC/A2GfW7zVPtWlSZhjYPu+X0PvXz3PevfTTeINd3Pd3GWx7mvob43ftLxfFbwIfDVhblfn35YYr59gs7yS3WS9jDQqMKB60AZ1tatNbEzNsjZsjHWtVtRn0yy22UIkbHUjJq7YaKGBub5WjH8Kniq96/2WQpFHuX3FAGZGbm/JubwbT14pS6oPNkkcRjgYPepB9ombKgbO4FII1nf7OI2Ve+4UATWYa+nGZSHHO7PGK2Li2guLdY7ZiEU/P61Tgskt4PKwwtuzDrmt3QoLaSYmQ5mPAA6YoAzZxFZW6m1jEiY+YsMmtfSo0ksRdWDbZmOCDU2r6G8Vmz24/d9SDT/Clg2ouLW2BR423HPFAGzaaXeRAGbcrMM+1Xk0uaJTKuSfWt+4nV7ZbWWP94gxvApkUwhhxMMr0FAHL6gzi1dWXLY71zF5O1toJmYFG3dq7LViBLu2Hb61zWrT2l5bi02ZI/u0Afc2meItOFv/AGHbxqjk5zF0qjqtjZy6qHV90ijJHapYPC0OkQNZ2Egk1XqXb+7XOaveXGnDIJLKfmU/ezQAmp2EM0w1FAI0TgR9CTWPqjNeaesWoIwmB+THXFdLZGHxLYBoJVjvoxkRZ6/hWbc297c3ZW5VEukG056YoA6b4Y+LhoOqR6deyn7K3AJPAr6GW6hktkuI2DxOMhlr5q0rw7Zzaa/nTqijkEnndXpHw58RNbxtoGqTq+0/I5PagD04HYAx5U15p8Z9Ne88JM0buNwwcGvS96zrtj5X1rP8QaRHrOgS2DAEsuFPoaAPzlu9KsNC8WzLJL98fMoNc1rNhZWzfbLB9yu/EZ65r0H4x+E7zwh49a1vYJjcudyT4/d7frXDTrp3mwXCMzXxIDL/AA49aAN/SLkWWmGXW1VjIm2ML2rBj1O+0W6MMCRgzSZSQjkA1Jql7DBrKWQy6GPduPQGuWlvJNQ1N7WQN5i/cxQB73ovxP13wTawvfX0LKwBUK1eyeFvjPqvim2tVR4/tDOB8vTbXxjpOlWTzSnxddzFAp8sZrR8HeMrzwtrLHThKdO34R260AfqDHPH9gheWWJyyDfkg9q+T/2q/h3aa3pDan4dFstwg3yDArgrn4767YBS1y+HGFBNYc/jTxL4vma2urhxE/UZ6igD50gTZdyrJHHHIg2EgY5rpvDUgtdHB1OMyQ+ZkGrnjrQdNsb4RQkxSscnPGTWfBd3dnpIs5FR4iOvWgDt9esrfWNGS+sZIo1VcBQa4O5tH+wsZHjLdOK0bHUNLhtRZ3k8o3noDWfrMFpa3YFrJIysM8nigDGlkGlWgkiRnl3ZIqzLeSXlqt61v5a4xwMc1PaW895MVjCFAM/NSCeZC1jOI9pOBigC/p9wt5pTW2zMwGc+1W9Nt5NPtjeqp64waq6dY3kC/Z4nj80ndn2rpo7S8u7VRujWNOSD3NAFd7+eSMm6G2FhwvfNT+GLw6VqJlnTIkO1WTpimiFTNLc6kuY1TAC9KPDMm2yaR0H2Iy4QP97NAHXia4m1g2MSr5TLvyetWBbnymeb7oOAvesiXU4rTxOkMoJuGXKOv3cVfmu5ySVI849c9MUALLHE1q8E4DDHDDtXn1/E1jqbS2yhlJ712xuoYbFwxJjPXPXNczdeRdKUBG7PFAH1n448Rvp3iOCbRZvl3fMWPJqv4h03Vtf06LxFpEkbXKKPNi7Ed+K43UHh1jRjftId69AKm8H+KZNNums5bgl2G3k/LigBI5rvTZ18RWBlBQ7Z4h+tdgmtaR4gsY7yByX6MifeDe9Yl7PNbag72cStFccMpHHNeaXupar8NfiCNRSNpba56oR8ozQB7uYLSbTGgFyyXSruxnHFYFrra2QY28r+fG3JJ5q1pUthrXhsaxBKTPINxVe3tWB5lm2sNEIXFweCCOKAPoj4YeOrXX9P+wSyYuUH8XevRF3IhHU54r4ytdau/DPi6GSwmC5bLAGvrDwtr6+IPDUN3DKjT7RvANAFD4geA9H8f+ErrRdUtkMpTMU4A3K2OOa/Ov4heEda+HGqXGm36F5BIfKcf3e1fp+JFL7Bw3c18zftFfDy71e6F/bw+YnUsRmgD4xh8RWR01BqKHeT171uW76PBH/aqIDLt+UVV1Lw5aN4pFhPbsJVGMAcVt6d4dhnuzpaq2+IbySOCPSgDkrq08Q65jUUtpBahsdO1dNb2dxLYpai0xCg3Ftvetefx5BpWjS2ENrGoTMZUjnPrVfw/wCLRe6c2nssQlDbw39KAMe+0O51uOMRRtE8bcBxjNdNo9lc6VdRyajhQijaR0NRX+v/AGu4QMEhlU7QV4FWrgX99ZiG6uoXjAz8h5oA5vx5p9pr1wdTuZVBjHCoeSK5IJp83hdrq13CVDgq/WusXRt91Ndh5HgVSMHpmuXvJbT+yLhI0K3OSNgHagDnnaynRHBzKDzXSxx2V1py+Ym5guM1x1rFDHprygMJd2Tmuv8ADV3byMplx5bfLtPXNAGN9rtrG+a3UON3AIpJbGJHE0pYljlTXba14XtILMz4UvjfuHpXF3GphrfBx5MZx70AalnbqkqszuJRzn2ofUXl8QeRE7pAoy/vVK31UXsmEGNgqu96GnN2oAH3SBQB3tu6XGim6jQmxXjJ7tWXbanafbmtrhCJMfKidPrViGW7uPh8LLTGRRu3MrdazbYRWVwt/KgkuMbNg5OaANzUikfhiNoXT7UZPvP94CtFoZn0qFGlXO0HcD3rA1qxhl0ZLq5d4Zydwi6HH0q7oX+k2oSW4/d428nmgCee3llt9/33HHy9MVky6Pcx3H2qAkIeoPrXVm40/RomsrbMkjjgtzWRcT3sdsY7gD5jkYoA6fS9ZvmMlujYXbls9MVQGpiVj5LMFR8k/wAWapzJfwWIt4x5c2eSeMisyW4ezu1mBUyEYZR0oA9y8PalJrOjRQAj7THjFa2uadp/iDTm02+jQ3qrhSfWvLfB+rXNvepJDIASeQa76bU1h8Qx6jMjsuP4R3oA4HR/FGufDjxe1pqcTtpxbAyOMV6vZeINH1p21y0hHlsnYd64X4izDxLpZhitlSdV3byO1eb+CvHl1oevLod0AbEPgn3oA9L1e2u3u21BnK7nwoJr0T4X+MNQ8G+IIjqk7NYzDaATxzXL6i1lq7JdRhvswTcAvrTbCyuNf0eeG3VkkhUmEt/eHSgD7UtbqDVNNju7U/u5BuBrI8YWhu/DMkPliTC5zXhfwG+K9/bSy+CfHcqxX6uVhc8Ar2r6RVYjF5f3kccE96APgDxzbppfjOa9FkQ4yPu154/ibUrfWnukVUgcbV9c19TftN2+l+HfDIu7e0U3kjdh2r491ZhqEKrE4ScLvYdsUAPhgivPEU0+u4aQqXAj6Y/xpz/2Jb6F/aGkCVH83YytwaytOvJml8y0jb5DtYyjrWhYXUd94pe3uzCiBOEXpmgC1qbW8unRookV2UEv6VmaPJc6XfNcG8knRxtA3ZxW59mv57Ga1mkgeLJ2lDyBVBdHi0zQhJZy7pjJyshoA3fDmoagNQk0682CCXlSa47xdYXui+JzKGTc55X2rp7m0mudLjksXxdIA2R615v4nvtUvL8vqMha6Ubfl6YoALyVGkHllTG3931pNP8AtEVym1sT7s+22sezMVvYlmZi5PQ1Jb3NxFebJD+6PQ96APaLS7tb/TVgmk/dbcMSec1xWpeHYovEUczK39ml/mYdKz7HU5YVEMjncx7eldb5uoX+jf2UiobMjO89c0AY2unw7Y61GmjhmQx4bHrWdB/ZkytbQK/nHkZ6ZqvfWNzo+oZlQyIf4sVKPO8v7Rp6r5h+8PQUAbOmObSN/tM26+I2okZ4xUVoL211dbhwGug+5Vb7tYthOYNRaWAs0h67+xrUN7cM+GI+0ZyDQBq+JNdTVb6ITwsNUA27UHy4qbSNIuYp1aefamN2AaqafqFqt4xnjVrvb94ip4bn7RuEcx83d0zQBd1K8825QxKdyHG6p5Lt571IgMqF5rGuNaisbj7JcoGUjqvrSDVYo7UyxqdxPGaAPRvEWnatO/mXMRjAH8IxXA3QjjufnD5HrX1EmkLq2U1Hy0b0ryT4j+G7fS7thZ27MO7AcUAcHpOr+TrCxhjjtivbtDmu7vw0JQIzKvJL9MV85uk9vepc2xCndhg1et+FPEUcqJpk7t5LL/Aec0AeiRW+m6jp811e7RAq4bb1zXzp4qg0218TSz6cCYN5C+ua9fm1q3sBc6UjEXJQkK3pXjU0TXF3czhlOHOQelAHongPxo0caaXfbTMOct0217bpt7a3Nl9q0yLbCB820d6+UrIHykuEDBQ2OPvf/qr33wT4lis9GNvKAWaPA9KAMzxLpV1qHiU6rYSmG4tv3gcHBJHavof4D/Fv/hO9KOg6yph1Sz+UbuCwFeKIiX+myeXKI5hJuKk4LD0qK1vLzw54ht/FOjwmCZGCyRqMbh3NAH0v8TfA1n4v0y4N8gYxxnYD61+aXxFguPD/AI/fQoYpYpEl4lPC4z0r9TPC2vWXjPwfDqCyKZHTa6A8g14T8fPhj4H1Xw9LpsgistbYb0u5PlB9s0AfFNzqkt1JFZW0aCcJ8zRjirWn6PpRjab7UUv8fMxPFZsunS+DdYm0eWdLi7OQsqnII+tUFuLUq8F5I4GdwKHnNAG9bSQaXeM1rPLKpPIY55q8zDWpja7zFdAbg2cLisTSdSsftBa4UuAMDHpUt1fROwe2by7ENkt0bNAGrb6tJp1vLbzH5gCua46Ldc6vLPdDMZOQTWzeXtlfzhonHC4x61lNKg3wDgY60AZF6iNetJEP3Y7VSjlkkcnHStKIKVkjyCazoyqXbQtwTQBat53fLE/MtdHo3iZxttnfAziuaURQt5RPLdKlijsYbzy5ldZDyGHSgD1O+a3u9CwsBlcj7wGa4GNbrT9RZmyqHsa1tC8V39jdLZxCJ42OMt6Vs+IrWyex+0XEZaVx/wAsx0oA5lkieTzonQZ9KlSxaW384zLuHoayDBawRNFvk39RRa3lvGhXMobpg0AbqQKLXzTKu7pnPNMgQ2kxlWQndWI80bsEgdwSehq8/nR2waRsjFAF2aLzJPNxv75NXJWifRgwUBgcYqpZXG+2KAgk05yYosScZ/KgD630y+s7u1N1deajr37VZuo9N16x8gIhBO35utcboXiyK+0to54VWLsR1zWfd+JE03UFGWE27OAeNtAHnHxZ8F3WieI1S0kX7Kw3fKe9Z3gq9Gl6zby3Th2DDIPpXsPiqHQvEnhltQiMhmSPJ3HPNeDWEtpBqM7TFiEJAoA9c8dad9q1e38SaWR5boEkx0xXGanpOmRqosXbaw3N/vV1WjeI9NuPh61nKGYhupNY72kU8Ul3aH92BwD60Ac5C0sdwFhQGQdVxxivT/CUaXVsBEM7PmevKtNmuX12WFgPMH8q9L+HN48PiCZJwDblSGFAHUhtPv8AVo7i3n2yRMAY1PXHrXX6k8MypcmNGOzaVXpivPoJ/DUHiu7NgZPPCszAnit3wHrUOpvNG+WthIVG7rmgDsvh544s/B3isJKZVspzt2t0DGvTfjh8PrP4q/BWZFumhnijNzHPbnDcDOMivHtc0EG5L6gqrDjMW0c57V6T8G/GJuYJfBeps0u8FI2J/hIxj8qAPzhubea3urpbuWR5LSQwhpDljjiqzq0KrfKheRjtb0Ar1D9prwgPAv7QUmlQEC2ux54UccHmub8M6cNS02a2jUEKpYE0Ac5Ky2UYksBlXGX3djUF5cRTacFUkOTyq9KPJu21GazlI4YqMVHJZyafcmOTDFulAFMlrVFnDnzPSrE0rT2YlTIc8UjWUjjc5+XNTFokVYFFAFWKGa1TzXOSeaqlTJc+e3BrUu45Y5FVzwRVYxbjkcYoAieJp2EgHzLyKsrJd3iBXjUAcZxzSQzoi/OORUr3OHW4UYUHpQBDFataanulZgoGR9a67w94id1Md6geMnau8Vi3Gy/iWVRggc1FcyxW1kpUYIPagDc1fTFe+zabQ7fNz0rLksZ1lD3KoqjjA610fhuMXyJcakT5PRMdc1e1jSIW1EEMfOAzjttoA4mW1kFyGgQbDxmppIZooWW5ywxkAVr3ksEdr5EK/uweT3zWbYXUlxrjIwDIF6GgCbSIIn0VruMMrhsEN6VW1rUUe3WCL5sdStSnVFMsmmIgUEnOKgtLKFL5oI/mJ5+agD//2Q=="
 },
 {
 "id": "pinchas-weinberger-jr",
@@ -4014,7 +4029,7 @@ window.PEOPLE=[
 "Survived the camps, lived in Uruguay after the war and moved to New York in 1964 (Zadey’s story, 2009, when he had just turned 93)",
 "Signed a Yad Vashem Page of Testimony for his father as “P. Weinberger, son” in 1998, then living in Brooklyn",
 "Very likely the Pinchas Weinberger who died in Brooklyn on 28 Feb 2012, aged 96, and is buried in the Satmar cemetery at Kiryas Joel (not yet confirmed)",
-"His first wife Bracha Tzirl (Isabella), née Stern, and their sons Yishayahu Shlomo (Zalman) and Meir Shmuel (Levi) were murdered in June 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html); Yad Vashem https://collections.yadvashem.org/en/names/1954606)"
+"His first wife Bracha Tzirl (Isabella), née Stern, and their sons Yishayahu Shlomo (Zalman) and Meir Shmuel (Levi) were murdered in June 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html); Yad Vashem https://collections.yadvashem.org/en/names/1954606)"
 ],
 "stories": [],
 "recs": [
@@ -4055,8 +4070,9 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "DEAT": {
-"date": "1935",
-"place": ""
+"date": "21 DEC 1934",
+"place": "Dunajská Streda",
+"heb": "Hebrew date 15 Tevet 5695"
 }
 },
 "marr": null,
@@ -4068,7 +4084,8 @@ window.PEOPLE=[
 ],
 "sibling": true,
 "facts": [
-"Daughter of Rabbi Hillel and Leah; died in 1935 at age 18, before the war"
+"Daughter of Rabbi Hillel and Leah; died in 1935 at age 18, before the war",
+"Died 15 Tevet 5695 (21 Dec 1934), aged 18 (Serdahely memorial book, p. 114) [scan of p. 114: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=119]"
 ],
 "stories": [],
 "recs": [],
@@ -4088,8 +4105,9 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "DEAT": {
-"date": "ABT 1936",
-"place": ""
+"date": "10 SEP 1936",
+"place": "Dunajská Streda",
+"heb": "Hebrew date 23 Elul 5696"
 },
 "BIRT": {
 "date": "11 NOV 1923",
@@ -4106,7 +4124,8 @@ window.PEOPLE=[
 "sibling": true,
 "facts": [
 "Son of Rabbi Hillel and Leah; killed in an accident about 1936, just after his bar mitzvah",
-"Born 11 Nov 1923 as [son] Samuel (Bratislava birth index), which fits his death soon after his bar mitzvah"
+"Born 11 Nov 1923 as [son] Samuel (Bratislava birth index), which fits his death soon after his bar mitzvah",
+"Called Yaakov Yokev Shmuel; died 23 Elul 5696 (10 Sep 1936) in an accident while the yeshiva kitchen was being built, “shortly after his bar mitzvah” (Serdahely memorial book, p. 114) [scan of p. 114: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=119]. Conflict: his recorded birth on 11 Nov 1923 would make him only 12, so either that date or the book is off"
 ],
 "stories": [],
 "recs": [],
@@ -13437,7 +13456,7 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "First wife of Pinchas Weinberger, son of Rabbi Hillel; born 1 Oct 1920 in Secureni, daughter of Yosef Zerach and Feiga Stern (Yad Vashem https://collections.yadvashem.org/en/names/1954606, which names her husband Pinchas)",
-"Murdered in 1944 with her two sons: the memorial book gives 3 Jun 1944, Yad Vashem 12 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Murdered in 1944 with her two sons: the memorial book gives 3 Jun 1944, Yad Vashem 12 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13470,7 +13489,7 @@ window.PEOPLE=[
 "bracha-tzirl-stern"
 ],
 "facts": [
-"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13500,7 +13519,7 @@ window.PEOPLE=[
 "bracha-tzirl-stern"
 ],
 "facts": [
-"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Son of Pinchas Weinberger and Bracha Tzirl, née Stern; murdered 3 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13528,7 +13547,7 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "First wife of Rabbi Yechiel Weinberger; daughter of Shmuel. The memorial book calls her the town rabbi’s daughter-in-law, and Yechiel was the only married son besides Pinchas, whose wife is named separately, so she was Yechiel’s wife",
-"Murdered 18 Jun 1944 with her children Reizel, Chaim Menachem and Hadassah (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
+"Murdered 18 Jun 1944 with her children Reizel, Chaim Menachem and Hadassah (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
 "Probably née Zeitlin, from a Geni page title that could not be opened (unconfirmed)"
 ],
 "stories": [],
@@ -13562,7 +13581,7 @@ window.PEOPLE=[
 "beila-weinberger-yechiel"
 ],
 "facts": [
-"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13592,7 +13611,7 @@ window.PEOPLE=[
 "beila-weinberger-yechiel"
 ],
 "facts": [
-"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13622,7 +13641,7 @@ window.PEOPLE=[
 "beila-weinberger-yechiel"
 ],
 "facts": [
-"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
+"Child of Rabbi Yechiel Weinberger and his first wife Beila; murdered 18 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))"
 ],
 "stories": [],
 "recs": [],
@@ -13723,5 +13742,36 @@ window.PEOPLE=[
 "stories": [],
 "recs": [],
 "photos": []
+},
+{
+"id": "scheindel-weinberger",
+"name": "Scheindel Weinberger",
+"names": [
+"Scheindel Weinberger"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"DEAT": {
+"date": "18 JUN 1944",
+"place": "Auschwitz",
+"heb": "Hebrew date 27 Sivan 5704"
+}
+},
+"marr": null,
+"note": "Source: Alfred Engel, Kehilat Dunaserdahely (Tel Aviv, 1975), original Serdahely memorial book, p. 354 [scan of p. 354: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=359; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html]",
+"geni": [],
+"parents": [],
+"facts": [
+"Second wife and widow of Rabbi Shmuel Levi Weinberger (“in his second marriage”); murdered 27 Sivan 5704 (18 Jun 1944). Her maiden name is not given (Alfred Engel, Kehilat Dunaserdahely (Tel Aviv, 1975), original Serdahely memorial book, p. 354) [scan of p. 354: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=359; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html]"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"spouse": [
+"samuel-weinberger"
+]
 }
 ];
