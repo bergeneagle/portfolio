@@ -42,18 +42,18 @@ window.PLACES = [
  {id:'deutschkreutz',name:'Deutschkreutz',alt:'Németkeresztúr, Burgenland',lat:47.6,lon:16.6333,ev:[
   ['1894','Leopold Bruckner born, 11 Jun',['leopold-bruckner']],
   ['1897','Sara Hacker born, 20 Feb',['sara-hacker']],
-  ['1924','Breindel (Gertrude) Bruckner born, 21 Mar',['breindel-bruckner']],
+  ['1924','Breindel (Gertrude) Bruckner born, 21 Jul',['breindel-bruckner']],
   ['1926','Alex Bruckner born, 22 Feb',['alex-bruckner']],
   ['1938','The family distillery and business (Bruckner & Spiegel) were taken in the Aryanization of Burgenland',['leopold-bruckner']]]},
  {id:'vienna',name:'Vienna',alt:'Wien, Austria',lat:48.2082,lon:16.3738,ev:[
-  ['1938','Driven from Burgenland, the Bruckners lived in Vienna from June; Leopold was among Burgenland Jews arrested there',['leopold-bruckner','sara-hacker','breindel-bruckner','alex-bruckner','david-bruckner']],
+  ['1938','Driven from Burgenland, the Bruckners lived in Vienna from 5 April; Leopold was among Burgenland Jews arrested there',['leopold-bruckner','sara-hacker','breindel-bruckner','alex-bruckner','david-bruckner']],
   ['1939–40','The emigration file of the Jewish Community (IKG): petitions, passage forms and Sara’s handwritten plea',['sara-hacker','breindel-bruckner']]]},
  {id:'dachau',name:'Dachau',alt:'Germany',lat:48.27,lon:11.468,ev:[
   ['1939','Leopold Bruckner held in the Dachau and Buchenwald camps in early 1939',['leopold-bruckner']]]},
  {id:'buchenwald',name:'Buchenwald',alt:'near Weimar, Germany',lat:51.0217,lon:11.2483,ev:[
   ['1939','Leopold Bruckner held in the Dachau and Buchenwald camps in early 1939',['leopold-bruckner']]]},
  {id:'berlin',name:'Berlin',alt:'Germany',lat:52.52,lon:13.405,ev:[
-  ['1940','Train tickets to Berlin issued for Sara and Gertrud, September',['sara-hacker','breindel-bruckner']]]},
+  ['1940','Train tickets to Berlin issued for Sara and Gertrud, September; they left Vienna on 8 Oct',['sara-hacker','breindel-bruckner']]]},
  {id:'liverpool',name:'Liverpool',alt:'England',lat:53.4084,lon:-2.9916,ev:[
   ['1940','Alex and David sailed for New York on the Cunard White Star liner Samaria, 7 Nov',['alex-bruckner','david-bruckner']]]},
  {id:'banhida',name:'Bánhida',alt:'Tatabánya, Hungary',lat:47.5667,lon:18.4,ev:[
@@ -190,7 +190,7 @@ hillel:[
 sara:[
  ['1938','Driven out of Deutschkreutz in the Aryanization of Burgenland, the family loses its business, Bruckner & Spiegel.','leo-ari'],
  ['1938–40','In Vienna, Sara fights for a way out through the Jewish Community’s emigration office.','bb-20'],
- ['Sep 1940','Sara and Gertrud take the train to Berlin.'],
+ ['8 Oct 1940','Sara and Gertrud leave Vienna by train for Berlin.'],
  ['autumn 1940','They cross Russia on the Trans-Siberian railway (route drawn approximately).'],
  ['autumn 1940','Through Manchuria, China, toward Japan (approximate).'],
  ['autumn 1940','At Yokohama they board the NYK liner Hikawa Maru.','ship-hikawa'],
