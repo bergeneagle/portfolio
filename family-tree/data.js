@@ -3785,7 +3785,10 @@ window.PEOPLE=[
 "place": "Vlachovo, Podkarpatská Rus, Czechoslovakia (then Austria-Hungary)"
 }
 },
-"marr": null,
+"marr": {
+"date": "ABT 1931",
+"place": ""
+},
 "note": "USC Shoah Foundation Visual History Archive, testimony 1469:\nhttps://vha.usc.edu/testimony/1469\n\nCatalog record at the U.S. Holocaust Memorial Museum:\nhttps://collections.ushmm.org/search/catalog/vha1469\n\nVideo of the testimony on YouTube: https://youtu.be/tTTx9xdDhqo\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )",
 "geni": [],
 "parents": [
@@ -3886,7 +3889,10 @@ window.PEOPLE=[
 "place": "Miami Beach, Florida"
 }
 },
-"marr": null,
+"marr": {
+"date": "ABT 1931",
+"place": ""
+},
 "note": "Source: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )",
 "geni": [],
 "parents": [
@@ -4675,7 +4681,10 @@ window.PEOPLE=[
 "place": "Auschwitz"
 }
 },
-"marr": null,
+"marr": {
+"date": "1923",
+"place": ""
+},
 "note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
 "geni": [],
 "parents": [
@@ -5248,7 +5257,10 @@ window.PEOPLE=[
 "place": "Bodrogkeresztúr, Hungary"
 }
 },
-"marr": null,
+"marr": {
+"date": "18 JUN 1889",
+"place": "Bodrogkeresztúr"
+},
 "note": "Source: marriage registration, Bodrogkeresztúr, 18 Jun 1889 (LDS film 642952, item 3)",
 "geni": [],
 "parents": [
@@ -5316,7 +5328,10 @@ window.PEOPLE=[
 "place": "Budapest, Hungary"
 }
 },
-"marr": null,
+"marr": {
+"date": "3 DEC 1911",
+"place": "Budapest"
+},
 "note": "Source: research note on Leah Charlotte Grosz’s profile (civil records of her children, which name the parents as “Weinberger Pinkász × Grosz Sarolta”)",
 "geni": [],
 "parents": [
@@ -5449,7 +5464,10 @@ window.PEOPLE=[
 "place": "Debrecen, Hungary"
 }
 },
-"marr": null,
+"marr": {
+"date": "1894",
+"place": "Debrecen"
+},
 "note": "Source: research note on Leah Charlotte Grosz’s profile (civil records of her children, which name the parents as “Weinberger Pinkász × Grosz Sarolta”)",
 "geni": [],
 "parents": [
@@ -11457,7 +11475,10 @@ window.PEOPLE=[
 "place": "Kolomyia, Ukraine"
 }
 },
-"marr": null,
+"marr": {
+"date": "1905",
+"place": ""
+},
 "note": "Source: photos and records on the family’s Geni profiles (see “New family links from the photos and documents”)",
 "geni": [],
 "parents": [
