@@ -5418,7 +5418,7 @@ window.PEOPLE=[
 "Died in Budapest on 1 Nov 1930 (10 Cheshvan 5691)",
 "Called Yaakov; lived in Budapest. His wife Sarah (Szeréna) was a daughter of Rabbi Chaim Yosef Tzvi Heller of Sighet. Olami (pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) lists eleven children, among them Yechiel; Chana; Rachel (husband Tzvi Chaim Pastinger); Hillel, murdered in Budapest on 27 Tevet 5705 (12 Jan 1945) with his wife, head nurse of the Jewish hospital; Pinchas, murdered; Yosef Tzvi; Moshe Aharon of Montreal; Tcharna Fradel (husband Eliezer Yaakov Reich); Yissachar Dov; and Eliezer",
 "Olami (pp. 366, 374 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) names his wife as Sarah, née Kahana-Heller",
-"Profile picture: his gravestone in Budapest, from Olami (1998), p. 374"
+"Profile picture: his gravestone in Budapest, from Olami (1998), p. 374 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=387 scan of p. 374]"
 ],
 "stories": [],
 "recs": [],
@@ -5540,7 +5540,7 @@ window.PEOPLE=[
 "facts": [
 "Died in Budapest on 30 Dec 1933 (12 Tevet 5694)",
 "Called Shalom; rabbi of the Garay Street synagogue in Budapest; died 12 Tevet 5694 (30 Dec 1933). His one daughter was the wife of Rabbi Yoel Klein, who was murdered (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])",
-"Profile picture: his gravestone in Budapest, from Olami (1998), p. 374"
+"Profile picture: his gravestone in Budapest, from Olami (1998), p. 374 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=387 scan of p. 374]"
 ],
 "stories": [],
 "recs": [],
