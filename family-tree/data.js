@@ -15339,5 +15339,31 @@ window.PEOPLE=[
 "spouse": [
 "david-bruckner"
 ]
+},
+{
+"id": "yirmiyahu-weinberger",
+"names": [
+"Yirmiyahu Weinberger"
+],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), p. 374 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=387 scan of p. 374]",
+"geni": [],
+"parents": [
+"jakab-weinberger"
+],
+"name": "Yirmiyahu Weinberger",
+"alt": [],
+"recs": [],
+"stories": [],
+"photos": [],
+"sibling": true,
+"facts": [
+"Youngest of the eleven children of Yaakov (Jakab) Weinberger of Budapest; lived in Vienna and was living when Olami was written (1998)",
+"Deceased, according to the family (Dec 2026); death date not known"
+]
 }
 ];
