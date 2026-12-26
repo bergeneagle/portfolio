@@ -365,7 +365,7 @@ circle.tdot{stroke:#fff;filter:drop-shadow(0 1px 3px #0006)}
 <header>
  <div>
   <h1>The Weinberger family tree</h1>
-  <p>Eight generations of the family, from Rabbi Moshe Weinberger (born 1776) to the present day, across Pressburg, Serdahely, Deutschkreutz, Vienna and Philadelphia. Drag to explore, click anyone to open their photos, records and stories, or switch to the map to follow their journeys.</p>
+  <p>Many generations of the family, from Rabbi Moshe Weinberger (born 1776) and the rabbis before him to the present day, across Pressburg, Serdahely, Deutschkreutz, Vienna and Philadelphia. Drag to explore, click anyone to open their photos, records and stories, or switch to the map to follow their journeys.</p>
  </div>
  <nav class="tabs" aria-label="View"><button id="t-tree" aria-pressed="true">Tree</button><button id="t-people" aria-pressed="false">People</button><button id="t-time" aria-pressed="false">Timeline</button><button id="t-docs" aria-pressed="false">Doc<span class="lg">ument</span>s</button><button id="t-map" aria-pressed="false">Map</button><button id="t-ask" aria-pressed="false">Ask</button></nav>
  <form class="find" id="find"><input id="q" list="names" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><datalist id="names"></datalist></form>
@@ -417,7 +417,7 @@ const initials=n=>{const c=n.replace(/^(Rabbi|Baron) /,'').replace(/ of .*$/,'')
 const photoOf=p=>p.photo?`<img src="${esc(p.photo)}" alt="">`:p.placeholder?'?':esc(initials(p.name));
 const nrec=p=>(p.photos?.length||0)+p.recs.length;
 
-// layout: Ezra on the left, ancestors to the right
+// layout: youngest generation on the left, ancestors to the right
 const CW=290,RH=96,NW=236,NH=78,pos={};let slot=0,maxg=0;
 const place=(id,g)=>{const p=by[id];maxg=Math.max(maxg,g);
  const ps=p.parents.filter(x=>by[x]);
@@ -435,8 +435,11 @@ place('ezra-weinberger',0);
 const ez=pos['ezra-weinberger'];pos['laura-lachmann']={x:CW,y:ez.y+NH+70};pos['albert-weinberger']={x:0,y:ez.y+(NH+70)/2};
 const W=(maxg+1)*CW+NW,H=Math.max((slot-1)*RH+NH,pos['laura-lachmann'].y+NH)+80;
 const world=$('world'),svg=$('wires');
-const GN=['Ezra and family','Parents','Grandparents','Great-grandparents','2× great-grandparents','3× great-grandparents','4× great-grandparents','5× great-grandparents','6× great-grandparents','7× great-grandparents','8× great-grandparents','9× great-grandparents'];
-let html=['Children',...GN.slice(0,maxg+1)].map((t,g)=>`<div class="gen" style="left:${g*CW}px">${t}</div>`).join('');
+const ERA=(()=>{const c={};Object.entries(pos).forEach(([id,{x}])=>{const g=Math.round(x/CW),y=parseInt((String(by[id].ev?.BIRT?.date||'').match(/\d{4}/)||[])[0]);if(y)(c[g]??=[]).push(y)});
+ const m=[];for(let g=0;g<=maxg+1;g++){const a=(c[g]||[]).sort((p,q)=>p-q);m[g]=a.length?a[a.length>>1]:null}
+ for(let g=0;g<=maxg+1;g++)if(m[g]==null)for(let k=1;k<=maxg+1;k++){if(m[g+k]!=null){m[g]=m[g+k]+28*k;break}if(g>=k&&m[g-k]!=null){m[g]=m[g-k]-28*k;break}}
+ return m.map((y,g)=>g===0?'Youngest generation':y==null?'Generation':`Born around ${Math.round(y/10)*10}`)})();
+let html=ERA.slice(0,maxg+2).map((t,g)=>`<div class="gen" style="left:${g*CW}px">${t}</div>`).join('');
 html+=Object.entries(pos).map(([id,{x,y}])=>{const p=by[id],n=nrec(p);
  return `<button class="node" id="n-${id}" data-id="${id}" style="left:${x}px;top:${y}px;--c:${col(id)}"><span class="av">${photoOf(p)}</span><span><span class="nm">${esc(p.name)}</span><span class="yr">${esc(years(p))}</span></span>${n?`<span class="badge" title="photos and records">${n}</span>`:''}</button>`}).join('');
 const chips=(anchor,hint,ids,dy)=>{const z=pos[anchor];return `<div class="sibs" style="left:${z.x}px;top:${z.y+dy}px"><span class="hint" style="width:100%">${hint}</span>${ids.map(i=>`<button class="chip" data-id="${i}">${esc(by[i].name)}${by[i].recs.length?` · ${by[i].recs.length}`:''}</button>`).join('')}</div>`};
@@ -489,17 +492,17 @@ const focusNode=id=>{const p=pos[id]||pos[Object.keys(pos).find(k=>by[id]&&by[k]
 
 // panel
 const panel=$('panel');
-const linkify=t=>esc(t).replace(/\[(https?:\/\/\S+?) ([^\]]+)\]/g,'<a href="$1" target="_blank" rel="noopener">$2</a>').replace(/(^|[\s(>])(https?:\/\/[^\s<)]+)/g,'$1<a href="$2" target="_blank" rel="noopener">$2</a>').replace(/''(.+?)''/g,'$1');
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')+' ↗'}catch(e){return u}};
+const linkify=t=>esc(t).replace(/\[(https?:\/\/\S+?) ([^\]]+)\]/g,'<a href="$1" target="_blank" rel="noopener">$2</a>').replace(/\[([^\[\]<>]{2,80}?): (https?:\/\/[^\s<\]]+)\]/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/(^|[\s(\[;,])([A-Za-z][\w.’-]*(?: [\w.’-]+){0,2}): (https?:\/\/[^\s<)\]]+?)([.,;]?(?=[\s<)\]]|$))/g,'$1<a href="$3" target="_blank" rel="noopener">$2</a>$4').replace(/(^|[\s(>])(https?:\/\/[^\s<)\]]+?)([.,;]?(?=[\s<)\]]|$))/g,(m,a,u,z)=>`${a}<a href="${u}" target="_blank" rel="noopener">${host(u)}</a>${z}`).replace(/''(.+?)''/g,'$1');
 const he=s=>/[\u0590-\u05FF]/.test(s);
 let gallery=[],curView='tree';
 const open=(id,fromHash)=>{const p=by[id];if(!p)return;
  if(curView!=='tree')view('tree');
  document.querySelectorAll('.node.sel').forEach(n=>n.classList.remove('sel'));$('n-'+id)?.classList.add('sel');
- // highlight the line to Ezra
+ // highlight this person's links to parents and children
  const path=new Set();let cur=id;const kids={};Object.keys(pos).forEach(c=>by[c].parents.forEach(x=>kids[x]=c));
  if(by[id].sibling)cur=Object.keys(pos).find(k=>by[k].parents[0]===by[id].parents[0]);
- while(kids[cur]){path.add(kids[cur]+'>'+cur);cur=kids[cur];}
- svg.querySelectorAll('path').forEach(e=>e.classList.toggle('hot',path.has(e.dataset.c+'>'+e.dataset.p)));
+ svg.querySelectorAll('path').forEach(e=>e.classList.toggle('hot',e.dataset.c===id||e.dataset.p===id));
  const child=Object.keys(by).find(c=>by[c].parents.includes(id)&&!by[c].sibling);
  const sibs=p.parents.length?P.filter(q=>q.id!==id&&q.parents[0]===p.parents[0]&&p.parents[0]):[];
  const spouse=child?by[child].parents.find(x=>x!==id):null;
@@ -513,10 +516,10 @@ const open=(id,fromHash)=>{const p=by[id];if(!p)return;
  panel.innerHTML=`<div class="ph"><button class="x" id="close" aria-label="Close">✕</button><div class="hero"><button class="big" ${gallery.length?'data-g="0"':''} aria-label="Open pictures">${photoOf(p)}</button><div><h2>${esc(p.name)}</h2>${hebn.length?`<div class="he" dir="rtl">${hebn.map(esc).join(' · ')}</div>`:''}${lat.length?`<div class="aka">Also known as ${lat.map(esc).join(', ')}</div>`:''}<div class="aka">${esc(years(p))}</div><button class="pfopen" data-prof="${id}">Open full profile →</button>${p.video?`<a class="pfopen vid" style="margin-left:6px;display:inline-flex;align-items:center;text-decoration:none" href="${esc(p.video.url)}" target="_blank" rel="noopener">▶ Testimony</a>`:''}</div></div></div>
  <div class="body">
  ${ev.length||p.occu?`<dl>${p.occu?`<dt>Role</dt><dd>${esc(p.occu)}</dd>`:''}${ev.map(([k,v])=>`<dt>${k}</dt><dd>${pp(v)}</dd>`).join('')}</dl>`:''}
- ${p.facts.length?`<h3>${p.recs.length||p.photos?.length?'From the records':'About'}</h3><ul class="facts">${p.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+ ${p.facts.length?`<h3>${p.recs.length||p.photos?.length?'From the records':'About'}</h3><ul class="facts">${p.facts.map(f=>`<li>${linkify(f)}</li>`).join('')}</ul>`:''}
  <h3>Family</h3><div class="fam">${famBtn('Father',p.parents[0])}${famBtn('Mother',p.parents[1])}${spouse?famBtn('Spouse',spouse):''}${child?famBtn('Child',child):''}${sibs.map(q=>famBtn('Sibling',q.id)).join('')}</div>
  ${gallery.length?`<h3>Photos and records <span class="hint">(${gallery.length})</span></h3><div class="grid">${gallery.map((g,i)=>`<button class="th" data-g="${i}">${TR.rec[g.img]?'<span class="en">EN</span>':''}<img loading="lazy" src="img/${esc(g.img)}-t.jpg" alt=""><span>${esc(g.title)}</span></button>`).join('')}</div>`:''}
- ${p.stories.map((st,i)=>`<h3>${i?'':'Stories'}</h3><div class="story${st.paras.length>2?' fold':''}"><h4>${esc(st.title)}</h4><div class="by">${esc(st.by)}</div>${st.paras.map(x=>`<p>${esc(x)}</p>`).join('')}${st.paras.length>2?'<button class="more">Read the whole story</button>':''}</div>`).join('')}
+ ${p.stories.map((st,i)=>`<h3>${i?'':'Stories'}</h3><div class="story${st.paras.length>2?' fold':''}"><h4>${esc(st.title)}</h4><div class="by">${esc(st.by)}</div>${st.paras.map(x=>`<p>${linkify(x)}</p>`).join('')}${st.paras.length>2?'<button class="more">Read the whole story</button>':''}</div>`).join('')}
  ${unlinked.length?`<h3>More pictures on Geni <span class="hint">(${unlinked.length})</span></h3><div class="geni">${unlinked.map((g,i)=>`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title||(g.form==='pdf'?'Document':'Photo')+' '+(i+1))}${g.form==='pdf'?' (PDF)':''}</a>`).join('')}</div>`:''}
  ${(q=>q.length?`<h3>Places</h3><div class="pls">${q.map(x=>`<button data-place="${x.id}">${esc(x.name)}</button>`).join('')}</div>`:'')((window.PLACES||[]).filter(x=>x.ev.some(e=>e[2].includes(id))))}
  ${p.note?`<h3>Notes and sources</h3><div class="note">${linkify(p.note)}</div>`:''}
@@ -593,7 +596,7 @@ const rels=id=>{const p=by[id],par=p.parents.filter(x=>by[x]),kids=kidsOf(id);
 const anchor=id=>pos[id]?id:Object.keys(pos).find(k=>by[id].parents[0]&&by[k].parents[0]===by[id].parents[0]);
 const genOf=id=>{const a=anchor(id);return a?Math.round(pos[a].x/CW):99};
 const ORDER=P.map(p=>p.id).sort((a,b)=>{const A=anchor(a),B=anchor(b);return genOf(a)-genOf(b)||(A&&B?pos[A].y-pos[B].y:0)||(pos[a]?0:1)-(pos[b]?0:1)});
-const GL=['Children','Ezra’s generation','Parents’ generation','Grandparents','Great-grandparents','2× great-grandparents','3× great-grandparents','4× great-grandparents','5× great-grandparents','6× great-grandparents','7× great-grandparents','8× great-grandparents','9× great-grandparents'];GL[99]='Cousins and other relatives';
+const GL=ERA.slice();GL[99]='Cousins and other relatives';
 const nameSets=p=>{const alt=p.alt.filter(n=>!(he(n)&&/[a-z]/i.test(n)));return{heb:[...alt.filter(he),...p.nick.filter(he)],lat:[...alt.filter(n=>!he(n)),...p.nick.filter(n=>!he(n))]}};
 const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 const nm=id=>by[id].name;
@@ -710,12 +713,12 @@ const profile=id=>{const p=by[id];if(!p)return;view('profile');
   ${p.video?`<a class="vcard" href="${esc(p.video.url)}" target="_blank" rel="noopener"><img src="img/${p.id==='ethel-farkas'?'ethel-vha':''}.jpg" alt=""><span class="play">▶</span><span class="vt"><b>Her testimony, in her own words</b>USC Shoah Foundation interview, Miami Beach, 13 March 1995 · opens on YouTube</span></a>`:''}
    ${p.testimony?`<h2>What she tells in her testimony</h2><p class="hint">${esc(p.testimony.note)}</p><div class="tsum">${p.testimony.sum.map(([h,t])=>`<h3>${esc(h)}</h3><p>${esc(t)}</p>`).join('')}</div>${TR.rec['ethel-vha']?`<details class="tr"><summary>Read the full transcript (auto-generated)</summary><div class="md">${md(TR.rec['ethel-vha'])}</div></details>`:''}`:''}
   <h2>Life story</h2><div class="bio">${(p.bio||summary(p)).map(x=>`<p>${esc(x)}</p>`).join('')}</div>
-  ${!p.bio&&p.facts.length?`<ul class="facts">${p.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+  ${!p.bio&&p.facts.length?`<ul class="facts">${p.facts.map(f=>`<li>${linkify(f)}</li>`).join('')}</ul>`:''}
   ${tl.length?`<h2>Timeline</h2><ol class="tl">${tl.map(i=>`<li><span class="y">${esc(i.y)}</span>${esc(i.t)}${i.pl?`<button class="pl" data-place="${i.pl.id}">${esc(i.pl.name)}</button>`:''}</li>`).join('')}</ol>`:''}
   ${gallery.length?`<h2>Photos and records <span class="hint">(${gallery.length})</span></h2><div class="grid">${gallery.map((g,i)=>`<button class="th" data-g="${i}">${TR.rec[g.img]?'<span class="en">EN</span>':''}<img loading="lazy" src="img/${esc(g.img)}-t.jpg" alt=""><span>${esc(g.title)}</span></button>`).join('')}</div>`:''}
   ${(q=>q.length?`<h2>English translations</h2>${q.map(d=>`<details class="tr"><summary>${esc(d.title)}</summary><div class="md">${md(d.md)}</div></details>`).join('')}`:'')(TR.docs.filter(d=>d.person===id))}
-  ${p.stories.length?`<h2>Stories</h2>${p.stories.map(st=>`<div class="story${st.paras.length>2?' fold':''}"><h4>${esc(st.title)}</h4><div class="by">${esc(st.by)}</div>${st.paras.map(x=>`<p>${esc(x)}</p>`).join('')}${st.paras.length>2?'<button class="more">Read the whole story</button>':''}</div>`).join('')}`:''}
-  ${p.bio&&p.facts.length?`<h2>From the records</h2><ul class="facts">${p.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+  ${p.stories.length?`<h2>Stories</h2>${p.stories.map(st=>`<div class="story${st.paras.length>2?' fold':''}"><h4>${esc(st.title)}</h4><div class="by">${esc(st.by)}</div>${st.paras.map(x=>`<p>${linkify(x)}</p>`).join('')}${st.paras.length>2?'<button class="more">Read the whole story</button>':''}</div>`).join('')}`:''}
+  ${p.bio&&p.facts.length?`<h2>From the records</h2><ul class="facts">${p.facts.map(f=>`<li>${linkify(f)}</li>`).join('')}</ul>`:''}
   ${p.note||unlinked.length?`<details class="src"><summary>Notes and sources</summary>${p.note?`<div class="note">${linkify(p.note)}</div>`:''}${unlinked.length?`<h3 style="font-size:17px;margin:16px 0 8px">More pictures on Geni</h3><div class="geni">${unlinked.map((g,i)=>`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title||(g.form==='pdf'?'Document':'Photo')+' '+(i+1))}</a>`).join('')}</div>`:''}</details>`:''}
   ${!p.photo?`<p class="hint" style="margin-top:26px">No portrait yet. A photo can be added by sharing it in the project.</p>`:''}
  </div><aside class="side">

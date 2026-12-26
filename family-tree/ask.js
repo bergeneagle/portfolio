@@ -5,7 +5,7 @@
 const FT = window.FT; if (!FT) return;
 const {P, by, esc, rels, fd, yr} = FT;
 const PL = window.PLACES || [], J = window.JOURNEYS || [], TR = window.TRANS || {rec: {}, docs: []};
-const DEF_ME = 'ezra-weinberger';
+const DEF_ME = null;
 let ME = (() => { try { const v = localStorage.getItem('ft-me'); return v && by[v] && !by[v].placeholder ? v : DEF_ME; } catch (e) { return DEF_ME; } })();
 const setMe = id => { ME = id; try { localStorage.setItem('ft-me', id); } catch (e) {} const sel = $('akme'); if (sel) sel.value = id; };
 const $ = i => document.getElementById(i);
@@ -114,7 +114,7 @@ function aboutPerson(id) {
   if (r.sp.length) fam.push(`Spouse: ${r.sp.map(link).join(', ')}`);
   if (r.kids.length) fam.push(`Children: ${r.kids.map(link).join(', ')}`);
   if (fam.length) out.push(`<p class="ak-fam">${fam.join('<br>')}</p>`);
-  const k = id !== ME && relation(ME, id); if (k) out.push(`<p class="ak-rel">${esc(p.name)} is your ${esc(k.t)}.</p>`);
+  const k = ME && id !== ME && relation(ME, id); if (k) out.push(`<p class="ak-rel">${esc(p.name)} is your ${esc(k.t)}.</p>`);
   out.push(more(id));
   return out.join('');
 }
@@ -197,7 +197,7 @@ function answer(q) {
   if (/\b(how many|number of)\b.*\b(people|persons|members)\b/.test(qn)) return `<p>The tree has <b>${P.length}</b> people, ${PL.length} places on the map and ${J.length} journeys.</p>`;
   // people mentioned
   let groups = findPeople(qn);
-  const meRef = /\b(me|my|i am|im|i|am i|myself)\b/.test(qn) && !groups.some(g => g.ids.includes(ME));
+  let meRef = /\b(me|my|i am|im|i|am i|myself)\b/.test(qn) && !groups.some(g => g.ids.includes(ME));
   const pronoun = /\b(he|she|him|her|his|hers|they|them|their)\b/.test(qn);
   // resolve ambiguity: prefer exact multiword, else ask
   const pick = g => g.ids.length === 1 ? g.ids[0] : (ctx.last && g.ids.includes(ctx.last) ? ctx.last : null);
@@ -210,6 +210,7 @@ function answer(q) {
   }
   let ids = groups.map(g => pick(g) || g.ids[0]);
   ids = [...new Set(ids)];
+  if (meRef && !ME) { if (/\b(me|my|i|am i|myself)\b/.test(qn.replace(/\b(tell|show|give) me\b/g, ''))) return '<p>First choose who you are in the “I am” box above, and I’ll answer from your place in the tree. You can also ask how two people are related, like “How was Akiva related to Rabbi Hillel Lichtenstein?”</p>'; meRef = false; }
   if (meRef) ids.unshift(ME);
   if (!ids.length && pronoun && ctx.last) ids = [ctx.last];
   const nameKeys = groups.map(g => g.k).concat(meRef ? [norm(first(by[ME]))] : []);
@@ -223,7 +224,7 @@ function answer(q) {
 
   // relationship between two people
   if (ids.length >= 2 && /\b(related|relation|relationship|connected|connection|to me)\b/.test(qn)) return relAnswer(ids[0], ids[1]);
-  if (ids.length === 1 && /\b(related|relation|relationship|connected)\b/.test(qn)) return relAnswer(ME, ids[0]);
+  if (ids.length === 1 && /\b(related|relation|relationship|connected)\b/.test(qn)) return ME ? relAnswer(ME, ids[0]) : '<p>First choose who you are in the “I am” box above, and I’ll answer from your place in the tree. You can also ask how two people are related, like “How was Akiva related to Rabbi Hillel Lichtenstein?”</p>';
   if (ids.length === 2 && /\bwho (is|was)\b/.test(qn) && meRef) return relAnswer(ids[0], ids[1]);
 
   if (id && /\b(journey|travel|escape|escaped|fled|emigrat|came to america|get to america|arrive|arrived|route)\b/.test(qn)) {
@@ -264,19 +265,19 @@ function answer(q) {
 }
 
 // ---- UI ----
-const EX = ['Who were Ethel’s children?', 'How am I related to Rabbi Hillel Lichtenstein?', 'Where was Akiva liberated?', 'What happened in 1940?', 'Tell me about Leopold Bruckner', 'What did Ethel say about Wallenberg?', 'Who is my great-grandmother?', 'How did Sara get to America?', 'Auschwitz', 'When did Moses come home?'];
+const EX = ['Who were Ethel’s children?', 'How was Akiva related to Rabbi Hillel Lichtenstein?', 'Where was Akiva liberated?', 'What happened in 1940?', 'Tell me about Leopold Bruckner', 'What did Ethel say about Wallenberg?', 'Who were Ethel’s parents?', 'How did Sara get to America?', 'Auschwitz', 'When did Moses come home?'];
 let built = false;
 // people who can be "me": the living generations and anyone with a known person name, closest relatives of the default first
-const MEOPTS = () => { const near = id => { const k = id === DEF_ME ? {d: 0} : relation(DEF_ME, id); return k ? (k.da || 0) + (k.db || 0) : 99; };
+const MEOPTS = () => { const near = () => 0;
   const ps = P.filter(p => !p.placeholder && !/’s /.test(p.name)).sort((a, b) => near(a.id) - near(b.id) || a.name.localeCompare(b.name));
-  return ps.map(p => `<option value="${esc(p.id)}"${p.id === ME ? ' selected' : ''}>${esc(p.name)}</option>`).join(''); };
+  return `<option value=""${ME ? '' : ' selected'}>Choose a person…</option>` + ps.map(p => `<option value="${esc(p.id)}"${p.id === ME ? ' selected' : ''}>${esc(p.name)}</option>`).join(''); };
 function build() {
   if (built) return; built = true;
   const el = $('ask');
   el.innerHTML = `<div class="wrap ak"><div class="pptop"><div><h2>Ask about the family</h2><p>Ask a question in plain words. The answers come straight from the tree: its people, records, places, journeys and Ethel’s testimony. It runs in this page and uses no AI service, so it can only answer from what the tree holds.</p></div></div>
   <label class="ak-me">I am <select id="akme" aria-label="Who is asking">${MEOPTS()}</select><span class="hint">so “my grandmother” and “How am I related to…” answer from your place in the tree</span></label>
   <div class="ak-log" id="aklog" aria-live="polite"></div>
-  <form class="ak-form" id="akf"><input id="akq" autocomplete="off" placeholder="e.g. How am I related to Akiva?" aria-label="Your question"><button type="submit">Ask</button></form>
+  <form class="ak-form" id="akf"><input id="akq" autocomplete="off" placeholder="e.g. How was Akiva related to Rabbi Hillel Lichtenstein?" aria-label="Your question"><button type="submit">Ask</button></form>
   <div class="ak-ex" id="akex">${EX.map(x => `<button class="chip" data-reask="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>`;
   $('akme').addEventListener('change', e => setMe(e.target.value));
   $('akf').addEventListener('submit', e => { e.preventDefault(); ask($('akq').value); });
