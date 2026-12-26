@@ -1398,7 +1398,7 @@ window.PEOPLE=[
 "A pupil of “his uncle”, the author of Responsa Mahariatz (Rabbi Yehoshua Aharon Tzvi Weinberger), of Shosburg and Margareten, and of the Maharam Schick in Khust [Serdahely memorial book, pp. 106–110, scan from p. 106: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=111]",
 "Member of the presidium at the Agudat Yisrael conference in Pressburg, 1920; left some forty works, most of them lost. His Responsa Maharash Levi was printed with Ohel Pinchas in New York in 1973 by his grandson Rabbi Yechiel [Serdahely memorial book, p. 226, scan: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=231]",
 "His second wife Scheindel was murdered at Auschwitz in 1944 (memorial book, p. 354) [Serdahely memorial book, p. 354, scan: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=359; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html]",
-"Olami (pp. 370–373) lists six children: Chana, David, Baruch Bendit, Hillel, Aharon Tzvi and Sarah",
+"Olami (pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370]) lists six children: Chana, David, Baruch Bendit, Hillel, Aharon Tzvi and Sarah",
 "Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)"
 ],
 "photos": [
@@ -2066,12 +2066,13 @@ window.PEOPLE=[
 {
 "img": "rec-olami-negresht-pinchas",
 "title": "Gravestones of Rabbi Pinchas and Leah, Negresht (the caption does not say which stone is whose)",
-"src": "Olami (Jerusalem, 1998), p. 365"
+"src": "Olami (Jerusalem, 1998), p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365]",
+"url": "https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378"
 }
 ],
 "stories": [],
 "facts": [
-"Olami (pp. 366–378) lists nine children: Yehuda Leib, Shmuel Levi, Moshe, Yaakov, Shalom, Yisrael David, Esther, Miriam and Keila Sara. He was the younger brother of the Mahariatz",
+"Olami (pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) lists nine children: Yehuda Leib, Shmuel Levi, Moshe, Yaakov, Shalom, Yisrael David, Esther, Miriam and Keila Sara. He was the younger brother of the Mahariatz",
 "Profile picture: his gravestone in Negresht, cropped from the family’s Geni photo of his and Leah’s stones (name read on the stone)"
 ],
 "photos": [
@@ -2163,13 +2164,14 @@ window.PEOPLE=[
 {
 "img": "rec-olami-negresht-pinchas",
 "title": "Gravestones of Rabbi Pinchas and Leah, Negresht (the caption does not say which stone is whose)",
-"src": "Olami (Jerusalem, 1998), p. 365"
+"src": "Olami (Jerusalem, 1998), p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365]",
+"url": "https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378"
 }
 ],
 "stories": [],
 "facts": [
 "The 1848 census match for her parents is weaker than “probable”: the census page gives the wife as Klara Schmit",
-"Olami (p. 365): daughter of Yissachar Dov, son of Rabbi Shmuel “Nigreshter”, son of Rabbi Aharon Reisher",
+"Olami (p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365]): daughter of Yissachar Dov, son of Rabbi Shmuel “Nigreshter”, son of Rabbi Aharon Reisher",
 "Profile picture: her gravestone in Negresht, cropped from the family’s Geni photo of her and Rabbi Pinchas’s stones (name read on the stone)"
 ],
 "photos": [
@@ -3183,7 +3185,7 @@ window.PEOPLE=[
 "recs": [],
 "stories": [],
 "facts": [
-"Pupil of Rabbi Mordechai Benet; head of the rabbinical court of Shosburg (Sasvár, Šaštín); died 12 Shevat 5610 (25 Jan 1850). Children known to the family: a son who died in childhood, Rabbi Yehoshua Aharon Tzvi (the Mahariatz), Rabbi Pinchas, and by tradition a daughter who died young (Olami, pp. 151–152)"
+"Pupil of Rabbi Mordechai Benet; head of the rabbinical court of Shosburg (Sasvár, Šaštín); died 12 Shevat 5610 (25 Jan 1850). Children known to the family: a son who died in childhood, Rabbi Yehoshua Aharon Tzvi (the Mahariatz), Rabbi Pinchas, and by tradition a daughter who died young (Olami, pp. 151–152 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151])"
 ],
 "photos": [],
 "bio": [
@@ -3219,7 +3221,7 @@ window.PEOPLE=[
 "recs": [],
 "stories": [],
 "facts": [
-"Daughter of Rabbi Aharon Moshe Aryeh Leib Gidong of Pezinok; she outlived her husband (Olami, pp. 151–152). Through her mother Sarel the family traces its descent from the Maharal of Prague",
+"Daughter of Rabbi Aharon Moshe Aryeh Leib Gidong of Pezinok; she outlived her husband (Olami, pp. 151–152 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]). Through her mother Sarel the family traces its descent from the Maharal of Prague",
 "Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)"
 ],
 "photos": []
@@ -4039,7 +4041,7 @@ window.PEOPLE=[
 "His first wife Beila, daughter of Shmuel, and their children Reizel, Chaim Menachem and Hadassah were murdered on 18 Jun 1944 (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
 "Portrait: shown with his father Rabbi Hillel in the Serdahely memorial book (p. 112) [scan of p. 112: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=117]",
 "Led the mourning at the community’s symbolic funeral on 27 Sivan 5706 (26 Jun 1946) (Alfred Engel, Kehilat Dunaserdahely (Tel Aviv, 1975), original Serdahely memorial book, p. 292) [scan of p. 292: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=297]; in 1973 he printed his grandfather’s Responsa Maharash Levi in New York",
-"Died 11 Kislev 5756 (4 Dec 1995) and buried in Kiryas Joel. In 5696 (1935–36) he married Beila, daughter of his uncle Shmuel Zeitlin, a son-in-law of Yaakov Shmuel Schlesinger, so she was his first cousin (Olami, pp. 371–373). Olami’s birth year for him, 5673 (1912–13), falls before his parents’ 1914 wedding and is set aside"
+"Died 11 Kislev 5756 (4 Dec 1995) and buried in Kiryas Joel. In 5696 (1935–36) he married Beila, daughter of his uncle Shmuel Zeitlin, a son-in-law of Yaakov Shmuel Schlesinger, so she was his first cousin (Olami, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371]). Olami’s birth year for him, 5673 (1912–13), falls before his parents’ 1914 wedding and is set aside"
 ],
 "stories": [],
 "recs": [],
@@ -4227,7 +4229,7 @@ window.PEOPLE=[
 "Murdered with her husband and children at Auschwitz on 25 May 1944",
 "Another son-in-law of her father-in-law, Rabbi Shmuel Zalman Weinberger of Margareten, was a grandson of Rabbi Yisrael Chaim Friedman of Rachov, author of Likutei Maharyach (Sefer Marmarosh, Rachov chapter, https://www.jewishgen.org/yizkor/maramures/mar401.html)",
 "Born 1917 in Bratislava (her brother Pinchas’s Page of Testimony, Yad Vashem https://collections.yadvashem.org/en/names/610137)",
-"Olami (p. 318) names her three murdered children as Shmuel Zalman, Levi and Chana; p. 373 gives Shmuel Zalman Levi, Aharon Tzvi and Chana Hadassah. Yad Vashem has Shmuel Zalman and Levi, which supports p. 318"
+"Olami (p. 318 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=331 scan of p. 318]) names her three murdered children as Shmuel Zalman, Levi and Chana; p. 373 gives Shmuel Zalman Levi, Aharon Tzvi and Chana Hadassah. Yad Vashem has Shmuel Zalman and Levi, which supports p. 318"
 ],
 "stories": [],
 "recs": [],
@@ -5325,7 +5327,7 @@ window.PEOPLE=[
 "Born 21 Dec 1855 (12 Tevet 5616)",
 "A widow when she married (second marriage) József Ármin Strausz of Makó, in Budapest on 3 Dec 1911",
 "Died in Budapest in October 1935, aged 83",
-"Her first husband, Rabbi Feivel Hershkowitz, died at 38; her second was Yosef (József Ármin) Strausz of Makó. Sons: Rabbi Yehuda, died 11 Nisan 5704 (4 Apr 1944) in Budapest; Moshe; Yisrael (Olami, pp. 366–378)"
+"Her first husband, Rabbi Feivel Hershkowitz, died at 38; her second was Yosef (József Ármin) Strausz of Makó. Sons: Rabbi Yehuda, died 11 Nisan 5704 (4 Apr 1944) in Budapest; Moshe; Yisrael (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])"
 ],
 "stories": [],
 "recs": [],
@@ -5365,15 +5367,16 @@ window.PEOPLE=[
 "facts": [
 "Chief rabbi of Avasfelsőfalu (Negrești-Oaș), succeeding his father",
 "Died 31 Oct 1931 (Olami); his death “in his 75th year” was reported in Szamos on 6 Nov 1931",
-"A brother of Rabbi Shmuel Levi Weinberger (Múlt és Jövő, 1 Jun 1925); Olami (p. 366) lists him among the children of Pinchas and Leah",
-"Called Yehuda Leib; rabbi of Negresht; died 20 Cheshvan 5692 (31 Oct 1931). His daughter Keila Sara and her husband Rabbi Yoel Katz of Erdőd were murdered in Sivan 5704 (1944) (Olami, pp. 366–378)"
+"A brother of Rabbi Shmuel Levi Weinberger (Múlt és Jövő, 1 Jun 1925); Olami (p. 366 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan of p. 366]) lists him among the children of Pinchas and Leah",
+"Called Yehuda Leib; rabbi of Negresht; died 20 Cheshvan 5692 (31 Oct 1931). His daughter Keila Sara and her husband Rabbi Yoel Katz of Erdőd were murdered in Sivan 5704 (1944) (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])"
 ],
 "stories": [],
 "recs": [
 {
 "img": "rec-olami-negresht-moshe-yl",
 "title": "Gravestones of Rabbi Moshe and Rabbi Yehuda Leib, Negresht (the caption does not say which stone is whose)",
-"src": "Olami (Jerusalem, 1998), p. 367"
+"src": "Olami (Jerusalem, 1998), p. 367 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=380 scan of p. 367]",
+"url": "https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=380"
 }
 ],
 "bio": [
@@ -5413,8 +5416,8 @@ window.PEOPLE=[
 "facts": [
 "Husband of Szeréna (Zali) Heller",
 "Died in Budapest on 1 Nov 1930 (10 Cheshvan 5691)",
-"Called Yaakov; lived in Budapest. His wife Sarah (Szeréna) was a daughter of Rabbi Chaim Yosef Tzvi Heller of Sighet. Olami (pp. 366–378) lists eleven children, among them Yechiel; Chana; Rachel (husband Tzvi Chaim Pastinger); Hillel, murdered in Budapest on 27 Tevet 5705 (12 Jan 1945) with his wife, head nurse of the Jewish hospital; Pinchas, murdered; Yosef Tzvi; Moshe Aharon of Montreal; Tcharna Fradel (husband Eliezer Yaakov Reich); Yissachar Dov; and Eliezer",
-"Olami (pp. 366, 374) names his wife as Sarah, née Kahana-Heller",
+"Called Yaakov; lived in Budapest. His wife Sarah (Szeréna) was a daughter of Rabbi Chaim Yosef Tzvi Heller of Sighet. Olami (pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) lists eleven children, among them Yechiel; Chana; Rachel (husband Tzvi Chaim Pastinger); Hillel, murdered in Budapest on 27 Tevet 5705 (12 Jan 1945) with his wife, head nurse of the Jewish hospital; Pinchas, murdered; Yosef Tzvi; Moshe Aharon of Montreal; Tcharna Fradel (husband Eliezer Yaakov Reich); Yissachar Dov; and Eliezer",
+"Olami (pp. 366, 374 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) names his wife as Sarah, née Kahana-Heller",
 "Profile picture: his gravestone in Budapest, from Olami (1998), p. 374"
 ],
 "stories": [],
@@ -5455,7 +5458,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Married David Goldstein at Debrecen in 1894",
-"Called Miriam; Olami (pp. 366–378) names her husband as Rabbi Shalom Yosef Goldstein, dayan in Debrecen; the 1894 marriage record names David Goldstein, so the husband’s first name differs between sources"
+"Called Miriam; Olami (pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]) names her husband as Rabbi Shalom Yosef Goldstein, dayan in Debrecen; the 1894 marriage record names David Goldstein, so the husband’s first name differs between sources"
 ],
 "stories": [],
 "recs": [],
@@ -5496,7 +5499,7 @@ window.PEOPLE=[
 "Wife of Efraim Singer of Kolozsvár (Cluj)",
 "Died in Budapest in January 1913, aged 48",
 "Her children are listed below her on her profile; several were murdered in 1944",
-"Called Keila Sara; wife of Efraim Singer (Olami, pp. 366–378)"
+"Called Keila Sara; wife of Efraim Singer (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])"
 ],
 "stories": [],
 "recs": [],
@@ -5536,7 +5539,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Died in Budapest on 30 Dec 1933 (12 Tevet 5694)",
-"Called Shalom; rabbi of the Garay Street synagogue in Budapest; died 12 Tevet 5694 (30 Dec 1933). His one daughter was the wife of Rabbi Yoel Klein, who was murdered (Olami, pp. 366–378)",
+"Called Shalom; rabbi of the Garay Street synagogue in Budapest; died 12 Tevet 5694 (30 Dec 1933). His one daughter was the wife of Rabbi Yoel Klein, who was murdered (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])",
 "Profile picture: his gravestone in Budapest, from Olami (1998), p. 374"
 ],
 "stories": [],
@@ -11639,7 +11642,7 @@ window.PEOPLE=[
 "facts": [
 "Son of Rabbi Shmuel Levi Weinberger and Hadassah Lichtenstein",
 "Born in Nagybánya (Baia Mare) on 4 Feb 1896; nothing is known after his birth",
-"Probably the son Olami (pp. 370–373) calls Aharon Tzvi (Tzvi = Hirsch = Herman), murdered at Auschwitz; the book does not link the names"
+"Probably the son Olami (pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370]) calls Aharon Tzvi (Tzvi = Hirsch = Herman), murdered at Auschwitz; the book does not link the names"
 ],
 "stories": [],
 "recs": [],
@@ -11671,7 +11674,7 @@ window.PEOPLE=[
 "facts": [
 "Daughter of Rabbi Shmuel Levi Weinberger and Hadassah Lichtenstein",
 "Born in Nagybánya on 14 Nov 1900; nothing is known after her birth",
-"Possibly the daughter Olami (pp. 370–373) calls Sarah, wife of Rabbi Pinchas Fried of Pressburg; both were murdered. The book does not link the names"
+"Possibly the daughter Olami (pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370]) calls Sarah, wife of Rabbi Pinchas Fried of Pressburg; both were murdered. The book does not link the names"
 ],
 "stories": [],
 "recs": [],
@@ -13703,7 +13706,7 @@ window.PEOPLE=[
 "facts": [
 "First wife of Rabbi Yechiel Weinberger; daughter of Shmuel. The memorial book calls her the town rabbi’s daughter-in-law, and Yechiel was the only married son besides Pinchas, whose wife is named separately, so she was Yechiel’s wife",
 "Murdered 18 Jun 1944 with her children Reizel, Chaim Menachem and Hadassah (Dunajská Streda memorial book, p. 320 [scan of p. 320: https://digitalcollections.nypl.org/items/725928e0-0966-0133-f1b9-58d385a7bbd0?canvasIndex=325; English: https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html] (https://www.jewishgen.org/Yizkor/Dunajska_Streda/dun319.html))",
-"Daughter of Shmuel Zeitlin and a daughter of Yaakov Shmuel Schlesinger, so Yechiel’s first cousin; married him in 5696 (1935–36) (Olami, pp. 371–373). Her mother was probably Gitel (Kate) Zeitlin, née Schlesinger, the Schlesinger daughter who married a Zeitlin (probable)"
+"Daughter of Shmuel Zeitlin and a daughter of Yaakov Shmuel Schlesinger, so Yechiel’s first cousin; married him in 5696 (1935–36) (Olami, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371]). Her mother was probably Gitel (Kate) Zeitlin, née Schlesinger, the Schlesinger daughter who married a Zeitlin (probable)"
 ],
 "stories": [],
 "recs": [],
@@ -13950,12 +13953,12 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–152",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–152 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [],
 "facts": [
 "Rabbi of Pezinok (Bösing) for fifty years; father of Hannah, wife of Rabbi Moshe Weinberger",
-"Died on the fourth day of Passover 5590 (11 Apr 1830) (Olami, pp. 151–152)",
+"Died on the fourth day of Passover 5590 (11 Apr 1830) (Olami, pp. 151–152 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151])",
 "The author of Olami thinks he may have married more than once"
 ],
 "stories": [],
@@ -13979,7 +13982,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "zinreich-david",
@@ -13988,9 +13991,9 @@ window.PEOPLE=[
 "facts": [
 "Wife of Rabbi Aharon Moshe Aryeh Leib Gidong; named in a note Rabbi Pinchas Weinberger wrote in his own copy",
 "Shown as the daughter of Rabbi David Zinreich of Sered, following Olami (1998). An older family source made her the daughter of David’s son, Rabbi Yaakov Zinreich, which would add one generation. The author also thinks Rabbi Gidong may have married more than once",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
 "Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)",
-"Born a Zinreich in both versions of the debated step (Olami p. 153)"
+"Born a Zinreich in both versions of the debated step (Olami p. 153 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=166 scan of p. 153])"
 ],
 "stories": [],
 "recs": [],
@@ -14011,12 +14014,12 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [],
 "facts": [
 "Rabbi of Sered",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14037,7 +14040,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yaakov-moravia",
@@ -14045,7 +14048,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Wife of Rabbi David Segal Zinreich of Sered",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14066,13 +14069,13 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [],
 "facts": [
 "A leader of Moravian Jewry; husband of Sherl",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Olami p. 159 says his surname is unknown and gives two opinions: Yaakov Koppel Schlesinger (died Vienna 1750), or Yaakov ben Yehuda Leib of Boskowitz, called Donat"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Olami p. 159 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=172 scan of p. 159] says his surname is unknown and gives two opinions: Yaakov Koppel Schlesinger (died Vienna 1750), or Yaakov ben Yehuda Leib of Boskowitz, called Donat"
 ],
 "stories": [],
 "recs": [],
@@ -14096,7 +14099,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yekutiel-spitz",
@@ -14104,8 +14107,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Wife of Yaakov, a leader of Moravian Jewry",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Her husband’s surname is not known (Olami pp. 154, 160)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Her husband’s surname is not known (Olami pp. 154, 160 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=167 scan from p. 154])"
 ],
 "stories": [],
 "recs": [],
@@ -14126,12 +14129,12 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [],
 "facts": [
 "Of Eisenstadt",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14159,7 +14162,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "shimshon-bacharach",
@@ -14167,8 +14170,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Wife of Rabbi Yekutiel Zalman Spitz of Eisenstadt; died 30 Aug 1727",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Born a Bacharach, daughter of Rabbi Shimshon Bacharach (Olami p. 160)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Born a Bacharach, daughter of Rabbi Shimshon Bacharach (Olami p. 160 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=173 scan of p. 160])"
 ],
 "stories": [],
 "recs": [],
@@ -14194,7 +14197,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yair-chaim-bacharach",
@@ -14202,7 +14205,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Rabbi of Nikolsburg; died 1721",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14225,15 +14228,15 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yitzchak-brin"
 ],
 "facts": [
 "Wife of Rabbi Shimshon Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Corrected from “Teila”: Olami p. 160 reads חיילא, daughter of Rabbi Yitzchak Brin; Dutch Jewry has “Cheile Bruenn, daughter of Isaac Bruenn” (https://www.dutchjewry.org/genealogy/roos/165.shtml)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Corrected from “Teila”: Olami p. 160 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=173 scan of p. 160] reads חיילא, daughter of Rabbi Yitzchak Brin; Dutch Jewry has “Cheile Bruenn, daughter of Isaac Bruenn” (https://www.dutchjewry.org/genealogy/roos/165.shtml)"
 ],
 "stories": [],
 "recs": [],
@@ -14267,7 +14270,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "moshe-shimshon-bacharach",
@@ -14275,7 +14278,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Author of Chavot Yair; born 1638, died 1 Jan 1702 or the day before",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
 "Profile picture: his gravestone in Worms (Teresa Eisenberg, Wikimedia Commons, CC BY-SA 4.0)"
 ],
 "stories": [],
@@ -14313,15 +14316,15 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "meshulam-brilin"
 ],
 "facts": [
 "Wife of Rabbi Yair Chaim Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Corrected from “Berlin”: Olami p. 162 reads ברילין. Daughter of Rabbi Meshulam Eliezer Brilin of Fulda (Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2301-bacharach-jair-hayyim ; https://www.dutchjewry.org/genealogy/roos/165.shtml)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Corrected from “Berlin”: Olami p. 162 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=175 scan of p. 162] reads ברילין. Daughter of Rabbi Meshulam Eliezer Brilin of Fulda (Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2301-bacharach-jair-hayyim ; https://www.dutchjewry.org/genealogy/roos/165.shtml)"
 ],
 "stories": [],
 "recs": [],
@@ -14347,7 +14350,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "avraham-shmuel-bacharach",
@@ -14355,7 +14358,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Rabbi of Worms; died 19 Apr 1670",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14382,13 +14385,13 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [],
 "facts": [
 "Wife of Rabbi Moshe Shimshon Bacharach",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Daughter of Yitzchak ben Phoebus of Ungarisch-Brod; no surname recorded. Died 11 Adar 5422 (2 Mar 1662) (Olami pp. 163–164; Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2303)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Daughter of Yitzchak ben Phoebus of Ungarisch-Brod; no surname recorded. Died 11 Adar 5422 (2 Mar 1662) (Olami pp. 163–164 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=176 scan from p. 163]; Jewish Encyclopedia https://www.jewishencyclopedia.com/articles/2303)"
 ],
 "stories": [],
 "recs": [],
@@ -14418,15 +14421,15 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yitzchak-bacharach"
 ],
 "facts": [
 "Rabbi of Worms; died 26 May 1615",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
-"Born 5335 (1574/75) according to Olami p. 164. Died 26 May 1615 in Gernsheim and buried at Alsbach, according to the Jewish Encyclopedia (https://www.jewishencyclopedia.com/articles/2299)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"Born 5335 (1574/75) according to Olami p. 164 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=177 scan of p. 164]. Died 26 May 1615 in Gernsheim and buried at Alsbach, according to the Jewish Encyclopedia (https://www.jewishencyclopedia.com/articles/2299)"
 ],
 "stories": [],
 "recs": [],
@@ -14452,7 +14455,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "yitzchak-katz-prague",
@@ -14461,7 +14464,7 @@ window.PEOPLE=[
 "facts": [
 "A noted scholar; wife of Rabbi Avraham Shmuel Bacharach; died in Sofia",
 "The 1843 chart made her the wife of Moshe Shimshon Bacharach; Olami corrects this: she was his mother",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14487,14 +14490,14 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "samson-katz"
 ],
 "facts": [
 "Son-in-law of the Maharal of Prague",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)"
 ],
 "stories": [],
 "recs": [],
@@ -14517,14 +14520,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "maharal"
 ],
 "facts": [
 "Daughter of the Maharal of Prague; wife of Rabbi Yitzchak HaKohen Katz",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
 "Daughter of the Maharal, Rabbi Yehuda Loew; also called Vögele (https://en.wikipedia.org/wiki/Eva_Bacharach)"
 ],
 "stories": [],
@@ -14556,14 +14559,14 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "bezalel-loew"
 ],
 "facts": [
 "The Maharal of Prague",
-"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
+"The line from Hannah Gidong to the Maharal comes from Olami (pp. 151–170 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]): steps from Malka Zinreich up were printed in 1843 in Chazon LaMoed by a grandson of Malka and David; Sarel rests on Rabbi Pinchas Weinberger’s own note. One link is debated (see Sarel Gidong)",
 "Family oral history (Ezra Weinberger, Dec 2026): the family holds a confident, long-standing tradition that it descends from the Maharal of Prague. This supports the descent in general but does not settle the debated generation (see Sarel Gidong)",
 "Birth year uncertain: estimates run from about 1512 to 1525",
 "Older lines above his grandfather Chaim of Worms are not documented: a 1727 family scroll makes Judah Leib the Elder of Prague a forebear, but his gravestone was later re-read as 1539, too late for that (https://en.wikipedia.org/wiki/Judah_Leib_the_Elder). Descent from Hai Gaon and King David is tradition, with no source naming the generations in between",
@@ -14607,17 +14610,17 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]",
 "geni": [],
 "parents": [
 "moshe-weinberger",
 "hannah-gidong"
 ],
 "facts": [
-"Older brother of Rabbi Pinchas (Olami, pp. 151, 153, 365); author of Responsa Mahariatz; rabbi of Margareten (Marghita)",
+"Older brother of Rabbi Pinchas (Olami, pp. 151, 153, 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151]); author of Responsa Mahariatz; rabbi of Margareten (Marghita)",
 "Born 5574 (1813–14) per Olami; Hebrew Wikipedia has 1815. Died 28 Kislev 5652 (29 Dec 1891)",
 "Teacher of his nephew Rabbi Shmuel Levi Weinberger (Serdahely memorial book)",
-"Profile photograph from Olami (1998), p. 172"
+"Profile photograph from Olami (1998), p. 172 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=185 scan of p. 172]"
 ],
 "stories": [],
 "recs": [],
@@ -14640,11 +14643,11 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [],
 "facts": [
-"First wife of the Mahariatz; daughter of Yaakov Dov HaLevi Feldman of Petri; mother of his five children (Olami, p. 190)"
+"First wife of the Mahariatz; daughter of Yaakov Dov HaLevi Feldman of Petri; mother of his five children (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14690,14 +14693,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [
 "mahariatz",
 "yuta-feldman"
 ],
 "facts": [
-"Son of the Mahariatz and Yuta; wife Rivka Gross (Olami, p. 190)"
+"Son of the Mahariatz and Yuta; wife Rivka Gross (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14715,14 +14718,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [
 "mahariatz",
 "yuta-feldman"
 ],
 "facts": [
-"Daughter of the Mahariatz and Yuta; husband Mordechai Gross of Csenger (Olami, p. 190)"
+"Daughter of the Mahariatz and Yuta; husband Mordechai Gross of Csenger (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14740,14 +14743,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [
 "mahariatz",
 "yuta-feldman"
 ],
 "facts": [
-"Son of the Mahariatz and Yuta; wife Feiga Tischler (Olami, p. 190)"
+"Son of the Mahariatz and Yuta; wife Feiga Tischler (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14765,14 +14768,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [
 "mahariatz",
 "yuta-feldman"
 ],
 "facts": [
-"Daughter of the Mahariatz and Yuta; husband Yechezkel Klein of Budapest (Olami, p. 190)"
+"Daughter of the Mahariatz and Yuta; husband Yechezkel Klein of Budapest (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14796,14 +14799,14 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190]",
 "geni": [],
 "parents": [
 "mahariatz",
 "yuta-feldman"
 ],
 "facts": [
-"Son of the Mahariatz and Yuta; succeeded him as rabbi of Margareten; wife Roiza Necha Weiss; died 14 Kislev 5694 (2 Dec 1933). Father of Rabbi Mordechai Azriel, husband of Beila Weinberger (Olami, p. 190)"
+"Son of the Mahariatz and Yuta; succeeded him as rabbi of Margareten; wife Roiza Necha Weiss; died 14 Kislev 5694 (2 Dec 1933). Father of Rabbi Mordechai Azriel, husband of Beila Weinberger (Olami, p. 190 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=203 scan of p. 190])"
 ],
 "stories": [],
 "recs": [],
@@ -14821,21 +14824,22 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 366–378",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]",
 "geni": [],
 "parents": [
 "pinchas-weinberger",
 "leah-grosz"
 ],
 "facts": [
-"Son of Rabbi Pinchas and Leah; householder in Negresht, buried there beside his father. His son Chaim lived in Makó and died 10 Tevet 5710 (30 Dec 1949) (Olami, pp. 366–378)"
+"Son of Rabbi Pinchas and Leah; householder in Negresht, buried there beside his father. His son Chaim lived in Makó and died 10 Tevet 5710 (30 Dec 1949) (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])"
 ],
 "stories": [],
 "recs": [
 {
 "img": "rec-olami-negresht-moshe-yl",
 "title": "Gravestones of Rabbi Moshe and Rabbi Yehuda Leib, Negresht (the caption does not say which stone is whose)",
-"src": "Olami (Jerusalem, 1998), p. 367"
+"src": "Olami (Jerusalem, 1998), p. 367 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=380 scan of p. 367]",
+"url": "https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=380"
 }
 ],
 "photos": []
@@ -14852,14 +14856,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 366–378",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366]",
 "geni": [],
 "parents": [
 "pinchas-weinberger",
 "leah-grosz"
 ],
 "facts": [
-"Son of Rabbi Pinchas and Leah; lived in “Mazshai”, Transylvania (Olami, pp. 366–378)"
+"Son of Rabbi Pinchas and Leah; lived in “Mazshai”, Transylvania (Olami, pp. 366–378 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=379 scan from p. 366])"
 ],
 "stories": [],
 "recs": [],
@@ -14877,11 +14881,11 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 365",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365]",
 "geni": [],
 "parents": [],
 "facts": [
-"Great-grandfather of Leah Grosz (Olami, p. 365)"
+"Great-grandfather of Leah Grosz (Olami, p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365])"
 ],
 "stories": [],
 "recs": [],
@@ -14899,13 +14903,13 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 365",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365]",
 "geni": [],
 "parents": [
 "aharon-reisher"
 ],
 "facts": [
-"Grandfather of Leah Grosz; son of Rabbi Aharon Reisher (Olami, p. 365)"
+"Grandfather of Leah Grosz; son of Rabbi Aharon Reisher (Olami, p. 365 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=378 scan of p. 365])"
 ],
 "stories": [],
 "recs": [],
@@ -14923,14 +14927,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 370–373",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370]",
 "geni": [],
 "parents": [
 "samuel-weinberger",
 "hadassah-lichtenstein"
 ],
 "facts": [
-"Son of Rabbi Shmuel Levi and Hadassah; shochet in Sopron, then in Serdahely, where he died. His son Yisrael of Nitra was murdered (Olami, pp. 370–373)"
+"Son of Rabbi Shmuel Levi and Hadassah; shochet in Sopron, then in Serdahely, where he died. His son Yisrael of Nitra was murdered (Olami, pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370])"
 ],
 "stories": [],
 "recs": [],
@@ -14948,14 +14952,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 370–373",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370]",
 "geni": [],
 "parents": [
 "samuel-weinberger",
 "hadassah-lichtenstein"
 ],
 "facts": [
-"Son of Rabbi Shmuel Levi and Hadassah; of Vác and Budapest; survived the war and died in Vienna (Olami, pp. 370–373)"
+"Son of Rabbi Shmuel Levi and Hadassah; of Vác and Budapest; survived the war and died in Vienna (Olami, pp. 370–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=383 scan from p. 370])"
 ],
 "stories": [],
 "recs": [],
@@ -14973,11 +14977,11 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 371–373",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371]",
 "geni": [],
 "parents": [],
 "facts": [
-"Son-in-law of Yaakov Shmuel Schlesinger; father of Beila, Rabbi Yechiel Weinberger’s first wife (Olami, pp. 371–373)",
+"Son-in-law of Yaakov Shmuel Schlesinger; father of Beila, Rabbi Yechiel Weinberger’s first wife (Olami, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371])",
 "Probably the husband of Gitel (Kate) Zeitlin, née Schlesinger (probable)"
 ],
 "stories": [],
@@ -15004,14 +15008,14 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 318",
+"note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, p. 318 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=331 scan of p. 318]",
 "geni": [],
 "parents": [
 "mordechai-azriel-weinberger",
 "beila-weinberger"
 ],
 "facts": [
-"Daughter of Rabbi Mordechai Azriel and Beila Weinberger; murdered with her mother in 1944 (Olami, p. 318; p. 373 calls her Chana Hadassah)"
+"Daughter of Rabbi Mordechai Azriel and Beila Weinberger; murdered with her mother in 1944 (Olami, p. 318 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=331 scan of p. 318]; p. 373 calls her Chana Hadassah)"
 ],
 "stories": [],
 "recs": [],
@@ -15255,7 +15259,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Jewish Encyclopedia (https://www.jewishencyclopedia.com/articles/2301-bacharach-jair-hayyim); Olami p. 162",
+"note": "Source: Jewish Encyclopedia (https://www.jewishencyclopedia.com/articles/2301-bacharach-jair-hayyim); Olami p. 162 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=175 scan of p. 162]",
 "geni": [],
 "parents": [],
 "name": "Rabbi Meshulam Eliezer Sussman Brilin of Fulda",
@@ -15277,7 +15281,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Olami p. 160; Dutch Jewry genealogy (https://www.dutchjewry.org/genealogy/roos/165.shtml)",
+"note": "Source: Olami p. 160 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=173 scan of p. 160]; Dutch Jewry genealogy (https://www.dutchjewry.org/genealogy/roos/165.shtml)",
 "geni": [],
 "parents": [],
 "name": "Rabbi Yitzchak Brin",
@@ -15299,7 +15303,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Olami p. 164",
+"note": "Source: Olami p. 164 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=177 scan of p. 164]",
 "geni": [],
 "parents": [],
 "name": "Yitzchak Bacharach (one source)",
@@ -15307,7 +15311,7 @@ window.PEOPLE=[
 "recs": [],
 "stories": [],
 "facts": [
-"Father of Rabbi Avraham Shmuel Bacharach, according to one source only (Olami p. 164)"
+"Father of Rabbi Avraham Shmuel Bacharach, according to one source only (Olami p. 164 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=177 scan of p. 164])"
 ],
 "photos": []
 },
