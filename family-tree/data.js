@@ -5325,8 +5325,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Chief rabbi of Avasfelsőfalu (Negrești-Oaș), succeeding his father",
-"Died in November 1931 “in his 75th year” (Szamos, 6 Nov 1931)",
-"A brother of Rabbi Shmuel Levi Weinberger (Múlt és Jövő, 1 Jun 1925); no record yet names his mother",
+"Died 31 Oct 1931 (Olami); his death “in his 75th year” was reported in Szamos on 6 Nov 1931",
+"A brother of Rabbi Shmuel Levi Weinberger (Múlt és Jövő, 1 Jun 1925); Olami (p. 366) lists him among the children of Pinchas and Leah",
 "Called Yehuda Leib; rabbi of Negresht; died 20 Cheshvan 5692 (31 Oct 1931). His daughter Keila Sara and her husband Rabbi Yoel Katz of Erdőd were murdered in Sivan 5704 (1944) (Olami, pp. 366–378)"
 ],
 "stories": [],
@@ -7748,11 +7748,13 @@ window.PEOPLE=[
 },
 {
 "id": "lch-dau-adler",
-"name": "Raizel, mother of Rabbi Shalom Adler",
+"name": "Raizel Adler, née Lichtenstein",
 "names": [
+"Raizel Adler, née Lichtenstein"
+],
+"alt": [
 "Raizel, mother of Rabbi Shalom Adler"
 ],
-"alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
@@ -7766,7 +7768,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "A daughter of Rabbi Baruch Bendit Lichtenstein; mother of Rabbi Shalom Adler of Szerednye",
-"Her first name is known from “Dates found for undated relatives” (Dec 2026)"
+"Her first name is known from “Dates found for undated relatives” (Dec 2026)",
+"Her husband was Menachem Adler, according to one source only: Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy"
 ],
 "stories": [],
 "recs": [],
@@ -8282,7 +8285,6 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Son-in-law of Rabbi Baruch Bendit of Kolomea",
-"Surname something like Stauber; town unclear (the lettering is blurred; reading unsure)",
 "Surname read as Steiner (שטיינער) on the enlarged Lichtenstein descendants chart. Reuben Gross, “Descendants of Shlomo Ha’Levi” (2025), a compiled genealogy has Yosef Meir Moshe HaKohen Steiner, son of Pinchas Steiner and Sala Kalisch, died 27 May 1938"
 ],
 "stories": [],
@@ -8324,7 +8326,7 @@ window.PEOPLE=[
 "lch-baruch-kolomea"
 ],
 "facts": [
-"A daughter of Baruch Bendit Lichtenstein of Kolomea; the chart names no women, so she appears only through her husband, Moshe Meir HaKohen (Stauber?)",
+"A daughter of Baruch Bendit Lichtenstein of Kolomea; the chart names no women, so she appears only through her husband, Rabbi Moshe Meir HaKohen Steiner",
 "Lead, not confirmed: probably Gittel, née Lichtenstein, born 1883. Gross names her as Steiner’s wife but makes her Rabbi Hillel’s daughter; the chart makes Steiner the son-in-law of Hillel’s son Baruch Bendit"
 ],
 "stories": [],
@@ -14198,6 +14200,10 @@ window.PEOPLE=[
 "DEAT": {
 "date": "1 JAN 1702",
 "place": ""
+},
+"BURI": {
+"date": "",
+"place": "Worms"
 }
 },
 "marr": null,
@@ -14291,7 +14297,13 @@ window.PEOPLE=[
 "nick": [],
 "sex": "F",
 "occu": "",
-"ev": {},
+"ev": {
+"DEAT": {
+"date": "2 MAR 1662",
+"place": "",
+"heb": "Hebrew date 11 Adar 5422"
+}
+},
 "marr": null,
 "note": "Source: Aharon Tzvi Ilan (born Weinberger), Olami (Jerusalem, 1998), NYPL scan, pp. 151–170",
 "geni": [],
@@ -14321,7 +14333,11 @@ window.PEOPLE=[
 "ev": {
 "DEAT": {
 "date": "26 MAY 1615",
-"place": "Worms"
+"place": "Gernsheim"
+},
+"BURI": {
+"date": "",
+"place": "Alsbach"
 }
 },
 "marr": null,
