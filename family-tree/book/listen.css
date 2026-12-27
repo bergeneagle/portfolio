@@ -1,0 +1,13 @@
+/* the audiobook: a Listen button in each part, and a player along the bottom */
+.lb{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin:0 0 24px;padding:0 20px 0 16px;border:0;border-radius:24px;background:#17304f;color:#fff;font:600 17px "Source Sans 3",system-ui,sans-serif}
+.lb svg,#lp svg{width:20px;height:20px;fill:currentColor;flex:none}.lb small{font:400 15px "Source Sans 3",sans-serif;opacity:.85}
+.ltog{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+#lp{position:fixed;z-index:18;left:0;right:0;bottom:0;background:#17304f;color:#fff;font:15px/1.35 "Source Sans 3",system-ui,sans-serif;padding:0 max(12px,env(safe-area-inset-left)) max(8px,env(safe-area-inset-bottom));box-shadow:0 -4px 18px #0004}
+#lp .in{max-width:760px;margin:auto}#lp input{display:block;width:100%;height:30px;margin:0;accent-color:#e9b46a}
+#lp .r{display:flex;align-items:center;gap:2px}#lp button{min-width:44px;min-height:44px;border:0;border-radius:22px;background:none;color:#fff;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;font:600 15px "Source Sans 3",sans-serif}
+#lp button:hover{background:#ffffff1f}#lp .pp{background:#fff;color:#17304f;min-width:48px;min-height:48px;border-radius:50%;margin:0 4px}#lp .pp:hover{background:#e6ebf2}
+#lp .t{flex:1;min-width:0;text-align:left;justify-content:flex-start;display:block;padding:4px 8px;border-radius:8px}#lp .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#lp .t span{font-weight:400;opacity:.85;font-variant-numeric:tabular-nums}
+body.lpon{padding-bottom:120px}
+.now{background:light-dark(#fff0c2,#4a3d1c);box-shadow:0 0 0 6px light-dark(#fff0c2,#4a3d1c);border-radius:2px}
+.lb i{display:inline-flex}
+@media(max-width:420px){#lp button{padding:0 5px}}
