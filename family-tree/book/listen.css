@@ -11,3 +11,7 @@ body.lpon{padding-bottom:120px}
 .now{background:light-dark(#fff0c2,#4a3d1c);box-shadow:0 0 0 6px light-dark(#fff0c2,#4a3d1c);border-radius:2px}
 .lb i{display:inline-flex}
 @media(max-width:420px){#lp button{padding:0 5px}}
+/* letters given in full */
+.let{clear:both;background:light-dark(#fbf6e9,#211d14);border:1px solid light-dark(#dccfae,#4a412b);border-radius:4px;padding:20px 24px 14px;margin:22px 0;font-size:18px;line-height:1.6}.let h4{font:600 16px/1.35 "Source Sans 3",sans-serif;color:light-dark(#6b5a2c,#cdb87f);margin:0 0 12px}.let p:last-of-type{margin-bottom:12px}
+.ger{font-size:16px;color:var(--mut)}.ger summary{cursor:pointer;font:600 15px "Source Sans 3",sans-serif;min-height:40px;display:flex;align-items:center}
+@media(max-width:600px){.let{padding:16px 16px 8px}}
