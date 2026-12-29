@@ -103,3 +103,5 @@ a.adr{color:inherit;text-underline-offset:3px}
 .qr,.ponly{display:none!important}.tag{font-weight:600}.tag.g{color:light-dark(#a3261b,#f09a8e)}.tag.s{color:light-dark(#2c6a3f,#8fcf9f)}.tag.c{color:light-dark(#855600,#e6bd6a)}.tag.p{color:light-dark(#345689,#9dbcec)}
 .svb{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;padding:0 20px;border-radius:22px;background:#c4261d;color:#fff;text-decoration:none;font:600 16px "Source Sans 3",sans-serif}.svb:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+figure.rec img{width:100%;max-height:none}figure.rec .strip{overflow-x:auto;margin:0 0 6px;-webkit-overflow-scrolling:touch;border:1px solid var(--line,#ddd);border-radius:2px}figure.rec .strip img{max-width:none;height:auto;margin:0}figure.rec .strip+figcaption::before{content:"Swipe or scroll sideways to read the whole line. ";font-style:italic}
