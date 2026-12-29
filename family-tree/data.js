@@ -7793,8 +7793,9 @@ window.PEOPLE=[
 },
 {
 "id": "esther-omens",
-"name": "Esther Omens, née Sass (very likely)",
+"name": "Esther Omens, née Sass",
 "names": [
+"Esther Omens, née Sass",
 "Esther Omens",
 "Esther bat David",
 "Esther Sass",
@@ -7831,7 +7832,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Born Esther Sass, daughter of David Sass and Mirel Taub, by her death record. She is very likely the Ester Sass of Borszczów, Galicia (now Borshchiv, Ukraine), who landed in New York with her family on 7 December 1920; no one paper names both her and Lew",
+"Born Esther Sass, daughter of David Sass and Mirel Taub, by her death record. She is the Ester Sass of Borszczów, Galicia (now Borshchiv, Ukraine), who landed in New York with her family on 7 December 1920",
 "Mother of Barbara Jo Anne Farkas, née Omens, and wife of Lou Omens",
 "Named by her husband Lew as his contact on his 1942 draft card",
 "Listed as Esther, wife, 40, born in Russia and a naturalized citizen, in the 1950 census of Chicago",
@@ -7840,7 +7841,8 @@ window.PEOPLE=[
 "Died 27 Sivan 5753, which is 16 June 1993 (headstone)",
 "Her headstone gives her birth year as 1903 (the last digit is partly hidden by grass); the 1950 census age of 40 would put it about 1910. The headstone year is used here",
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas",
-"The Ester Sass who is very likely her gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929"
+"As Ester Sass she gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929",
+"Confirmed: her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens"
 ],
 "stories": [],
 "recs": [
@@ -7963,7 +7965,7 @@ window.PEOPLE=[
 "sex": "M",
 "facts": [
 "Father of Esther Omens, named on her headstone (Esther bat David) and in her death record",
-"Very likely the merchant of Borszczów who landed in New York with his family on 7 December 1920",
+"The merchant of Borszczów who landed in New York with his family on 7 December 1920",
 "A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his"
 ],
 "bio": [
@@ -16488,7 +16490,8 @@ window.PEOPLE=[
 "note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/2831757",
 "geni": [],
 "parents": [
-"joseph-abrams"
+"joseph-abrams",
+"rachel-abrams"
 ],
 "facts": [
 "Mother of Lew Omens and his six brothers and sisters",
@@ -16511,16 +16514,29 @@ window.PEOPLE=[
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"DEAT": {
+"date": "12 DEC 1918",
+"place": ""
+},
+"BIRT": {
+"date": "ABT 1853",
+"place": ""
+}
+},
 "marr": null,
 "note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/2831757",
 "geni": [],
 "parents": [],
 "facts": [
-"Father of Esther Abrams, by her Chicago death record"
+"Father of Esther Abrams, by her Chicago death record",
+"Very likely the Joseph Abrams who lived in Spitalfields, London, in 1881 with his wife Rachel, and died on 12 December 1918. No record names both that couple and Esther, so this is very likely, not proven"
 ],
 "stories": [],
-"recs": []
+"recs": [],
+"spouse": [
+"rachel-abrams"
+]
 },
 {
 "id": "mordechai-ominsky",
@@ -16637,7 +16653,10 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"spouse": [
+"anna-sears"
+]
 },
 {
 "id": "joseph-omens",
@@ -16667,11 +16686,15 @@ window.PEOPLE=[
 "esther-abrams"
 ],
 "facts": [
-"Lew’s brother, a twin of Lillian. His wife was Mary"
+"Lew’s brother, a twin of Lillian. His wife was Mary Lois Maltz",
+"His 1939 death notice names his brothers and sisters Lew, Ida, David, Lillian, Florence and Rae"
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"spouse": [
+"mary-maltz"
+]
 },
 {
 "id": "lillian-omens",
@@ -16839,12 +16862,15 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Sister of Ester Sass, who is very likely Esther Omens",
+"Sister of Esther Omens, née Sass",
 "25 on the ship list of 1920 (her own papers say 15 July 1902)"
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"spouse": [
+"chaim-weber"
+]
 },
 {
 "id": "kalman-sacks",
@@ -16877,12 +16903,15 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens",
+"Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"spouse": [
+"shirley-sacks"
+]
 },
 {
 "id": "simon-sacks",
@@ -16915,7 +16944,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens",
+"Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
@@ -16953,7 +16982,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens",
+"Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
@@ -16962,7 +16991,7 @@ window.PEOPLE=[
 },
 {
 "id": "sophie-sass",
-"name": "Sophie Sass",
+"name": "Sophie Epstein, née Sass",
 "names": [
 "Sophie Sass",
 "Szprincie Sass",
@@ -16976,6 +17005,10 @@ window.PEOPLE=[
 "BIRT": {
 "date": "5 JUN 1907",
 "place": "Borszczów, Galicia"
+},
+"DEAT": {
+"date": "4 JUN 1996",
+"place": ""
 }
 },
 "marr": null,
@@ -16986,12 +17019,15 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Sister of Ester Sass, who is very likely Esther Omens",
+"Sister of Esther Omens, née Sass",
 "16 on the ship list of 1920 (her own papers say 5 June 1907)"
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"spouse": [
+"epstein-sophie"
+]
 },
 {
 "id": "heinrich-fischer",
@@ -17562,5 +17598,482 @@ window.PEOPLE=[
 "recs": [],
 "photos": [],
 "placeholder": false
+},
+{
+"id": "milton-sacks",
+"name": "Milton Nate Sacks",
+"names": [
+"Milton Nate Sacks"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [
+"david-esther-father",
+"mirel-taub"
+],
+"facts": [
+"Brother of Esther Omens, née Sass (Omens relatives research)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"mary-sacks"
+]
+},
+{
+"id": "mary-sacks",
+"name": "Mary Sacks",
+"names": [
+"Mary Sacks"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Milton Nate Sacks"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"milton-sacks"
+]
+},
+{
+"id": "ruth-rose",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"milton-sacks",
+"mary-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "cecelia-cowan",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"milton-sacks",
+"mary-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "chaim-weber",
+"name": "Chaim Weber",
+"names": [
+"Chaim Weber"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Husband of Toby Weber, née Sass"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"toby-sass"
+]
+},
+{
+"id": "epstein-sophie",
+"name": "Mr. Epstein",
+"names": [
+"Mr. Epstein"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Husband of Sophie Sass; his first name is not yet known"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"sophie-sass"
+]
+},
+{
+"id": "mary-maltz",
+"name": "Mary Lois Omens, née Maltz",
+"names": [
+"Mary Lois Omens, née Maltz"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Joseph Omens"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"joseph-omens"
+]
+},
+{
+"id": "anna-sears",
+"name": "Anna Omens, née Sears",
+"names": [
+"Anna Omens, née Sears"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of David A. Omens"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"david-a-omens"
+]
+},
+{
+"id": "estelle-omens",
+"name": "Estelle Omens",
+"names": [
+"Estelle Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "11 OCT 1928",
+"place": ""
+},
+"DEAT": {
+"date": "DEC 1983",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [
+"david-a-omens",
+"anna-sears"
+],
+"facts": [
+"Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"frank-gregory"
+]
+},
+{
+"id": "frank-gregory",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "ira-omens",
+"name": "Ira Omens",
+"names": [
+"Ira Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1934",
+"place": ""
+},
+"DEAT": {
+"date": "2018",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [
+"david-a-omens",
+"anna-sears"
+],
+"facts": [
+"Son of David A. and Anna Omens (very likely, not proven)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "robert-sacks",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"morris-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "sheila-sacks",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"morris-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "shirley-sacks",
+"name": "Shirley Sacks",
+"names": [
+"Shirley Sacks"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Kalman Sacks (very likely, not proven)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"kalman-sacks"
+]
+},
+{
+"id": "lee-sacks",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"kalman-sacks",
+"shirley-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "miriam-sacks",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"kalman-sacks",
+"shirley-sacks"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "rachel-abrams",
+"name": "Rachel Abrams",
+"names": [
+"Rachel Abrams"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1857",
+"place": ""
+},
+"DEAT": {
+"date": "MAR 1902",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Joseph Abrams in Spitalfields, London, in 1881; very likely the mother of Esther Ominsky, née Abrams, but no record names both"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"joseph-abrams"
+]
 }
 ];
