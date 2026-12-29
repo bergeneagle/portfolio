@@ -4764,7 +4764,7 @@ window.PEOPLE=[
 "Lived in Khust; cared for her grandchildren the two children when Ethel went to Budapest in 1943",
 "Born in Khust about 1878; her mother was Gitel Rosenberg",
 "Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)",
-"Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). The index entry gives 1862, which must be wrong; about 1878 is used here"
+"Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). Born about 1878 to 1880; by 1941 her officially claimed birth date was 11 July 1862"
 ],
 "stories": [],
 "recs": [
@@ -6865,7 +6865,7 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "24 DEC 1912",
-"place": ""
+"place": "Koshelovo"
 }
 },
 "marr": null,
@@ -6876,7 +6876,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Mother of Lazar (Eliezer) Farkas, according to his Page of Testimony",
-"Born Rachel Markovics, daughter of Marton (Mordechai) Markovics; died 24 December 1912 (JewishGen index)"
+"Born Rachel Markovics, daughter of Marton (Mordechai) Markovics; her mother is not named. Died 24 December 1912 in Koshelovo (civil death register, original page seen)",
+"Probably the “[daughter] bat Mordechai” of a gravestone dated one day later"
 ],
 "stories": [],
 "recs": [
@@ -17214,7 +17215,8 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Father of Lazar Farkas, named in Lazar and Esther’s civil marriage record, Khust, 10 July 1940 (JewishGen index)",
-"A tailor"
+"A tailor",
+"Named as a tailor on his son Leba’s marriage record of 1897 (original page seen)"
 ],
 "stories": [],
 "recs": [],
@@ -17302,7 +17304,7 @@ window.PEOPLE=[
 ],
 "alt": [],
 "nick": [],
-"sex": "F",
+"sex": "M",
 "occu": "",
 "ev": {
 "BIRT": {
@@ -17318,7 +17320,7 @@ window.PEOPLE=[
 "rachel-farkas"
 ],
 "facts": [
-"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index)."
+"Brother of Lazar Farkas. His marriage record of 1897 (original page seen) names his parents as David Farkas, a tailor, and Rachel Markovics"
 ],
 "stories": [],
 "recs": [],
