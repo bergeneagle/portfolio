@@ -383,7 +383,8 @@ window.PEOPLE=[
 "Arrived in Texas in 1947; naturalized in Philadelphia on 15 Dec 1952",
 "Lived at 1302-04 Ruscomb St., Philadelphia, in 1952",
 "The Bratislava birth index confirms his birth on 30 Jun 1922",
-"Photographed after the war at the wedding of his cousin Yosef Zeitlin, Brooklyn, 1949 (photo caption on Geni; the family confirms it is him). His profile picture comes from this photo"
+"Photographed after the war at the wedding of his cousin Yosef Zeitlin, Brooklyn, 1949 (photo caption on Geni; the family confirms it is him). His profile picture comes from this photo",
+"His ship, the Almeria Lykes (Rotterdam 13 February 1947 to Galveston), on a 1945 postcard: https://www.oldpostcards.com/s/old-vintage-antique-ship-postcard-ss-almeria-lykes-shpp036017.html"
 ],
 "photos": [
 {
@@ -660,6 +661,11 @@ window.PEOPLE=[
 "img": "leo-photo-1940",
 "title": "Leopold Bruckner, signed photo from his declaration of intention, 4 Mar 1940",
 "src": "U.S. District Court, Eastern District of Pennsylvania, naturalization file of Leopold Bruckner (scan from the family)"
+},
+{
+"img": "g/ship-europa",
+"url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09251,_Hamburg,_Probefahrt_der_%22Europa%22.jpg",
+"title": "The Europa leaving Hamburg on her first trial trip in February 1930. Nine years later she carried Leopold Bruckner to New York (landed 27 July 1939). Photograph by Georg Pahl, Bundesarchiv, Bild 102-09251, CC BY-SA 3.0 DE (creativecommons.org/licenses/by-sa/3.0/de/deed.en)"
 }
 ],
 "bio": [
@@ -3735,7 +3741,13 @@ window.PEOPLE=[
 "Living in Chicago with his parents and siblings (U.S. census)"
 ]
 ],
-"photos": [],
+"photos": [
+{
+"img": "g/ship-batory",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+}
+],
 "spouse": [
 "barbara-farkas"
 ]
@@ -3841,7 +3853,13 @@ window.PEOPLE=[
 ],
 "note": "Taken from an automatic transcript of the video. Names and places are spelled as heard and some dates are uncertain."
 },
-"photos": []
+"photos": [
+{
+"img": "g/ship-batory",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+}
+]
 },
 {
 "id": "moshe-farkas",
@@ -3897,7 +3915,13 @@ window.PEOPLE=[
 "In late summer 1945 he made his way home through Prague, where his brother Mendel wanted him to stay, and found Ethel in Budapest. She did not recognize him. He spent seven weeks in a sanatorium for his lungs, and after the family moved to Liberec in 1946 an operation there cured him.",
 "The family reached America on 14 January 1949. In New York he sorted rags for 75 cents an hour, and in Chicago he lost job after job because he would not work on Shabbat, until he bought a job at Swift & Company for $1,500. The 1950 census lists him as a stamper at a meat-packing plant. With Ethel he bought and ran a nursing home. After a heart attack around 1969–70 they moved to Miami Beach, where he was known for doing favors for everyone. He died there in about 1994."
 ],
-"photos": []
+"photos": [
+{
+"img": "g/ship-batory",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+}
+]
 },
 {
 "id": "miriam-michael",
@@ -5292,7 +5316,13 @@ window.PEOPLE=[
 "spouse": [
 "martha-bruckner"
 ],
-"photos": []
+"photos": [
+{
+"img": "g/ship-statendam",
+"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg",
+"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped"
+}
+]
 },
 {
 "id": "frida-bruckner",
@@ -5365,7 +5395,13 @@ window.PEOPLE=[
 "spouse": [
 "oswald-bruckner"
 ],
-"photos": []
+"photos": [
+{
+"img": "g/ship-statendam",
+"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg",
+"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped"
+}
+]
 },
 {
 "id": "howard-bruckner",
@@ -7871,7 +7907,13 @@ window.PEOPLE=[
 "bio": [
 "Esther Omens was born in Russia in about 1910 and came to the United States, where she became a citizen. She married Lou Omens and they had one child, Barbara, born in Chicago in 1939. In 1950 the family lived in Lawndale, and Esther and Lou were both proprietors of their ladies’ wear shop. She died on 16 June 1993 (27 Sivan 5753); her headstone, shared with Lew, gives her Hebrew name as Esther daughter of David."
 ],
-"photos": [],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
+],
 "spouse": [
 "louis-omens"
 ]
@@ -7973,7 +8015,13 @@ window.PEOPLE=[
 "David was the father of Esther Omens, Barbara Farkas’s mother. His name is known from Esther’s headstone. He was presumably from Russia, where Esther was born, but his surname is not yet known."
 ],
 "note": "Source: Ancestry finds, Mom’s side, third round (29 Dec 2026): passenger list of the Finland, December 1920; Cook County death index; citizenship papers (Ancestry and FamilySearch)",
-"photos": [],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
+],
 "spouse": [
 "mirel-taub"
 ]
@@ -16026,7 +16074,14 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"photos": [
+{
+"img": "g/ship-cuba",
+"url": "https://commons.wikimedia.org/wiki/File:80-G-271225_-_USAT_Cuba_May_1944.jpg",
+"title": "The Cuba, which carried Herman Farkas and his daughter from Havana (landed 1 May 1939). Photographed by the U.S. Navy in May 1944, when she was an army transport. National Archives, 80-G-271225, public domain. Cropped"
+}
+]
 },
 {
 "id": "berta-farkas-chile",
@@ -16102,6 +16157,11 @@ window.PEOPLE=[
 "url": "img/g/leo-farkas-color.jpg",
 "i": 0,
 "title": "Leo Farkas, 1941. Restored and colorized from the photo on the 1941 declaration of intention. Eye, hair and skin colors follow the declaration; clothing colors are a guess."
+},
+{
+"img": "g/ship-lourenco-marques",
+"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg",
+"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped"
 }
 ]
 },
@@ -16141,6 +16201,11 @@ window.PEOPLE=[
 "url": "img/g/rivka-farkas-color.jpg",
 "i": 0,
 "title": "Rivka Farkas, 1941. Restored and colorized from the photo on the 1941 declaration of intention. Eye, hair and skin colors follow the declaration; clothing colors are a guess."
+},
+{
+"img": "g/ship-lourenco-marques",
+"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg",
+"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped"
 }
 ]
 },
@@ -16216,7 +16281,8 @@ window.PEOPLE=[
 "Bought and sold scrap metal in Rolla, Missouri, and became a citizen there on 8 March 1955",
 "Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war",
 "Sailed from Le Havre on 8 June 1946 on the Desirade as Isidore Farkas and landed in New York on 22 or 23 June (passenger list). He is number 519 on a survivors’ list from Linz, 1945",
-"Two recorded interviews: 30 August 1987, for the Illinois Holocaust Museum (USHMM collection, https://youtu.be/W36j9mJpFvM), and 10 May 1995, USC Shoah Foundation, © USC Shoah Foundation (https://www.youtube.com/watch?v=Xf-h36kRZ8M)"
+"Two recorded interviews: 30 August 1987, for the Illinois Holocaust Museum (USHMM collection, https://youtu.be/W36j9mJpFvM), and 10 May 1995, USC Shoah Foundation, © USC Shoah Foundation (https://www.youtube.com/watch?v=Xf-h36kRZ8M)",
+"His ship, the Désirade (Le Havre 8 June 1946 to New York 23 June 1946), on the French merchant seamen memorial site: https://memorial-national-des-marins.fr/f/3632-desirade"
 ],
 "stories": [],
 "recs": [],
@@ -16836,6 +16902,13 @@ window.PEOPLE=[
 "recs": [],
 "spouse": [
 "david-esther-father"
+],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
 ]
 },
 {
@@ -16871,6 +16944,13 @@ window.PEOPLE=[
 "sibling": true,
 "spouse": [
 "chaim-weber"
+],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
 ]
 },
 {
@@ -16912,6 +16992,13 @@ window.PEOPLE=[
 "sibling": true,
 "spouse": [
 "shirley-sacks"
+],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
 ]
 },
 {
@@ -16950,7 +17037,14 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
+]
 },
 {
 "id": "morris-sacks",
@@ -16988,7 +17082,14 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"sibling": true
+"sibling": true,
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
+]
 },
 {
 "id": "sophie-sass",
@@ -17028,6 +17129,13 @@ window.PEOPLE=[
 "sibling": true,
 "spouse": [
 "epstein-sophie"
+],
+"photos": [
+{
+"img": "g/ship-finland",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+}
 ]
 },
 {
@@ -17863,7 +17971,7 @@ window.PEOPLE=[
 "img": "g/estelle-tv",
 "url": "https://www.imdb.com/title/tt0519143/mediaviewer/rm958824449/",
 "i": 1,
-"title": "Estelle Omens as Felice Douglas in the Barney Miller episode “The Spy”, 1979, most likely; the matching IMDb picture names Ron Carey and Hal Linden. Barney Miller, via IMDb"
+"title": "Estelle Omens as Felice Douglas in Barney Miller, “The Spy”, 1979, with Ron Carey, left, and Hal Linden, the star of the show. Barney Miller, via IMDb"
 }
 ],
 "placeholder": false,
