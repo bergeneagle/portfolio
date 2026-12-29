@@ -7879,8 +7879,8 @@ window.PEOPLE=[
 "occu": "Proprietor of a ladies’ wear shop",
 "ev": {
 "BIRT": {
-"date": "ABT 1903",
-"place": "Borszczów, Galicia (very likely)"
+"date": "19 JUL 1902",
+"place": "Borszczów, Galicia (now Borshchiv, Ukraine), house 328"
 },
 "DEAT": {
 "date": "16 JUN 1993",
@@ -7900,6 +7900,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born Ester Sass on 19 July 1902 in Borszczów, house 328 (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page). This replaces the 1903 and 1905 dates of later records",
 "Born Esther Sass, daughter of David Sass and Mirel Taub, by her death record. She is the Ester Sass of Borszczów, Galicia (now Borshchiv, Ukraine), who landed in New York with her family on 7 December 1920",
 "Mother of Barbara Jo Anne Farkas, née Omens, and wife of Lou Omens",
 "Named by her husband Lew as his contact on his 1942 draft card",
@@ -8047,7 +8048,8 @@ window.PEOPLE=[
 "Death certificate, Chicago, 18 July 1939: a rabbi for 45 years and still working in 1939, husband of Mirel, of 1336 South Lawndale Avenue; born in Grzymałów (now Hrymailiv, Ukraine), son of Abraham Sacks, mother not known. Buried the next day at Kahilas [son], Forest Park. The certificate gives his age as about 69, but other records suggest about 74; its details came from hospital records",
 "Father of Esther Omens, named on her headstone (Esther bat David) and in her death record",
 "The merchant of Borszczów who landed in New York with his family on 7 December 1920",
-"A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his"
+"A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his",
+"His children were born in Wierzchniakowce (1890 to 1894) and then in Borszczów (1897 to 1904): Mordko Nussen (very likely Milton), Boruch Leib, Taube (Toby), Kalman, Simon, Mojzesz (Morris), Ester and Sprincie (Sophie) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)"
 ],
 "bio": [
 "David was the father of Esther Omens, Barbara Farkas’s mother. His name is known from Esther’s headstone. He was presumably from Russia, where Esther was born, but his surname is not yet known."
@@ -16941,8 +16943,12 @@ window.PEOPLE=[
 "marr": null,
 "note": "Source: Ancestry finds, Mom’s side, third round (29 Dec 2026): passenger list of the Finland, December 1920; Cook County death index; citizenship papers (Ancestry and FamilySearch)",
 "geni": [],
-"parents": [],
+"parents": [
+"abraham-taub",
+"scheindel-taub"
+],
 "facts": [
+"Daughter of Abraham Taub, a shopkeeper, and Scheindel, of Satanów, then in Russia (now Sataniv, Ukraine) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Mother of Esther Omens, by Esther’s death record",
 "Her maiden name is from the death records of three of her children",
 "Died 1947, very likely"
@@ -16973,8 +16979,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "15 JUL 1902",
-"place": "Borszczów, Galicia"
+"date": "13 AUG 1894",
+"place": "Wierzchniakowce, by Borszczów, Galicia"
 }
 },
 "marr": null,
@@ -16985,6 +16991,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born Taube Sass on 13 August 1894 in Wierzchniakowce, a village by Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page), not 1902 as later records say",
 "Sister of Esther Omens, née Sass",
 "25 on the ship list of 1920 (her own papers say 15 July 1902)"
 ],
@@ -17018,7 +17025,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "20 FEB 1897",
-"place": ""
+"place": "Borszczów, Galicia (now Borshchiv, Ukraine)"
 },
 "DEAT": {
 "date": "29 MAY 1964",
@@ -17033,6 +17040,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born 20 February 1897 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
@@ -17066,7 +17074,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "2 DEC 1898",
-"place": ""
+"place": "Borszczów, Galicia (now Borshchiv, Ukraine)"
 },
 "DEAT": {
 "date": "4 NOV 1971",
@@ -17081,6 +17089,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born 2 December 1898 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
@@ -17111,7 +17120,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "7 OCT 1900",
-"place": ""
+"place": "Borszczów, Galicia (now Borshchiv, Ukraine)"
 },
 "DEAT": {
 "date": "2 FEB 1956",
@@ -17126,6 +17135,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born Mojzesz Sass on 7 October 1900 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
 "Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
@@ -17154,8 +17164,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "5 JUN 1907",
-"place": "Borszczów, Galicia"
+"date": "10 JUN 1904",
+"place": "Borszczów, Galicia (now Borshchiv, Ukraine)"
 },
 "DEAT": {
 "date": "4 JUN 1996",
@@ -17170,6 +17180,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Born Sprincie Sass on 10 June 1904 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page), not 1907 as later records say",
 "Sister of Esther Omens, née Sass",
 "16 on the ship list of 1920 (her own papers say 5 June 1907)"
 ],
@@ -17762,13 +17773,19 @@ window.PEOPLE=[
 "id": "milton-sacks",
 "name": "Milton Nate Sacks",
 "names": [
-"Milton Nate Sacks"
+"Milton Nate Sacks",
+"Mordko Nussen Sass"
 ],
 "alt": [],
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "21 JAN 1890",
+"place": "Wierzchniakowce, by Borszczów, Galicia"
+}
+},
 "marr": null,
 "note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
 "geni": [],
@@ -17777,6 +17794,7 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
+"Very likely the Mordko Nussen Sass born on 21 January 1890 in Wierzchniakowce, a village by Borszczów, to David Sass and Mirel Taub (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass (Omens relatives research)"
 ],
 "stories": [],
@@ -18292,5 +18310,90 @@ window.PEOPLE=[
 "geni": "",
 "marr": [],
 "placeholder": false
+},
+{
+"alt": [],
+"nick": [],
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"spouse": [],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page; Ezra’s Ancestry finds",
+"id": "boruch-leib-sass",
+"name": "Boruch Leib Sass",
+"names": [
+"Boruch Leib Sass"
+],
+"sex": "M",
+"ev": {
+"BIRT": {
+"date": "10 JUL 1891",
+"place": "Wierzchniakowce, by Borszczów, Galicia"
+}
+},
+"parents": [
+"david-esther-father",
+"mirel-taub"
+],
+"facts": [
+"Born on 10 July 1891 in Wierzchniakowce, a village by Borszczów, son of David Sass and Mirel Taub (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
+"Possibly the brother the family knew as Leo, but that is not proven"
+]
+},
+{
+"alt": [],
+"nick": [],
+"occu": "Shopkeeper",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"spouse": [
+"scheindel-taub"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page; Ezra’s Ancestry finds",
+"id": "abraham-taub",
+"name": "Abraham Taub",
+"names": [
+"Abraham Taub"
+],
+"sex": "M",
+"ev": {},
+"parents": [],
+"facts": [
+"Father of Mirel Sass, née Taub; a shopkeeper of Satanów, then in Russia (now Sataniv, Ukraine), as her children’s birth entries say (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)"
+]
+},
+{
+"alt": [],
+"nick": [],
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"spouse": [
+"abraham-taub"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page; Ezra’s Ancestry finds",
+"id": "scheindel-taub",
+"name": "Scheindel Taub",
+"names": [
+"Scheindel Taub"
+],
+"sex": "F",
+"ev": {},
+"parents": [],
+"facts": [
+"Mother of Mirel Sass, née Taub, of Satanów (now Sataniv, Ukraine). Her own maiden name is not given in the entries (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)"
+]
 }
 ];
