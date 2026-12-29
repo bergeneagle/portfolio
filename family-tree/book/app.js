@@ -5,7 +5,7 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const NAMES={W:'Weinberger',L:'Lichtenstein',S:'Schlesinger',E:'Ehrenreich',B:'Bruckner',H:'Hacker',F:'Farkas',O:'Omens'};
 let PEOPLE=[],BY={};
 const load=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f);return r.json()});
-const maps=load('maps.json'),ppl=load('people.json?v=1798582088').then(p=>{PEOPLE=p;BY=Object.fromEntries(p.map(x=>[x.id,x]));for(const x of p)x.k=PEOPLE.filter(c=>(c.p||[]).includes(x.id)).map(c=>c.id)});
+const maps=load('maps.json'),ppl=load('people.json?v=1798582245').then(p=>{PEOPLE=p;BY=Object.fromEntries(p.map(x=>[x.id,x]));for(const x of p)x.k=PEOPLE.filter(c=>(c.p||[]).includes(x.id)).map(c=>c.id)});
 
 /* ---------- pages, by the # in the address ---------- */
 const VIEWS=['cover','roads','tree',...$$('#book>section').map(s=>s.id)],CHN=$$('#menu a').filter(a=>$('#book>'+a.hash)).map(a=>[a.hash.slice(1),a.textContent.trim()]);
@@ -156,7 +156,20 @@ sq.oninput=()=>ppl.then(()=>{const v=sq.value.trim(),w=norm(v).split(' ').filter
 addEventListener('keydown',e=>{if(e.key=='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!sd.open){e.preventDefault();$('#sb').click()}});
 
 /* ---------- photographs ---------- */
-const pd=$('#pd');$('#book').addEventListener('click',e=>{if(e.target.matches('figure img')&&!e.target.closest('.play')){const i=$('img',pd);i.className='';i.src=e.target.src;$('p',pd).textContent=e.target.closest('figure').querySelector('figcaption')?.textContent||'';pd.showModal()}});
-$('img',pd).onclick=e=>e.target.classList.toggle('big');$('button',pd).onclick=()=>pd.close();
+const pd=$('#pd'),st=$('.stage',pd),pi=$('img',pd),pts=new Map();let z=1,zx=0,zy=0,z0=1,tap=0,moved=0;
+const draw=()=>{const W=st.clientWidth,H=st.clientHeight,w=pi.naturalWidth*z,h=pi.naturalHeight*z;zx=w<=W?(W-w)/2:Math.min(0,Math.max(W-w,zx));zy=h<=H?(H-h)/2:Math.min(0,Math.max(H-h,zy));pi.style.width=w+'px';pi.style.height=h+'px';pi.style.transform=`translate(${zx}px,${zy}px)`};
+const fit=()=>{if(!pi.naturalWidth)return;z=z0=Math.min(st.clientWidth/pi.naturalWidth,st.clientHeight/pi.naturalHeight);zx=zy=0;draw()};
+const zoomAt=(f,x,y)=>{const n=Math.min(Math.max(z0*8,2),Math.max(z0,z*f));zx=x-(x-zx)*n/z;zy=y-(y-zy)*n/z;z=n;draw()};
+const pt=e=>{const r=st.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+pi.onload=fit;addEventListener('resize',()=>pd.open&&fit());
+st.addEventListener('pointerdown',e=>{st.setPointerCapture(e.pointerId);pts.set(e.pointerId,pt(e));if(pts.size==1)moved=0});
+st.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;const a=[...pts.values()];const old=pts.get(e.pointerId),p=pt(e);pts.set(e.pointerId,p);const b=[...pts.values()];
+if(pts.size==1){zx+=p[0]-old[0];zy+=p[1]-old[1];moved+=Math.abs(p[0]-old[0])+Math.abs(p[1]-old[1]);draw()}
+else{moved=99;const d=q=>Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]),m=q=>[(q[0][0]+q[1][0])/2,(q[0][1]+q[1][1])/2];const m0=m(a),m1=m(b);zx+=m1[0]-m0[0];zy+=m1[1]-m0[1];zoomAt(d(b)/(d(a)||1),m1[0],m1[1])}});
+const up=e=>{if(!pts.delete(e.pointerId)||pts.size||moved>10||e.type!='pointerup')return;if(Date.now()-tap<350){const[x,y]=pt(e);z>z0*1.05?fit():zoomAt(3,x,y);tap=0}else tap=Date.now()};
+st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+st.addEventListener('wheel',e=>{e.preventDefault();zoomAt(Math.exp(-e.deltaY/300),...pt(e))},{passive:false});
+$('#book').addEventListener('click',e=>{if(e.target.matches('figure img')&&!e.target.closest('.play')){pi.removeAttribute('style');$('p',pd).textContent=e.target.closest('figure').querySelector('figcaption')?.textContent||'';pd.showModal();pts.clear();pi.src=e.target.src;if(pi.complete)fit()}});
+$('.zin',pd).onclick=()=>zoomAt(1.6,st.clientWidth/2,st.clientHeight/2);$('.zout',pd).onclick=()=>zoomAt(1/1.6,st.clientWidth/2,st.clientHeight/2);$('.zx',pd).onclick=()=>pd.close();
 show();
 }
