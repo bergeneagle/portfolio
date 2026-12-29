@@ -654,7 +654,8 @@ window.PEOPLE=[
 "Married Sarah Hacker at Deutschkreutz on 12 Nov 1923 (petition for naturalization)",
 "Petitioned for naturalization in Philadelphia on 21 Sep 1944 (petition No. 181143) and took the oath of allegiance on 21 Nov 1944 (certificate No. 6328956). Witnesses: Charles G. Cooper, court officer, and Hermina Gottlieb, housewife",
 "1950 census: head of household at 4813 N. Marshall St., Philadelphia; wine maker at a wine plant, 40 hours a week; naturalized. His age is given as 54 (he would have been 55)",
-"Hebrew name Levi; died 23 Av 5731 (14 Aug 1971) in Philadelphia; son of Moses Bruckner and Chana (Janka), née Schossberger (Deutschkreutz community book, p. 338)"
+"Hebrew name Levi; died 23 Av 5731 (14 Aug 1971) in Philadelphia; son of Moses Bruckner and Chana (Janka), née Schossberger (Deutschkreutz community book, p. 338)",
+"His birth, 11 June 1894, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9FWQ (image 170, entry 20)"
 ],
 "photos": [
 {
@@ -4818,7 +4819,8 @@ window.PEOPLE=[
 "Her Hebrew name on her son Moses’s gravestone: Esther daughter of Yosef Tzvi",
 "Open question: was Jakub Rosenberg, a baker born in 1863 (in Koshelovo by the 1921 census) who died in Khust on 8 March 1932, her brother? His parents were Josef and Gizela",
 "Open question: was Ginda, born 1866 to Osip and Gitela, her sister?",
-"Source for Jakub and Ginda: JewishGen indexes, searched at https://www.jewishgen.org/databases/all/"
+"Source for Jakub and Ginda: JewishGen indexes, searched at https://www.jewishgen.org/databases/all/",
+"Search page for Jakub Rosenberg’s death (Subcarpathia Deaths, Delo 402, 9-50): https://www.jewishgen.org/databases/Hungary/"
 ],
 "stories": [],
 "recs": [
@@ -4987,7 +4989,8 @@ window.PEOPLE=[
 "Possibly a son of Chaim Yosef and Chaya Sheva Josovitz of Beregrosztoka, and a brother of Shmuel (Asher Anshel) Josovitz (unproven; see Yosef Chaim’s profile)",
 "In the small online photo of the gravestone the last letter of the year is unclear; if it is ח rather than ה, the date would be 17 Nov 1937, closer to the 1938 on Lea’s page. That is a possibility, not a reading, and no surname can be made out. A clear photo of the stone would settle it",
 "Open question: is the grave in Vlachovo of Yaakov Josovitz, son of Yosef Chaim, who died on 20 November 1934, Ethel’s father? The match is on name and town only, and there is no photo (JewishGen burial registry)",
-"Source: JewishGen burial registry https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451"
+"Source: JewishGen burial registry https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451",
+"Likely grave record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451"
 ],
 "stories": [],
 "recs": [
@@ -5279,7 +5282,9 @@ window.PEOPLE=[
 "Born on 8 April 1867 in Deutschkreutz to Lipot (Lewy) Bruckner and Hani (JewishGen birth index, the same date as the family’s)",
 "Married Hani Schosberger on 15 May 1892: a day labourer, written as 28 (a birth in 1867 would make him 25), son of Lipot Bruckner and Hani Fuchs (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch, checked on the original page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
 "Open question: likely siblings are Abraham (born 11 July 1860, mother Hani Fux) and Mari (born 30 July 1875); Helena (born 3 May 1872, mother written “Cati”) is less certain",
-"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"His birth, 8 April 1867, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XFC (image 89)",
+"Search page for the likely siblings (register pages not looked up): https://www.jewishgen.org/databases/AustriaCzech/"
 ],
 "stories": [
 {
@@ -6368,7 +6373,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Daughter of Moses Bruckner and sister of Leopold; wife of Shimshon (Samuel) Hacker, son of Max (Deutschkreutz community book, p. 344)",
-"Mother of Rivka Bruck, née Hacker"
+"Mother of Rivka Bruck, née Hacker",
+"Her birth, 18 March 1893, register page (as Sara Bruckner): https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9F6L (image 163, entry 7)"
 ],
 "stories": [],
 "recs": [
@@ -13035,7 +13041,8 @@ window.PEOPLE=[
 "Died in Vienna in 5699 (1938–39)",
 "Born in Szil-Sárkány; married Moses Bruckner on 15 May 1892, daughter of David Schosberger and a mother born Fleischmann (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Her children’s birth entries say she came from Teth",
 "Open question: likely sisters are Kati (born 10 January 1869, Beled) and Lina (born in Teth; married Jozsef Lustig in Budapest, 30 July 1893). Her own birth entry has not been found",
-"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Search page for the Schosberger births, Lina’s 1893 marriage, Hani Schoszberger’s 1890 death and the 1848 Teth census: https://www.jewishgen.org/databases/Hungary/"
 ],
 "stories": [],
 "recs": [],
@@ -13609,7 +13616,8 @@ window.PEOPLE=[
 "Her father’s name differs between sources: Tzvi Elimelech on her son-in-law Moses Farkas’s gravestone, and Yosef Chaim on a 1956 Page of Testimony (which names her mother as Sara)",
 "Open question: was her father Tzvi Elimelech? Moses’s gravestone says so; a 1956 Page of Testimony says Yosef Chaim, which may be a mix-up with her husband’s father",
 "Open question: was Yehuda son of Tzvi Elimelech, buried in Vlachovo, her brother?",
-"Source: the Vlachovo burial of Yehuda son of Tzvi Elimelech https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533"
+"Source: the Vlachovo burial of Yehuda son of Tzvi Elimelech https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533",
+"Possible brother’s burial record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533"
 ],
 "stories": [],
 "recs": [
@@ -18566,7 +18574,8 @@ window.PEOPLE=[
 "Named with Hani Fuchs as the parents of Moses on Moses’s 1892 marriage entry",
 "Open question: who were Lipot’s parents? None has been found. A guess only: Moses Bruckner and Katti, who had children in Deutschkreutz about 1828 to 1836, might be them",
 "Open question: is the grave of a “Levi Bruckner” in Deutschkreutz (row 29, grave 77, no date) his? It cannot be tied to him",
-"Sources: death entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XPS ; Moses’s marriage entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Sources: death entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XPS ; Moses’s marriage entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Levi Bruckner burial listing, Deutschkreutz (cannot be tied to him): https://www.jewishgen.org/search/jowbr-record.php?rec=J_AUSTRIA_0007911"
 ],
 "stories": [],
 "recs": [],
@@ -18623,7 +18632,8 @@ window.PEOPLE=[
 "Father of Hani, who married Moses Bruckner, and of Pepi, who married Lipot Goldner, both on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
 "Open question: was his middle name Leib? A gravestone in Beled names Sarah, wife of David Leib Schosberger",
 "Open question: his parents and his grave have not been found. A Salamon Schosberger’s family in the 1848 census of Teth does not list a David",
-"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Search page for the Schosberger births, Lina’s 1893 marriage, Hani Schoszberger’s 1890 death and the 1848 Teth census: https://www.jewishgen.org/databases/Hungary/"
 ],
 "stories": [],
 "recs": [],
@@ -18654,7 +18664,8 @@ window.PEOPLE=[
 "Open question: is the gravestone of Sarah Schossberger, wife of David Leib, who died on 23 May 1876 and was buried in Beled, hers? https://www.jewishgen.org/search/jowbr-record.php?rec=J_HUNGARY_0041067",
 "Open question: her parents have not been found",
 "Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
-"Source: photograph of the Beled gravestone https://data.jewishgen.org/imagedata/jowbr/HUNG-10722/Y5.jpg"
+"Source: photograph of the Beled gravestone https://data.jewishgen.org/imagedata/jowbr/HUNG-10722/Y5.jpg",
+"Likely grave record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_HUNGARY_0041067"
 ],
 "stories": [],
 "recs": [],
@@ -18691,7 +18702,8 @@ window.PEOPLE=[
 "Sister of Hani: they married on the same day, 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Born in Szil-Sárkány, daughter of David Schosberger and a mother born Fleischmann",
 "Open question: is she the Pepi born in Beled on 29 June 1868? The marriage entry gives Szil-Sárkány",
 "Open question: was Irma Zeidman, née Goldner, her daughter? Irma’s Page of Testimony says she was born in Deutschkreutz and calls Rivka Hacker her cousin, but no birth record for Irma was found",
-"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Search page for the Schosberger births, Lina’s 1893 marriage, Hani Schoszberger’s 1890 death and the 1848 Teth census: https://www.jewishgen.org/databases/Hungary/"
 ],
 "stories": [],
 "recs": [],
@@ -18756,7 +18768,8 @@ window.PEOPLE=[
 "spouse": [],
 "facts": [
 "Born in Deutschkreutz on 15 September 1893 (Burgenland birth index)",
-"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Her birth, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9F7M (image 167, entry 31)"
 ],
 "stories": [],
 "recs": [],
@@ -18789,7 +18802,8 @@ window.PEOPLE=[
 "spouse": [],
 "facts": [
 "Born in Deutschkreutz on 5 July 1895 (Burgenland birth index)",
-"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
+"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"His birth, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9FHL (image 176, entry 19)"
 ],
 "stories": [],
 "recs": [],
