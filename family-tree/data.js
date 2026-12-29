@@ -17821,15 +17821,15 @@ window.PEOPLE=[
 "alt": [],
 "nick": [],
 "sex": "F",
-"occu": "",
+"occu": "Actress",
 "ev": {
 "BIRT": {
 "date": "11 OCT 1928",
-"place": ""
+"place": "Chicago"
 },
 "DEAT": {
-"date": "DEC 1983",
-"place": ""
+"date": "5 DEC 1983",
+"place": "North Hollywood, California"
 }
 },
 "marr": null,
@@ -17840,7 +17840,13 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
-"Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983"
+"Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983",
+"A character actress on the New York stage from the early 1950s, and later in film and television; IMDb lists 28 screen titles from 1966 to 1984",
+"In Dog Day Afternoon (1975) she played Edna, one of the bank staff held hostage, and acted with Al Pacino",
+"She was in Marathon Man (1976) with Dustin Hoffman and Laurence Olivier, in Stir Crazy (1980) with Gene Wilder and Richard Pryor, and in Mr. Mom (1983) with Michael Keaton and Teri Garr",
+"On television: Barney Miller (1979), Newhart (1982 to 1983) and the pilot of St. Elsewhere (1982). On stage: Summer and Smoke (1952, her New York debut), The Grass Harp, and Gandhi on Broadway (1970)",
+"Died in North Hollywood on 5 December 1983 (encyclopedia.com says 4 December)",
+"Links: her IMDb profile https://www.imdb.com/name/nm0648384/ and photos https://www.imdb.com/name/nm0648384/mediaindex/ ; a Dog Day Afternoon clip on Turner Classic Movies’ YouTube channel https://www.youtube.com/watch?v=d7o-TKmrlKs&t=100s (the bank staff, about 1:40 to 1:51); Tucker’s Witch, “Formula for Revenge”, free on Tubi https://tubitv.com/tv-shows/478905/s01-e10-formula-for-revenge"
 ],
 "stories": [],
 "recs": [],
@@ -17848,7 +17854,12 @@ window.PEOPLE=[
 "placeholder": false,
 "spouse": [
 "frank-gregory"
-]
+],
+"photo": null,
+"video": {
+"url": "https://www.youtube.com/watch?v=d7o-TKmrlKs&t=100s",
+"title": "Watch a Dog Day Afternoon clip (Turner Classic Movies)"
+}
 },
 {
 "id": "frank-gregory",
