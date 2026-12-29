@@ -16758,11 +16758,11 @@ window.PEOPLE=[
 "alt": [],
 "nick": [],
 "sex": "M",
-"occu": "",
+"occu": "Grocer",
 "ev": {
 "BIRT": {
 "date": "9 MAR 1903",
-"place": "Chicago"
+"place": "Chicago, Illinois"
 },
 "DEAT": {
 "date": "2 JUL 1972",
@@ -16777,8 +16777,8 @@ window.PEOPLE=[
 "esther-abrams"
 ],
 "facts": [
-"Very likely Lew’s brother David, son of Abraham and Esther Omens, but no record found yet says so: the records of his own family name him only as David A. Omens, husband of Anna Sears. A family story that he kept a store in Morris, Illinois, is unchecked",
-"Very likely Lew’s brother (not proven). His wife was Anna"
+"Confirmed as Lew’s brother by matching records: the birth index (David A. Ominsky, Chicago, 9 March 1903, mother Esther Abrams; it gives the father as “Hyman”, probably a mistake), his 1942 draft card (Morris, Illinois, same birth date, contact his sister Ida Omens) and the 1940 and 1950 censuses of Morris (David, storekeeper, with Anna, Estelle, and the twins, Ira and his sister). He kept a grocery store in Morris, Illinois. Birth index: https://www.ancestrylibrary.com/search/collections/2545/records/653200 ; 1940 census: https://www.ancestrylibrary.com/search/collections/2442/records/139013060",
+"Lew’s brother. His wife was Anna"
 ],
 "stories": [],
 "recs": [],
@@ -18033,7 +18033,7 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
-"Her link to the family is very likely, not confirmed: her parents are named as David A. Omens and Anna Sears, but no record found yet says this David was Lew’s brother",
+"Lew’s niece and Barbara’s first cousin, confirmed: her father David A. Omens was Lew’s brother (birth index, 1942 draft card and the 1940 census match)",
 "Portrait: Estelle Omens in Tucker’s Witch, 1983, as Mrs. Flanigan (Tucker’s Witch, via IMDb). A Dog Day Afternoon cast picture with her is on IMDb: https://www.imdb.com/name/nm0648384/mediaviewer/rm1055353344/ (the caption does not say which woman is Estelle)",
 "Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983",
 "A character actress on the New York stage from the early 1950s, and later in film and television; IMDb lists 28 screen titles from 1966 to 1984",
@@ -18117,8 +18117,8 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
-"His link to the family is very likely, not confirmed: his obituary names Estelle as his sister and David and Ann Omens as his parents, but does not mention Lew",
-"Son of David A. and Anna Omens (very likely, not proven)"
+"A twin, and brother of Estelle; son of David A. Omens, Lew’s brother (confirmed by the 1940 census of Morris, Illinois, and his obituary). Died 22 March 2018",
+"Son of David A. and Anna Omens"
 ],
 "stories": [],
 "recs": [],
@@ -18411,5 +18411,32 @@ window.PEOPLE=[
 "facts": [
 "Mother of Mirel Sass, née Taub, of Satanów (now Sataniv, Ukraine). Her own maiden name is not given in the entries (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)"
 ]
+},
+{
+"id": "aviva-omens",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"david-a-omens",
+"anna-sears"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
 }
 ];
