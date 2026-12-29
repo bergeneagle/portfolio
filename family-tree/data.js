@@ -383,7 +383,7 @@ window.PEOPLE=[
 "Arrived in Texas in 1947; naturalized in Philadelphia on 15 Dec 1952",
 "Lived at 1302-04 Ruscomb St., Philadelphia, in 1952",
 "The Bratislava birth index confirms his birth on 30 Jun 1922",
-"Photographed after the war at the wedding of his cousin Yosef Zeitlin, Brooklyn, 1949 (photo caption on Geni; the family confirms it is him). His profile picture comes from this photo",
+"Photographed after the war at the wedding of his cousin Yosef Zeitlin, Brooklyn, 1949 (photo caption on Geni). His profile picture comes from this photo",
 "His ship, the Almeria Lykes (Rotterdam 13 February 1947 to Galveston), on a 1945 postcard: https://www.oldpostcards.com/s/old-vintage-antique-ship-postcard-ss-almeria-lykes-shpp036017.html"
 ],
 "photos": [
@@ -643,7 +643,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Producer of spirits, with a distillery and vinegar factory, in Deutschkreutz; his assets were confiscated after the Anschluss (HICEM questionnaire; the word earlier translated “ice” is Essig, vinegar)",
-"His business was the firm Bruckner & Spiegel in Deutschkreutz (confirmed by the family). Its Aryanization file is No. 433, “Bruckner & Spiegel; Spiegel Emanuel”, box 2, in the Lower Austrian Provincial Archive",
+"His business was the firm Bruckner & Spiegel in Deutschkreutz. Its Aryanization file is No. 433, “Bruckner & Spiegel; Spiegel Emanuel”, box 2, in the Lower Austrian Provincial Archive",
 "Living in Vienna from 5 Apr 1938; held in the Dachau and Buchenwald camps in early 1939, while the family tried to buy passage to Shanghai to free him",
 "Sister Frida Bruckner lived at 785 Hewitt Place, New York. His brother Adalbert (earlier read as Oswald) pleaded for him at the Jewish Community in February 1939",
 "By November 1940 he was in Philadelphia at 4833 N. Marshall St., working for the Atlas Import & Export Co. on W. Rockland St.; an American sponsor had guaranteed his livelihood when he arrived (the 1940 newspaper says September 1939, but his certificate of arrival shows he landed in New York on 27 Jul 1939). His family was reunited there in late November 1940",
@@ -888,7 +888,7 @@ window.PEOPLE=[
 "Born 20 Feb 1897 in Deutschkreutz, Austria (emigration questionnaire, 1939)",
 "Signed passage forms again and again through 1940 to get herself and Gertrud out of Vienna to the U.S.A.",
 "Reached Philadelphia with daughter Gertrude in late November 1940, travelling from Vienna via Russia, China and Japan; she was at the family reunion but chose not to be photographed",
-"Sailed with Gertrud from Yokohama to Seattle on the NYK liner Hikawa Maru in 1940 (confirmed by the family)",
+"Sailed with Gertrud from Yokohama to Seattle on the NYK liner Hikawa Maru in 1940",
 "Married Leopold Bruckner at Deutschkreutz on 12 Nov 1923; entered the U.S. at Seattle on 17 Nov 1940 (Leopold’s 1944 naturalization petition)",
 "1950 census: at 4813 N. Marshall St., Philadelphia, keeping house; naturalized. Her age is given as 51 (she would have been 53)",
 "Named with her daughter Gertrude as beneficiaries on a JDC card, case no. 220. The depositor and the addresses are blank and the card is undated; it probably concerns money deposited toward their passage in 1940 (not yet confirmed)",
@@ -3711,7 +3711,7 @@ window.PEOPLE=[
 "His gravestone remembers him as a man of integrity, God-fearing and modest, loved by all and content with his lot, and a faithful shepherd to his congregation",
 "“Beloved husband, father and grandfather”",
 "As a boy in Budapest in 1944 he was in a Red Cross children’s home and the ghetto, and survived with his mother; in 1945, at about 13, he brought her food in jail and found the lawyer who freed her (Ethel’s testimony)",
-"Married Barbara (confirmed by the family; also named in Ethel’s testimony)",
+"Married Barbara (also named in Ethel’s testimony)",
 "His death notice (Chicago Tribune, 4 May 1995) calls him the beloved husband of Barbara, née Omens, the devoted son of Ethel and the late Moses, a loving father of three daughters and a fond grandfather of five",
 "Funeral at the Weinstein Brothers Devon Chapel, Chicago; buried in the B’nai Abraham Zion section of Jewish Waldheim"
 ],
@@ -5188,13 +5188,13 @@ window.PEOPLE=[
 "esther-omens"
 ],
 "facts": [
-"Wife of Rabbi David Farkas (confirmed by the family)",
+"Wife of Rabbi David Farkas",
 "Mother of Deborah, Miriam and Shoshana",
 "Shown with David at her sister-in-law’s 1968 wedding in Chicago, in a photo in Ethel’s 1995 testimony",
 "Maiden name Omens, from her husband’s death notice in the Chicago Tribune, 4 May 1995",
-"Born 22 February 1939; died 2 September 2022, aged 83, while living in Fort Lee, New Jersey (dates confirmed by the family)",
+"Born 22 February 1939; died 2 September 2022, aged 83, while living in Fort Lee, New Jersey",
 "Graveside service on 5 September 2022 at Waldheim Cemetery, Forest Park, Illinois, where her husband David is buried",
-"An only child (confirmed by the family)",
+"An only child",
 "In the 1950 census (spelled “Barbra”), aged 11, born in Illinois, living in Chicago’s Lawndale with her parents Lou and Esther Omens"
 ],
 "stories": [],
@@ -5267,7 +5267,7 @@ window.PEOPLE=[
 "hani-fuchs"
 ],
 "facts": [
-"Father of Leopold Bruckner, confirmed by the family (December 2026); the Yad Vashem records themselves do not name Leopold",
+"Father of Leopold Bruckner (from the family; the Yad Vashem records do not name Leopold)",
 "Born in Deutschkreutz on 8 April 1867 (Yad Vashem: list of murdered Jews from Austria; Lodz ghetto list)",
 "A distiller (“mevashel shekhar”) by trade, matching the family’s spirits business and distillery in Deutschkreutz",
 "Lived in Vienna before the war, as the Deutschkreutz Jews did after their expulsion in 1938",
@@ -5336,7 +5336,7 @@ window.PEOPLE=[
 "His statement says the family had lost its home, business, and spirits and vinegar factory and distillery in Deutschkreutz, and planned to ask the Gestapo in Eisenstadt for the means to emigrate",
 "A pencil receipt of 14 Feb 1939 on Leopold’s financial assistance application is signed “Bruckner”, probably by him",
 "His name: both pages of 6 Feb 1939 read Adalbert. The older translation gave Oswald and Oskar, and the family remembers an Oswald. They may be one man or two brothers; no other record has been found yet",
-"Hebrew name Bentzion; buried in New York; his wife was Mattil, née Erdman, of Vienna (Deutschkreutz community book, p. 338). The book confirms Adalbert as Moses’s son",
+"Hebrew name Bentzion; buried in New York; his wife was Mattil, née Erdman, of Vienna (Deutschkreutz community book, p. 338). The book names Adalbert as Moses’s son",
 "A distiller, about 32, he landed in New York on 14 September 1939 on the Statendam with his wife Matel, 25. The list names his father Moses (Moritz) Bruckner of Negerlegasse, Vienna"
 ],
 "stories": [],
@@ -5431,8 +5431,8 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
-"Wife of Adalbert (Bentzion) Bruckner, Leopold’s brother: confirmed by the family (Ezra, December 2026). No marriage record has been found yet",
-"A sister-in-law of Leopold Bruckner, not his sister (confirmed by the family)",
+"Wife of Adalbert (Bentzion) Bruckner, Leopold’s brother (from the family; no marriage record found yet)",
+"A sister-in-law of Leopold Bruckner, not his sister",
 "Mattil, née Erdman, of Vienna, the wife of Leopold’s brother Adalbert (Bentzion), as the Deutschkreutz community book (p. 338) names her",
 "Her son was a cousin of Gertrude (Breindel)",
 "Wife of Adalbert: Matel, 25, landed with him in New York on 14 September 1939 on the Statendam. The community book names her Mattil Erdman and makes Adalbert Howard’s father. So the Martha the family remembers is this sister-in-law"
@@ -5608,7 +5608,7 @@ window.PEOPLE=[
 "yechiel-yechiel"
 ],
 "facts": [
-"Daughter of Rabbi Yechiel Schlesinger of Pressburg (confirmed): in a printed letter of October 1874 Hillel Lichtenstein calls Yechiel “my father-in-law” and Yaakov Shmuel “my brother-in-law”",
+"Daughter of Rabbi Yechiel Schlesinger of Pressburg: in a printed letter of October 1874 Hillel Lichtenstein calls Yechiel “my father-in-law” and Yaakov Shmuel “my brother-in-law”",
 "Rabbi Hillel Lichtenstein’s wife after Raizel died in 1862",
 "Mother of Alte Lichtenstein, born in Kolomea about 1872",
 "The chart marks Hillel as Yechiel’s son-in-law. Her brother, Rabbi Akiva Yosef Schlesinger, wrote that after Hillel’s wife died, leaving a house full of small children, the youngest six months old, he arranged for his own sister to marry Hillel, and that they were married about thirty years (Shimru Mishpat, pp. 198–199). Her name, Sara, comes from her daughter Alte’s 1889 marriage record",
@@ -7928,7 +7928,7 @@ window.PEOPLE=[
 "Her headstone gives her birth year as 1903 (the last digit is partly hidden by grass); the 1950 census age of 40 would put it about 1910. The headstone year is used here",
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas",
 "As Ester Sass she gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929",
-"Confirmed: her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens",
+"Her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens",
 "Her birth register page online (AGAD, fond 300): http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
 ],
 "stories": [],
@@ -8372,7 +8372,7 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Wife of Rabbi Baruch Bendit Lichtenstein and mother of Rabbi Hillel Lichtenstein",
-"Confirmed by Rabbi Hillel’s 1891 Kolomea death record: “parents Bendit and Libe, deceased”",
+"From Rabbi Hillel’s 1891 Kolomea death record: “parents Bendit and Libe, deceased”",
 "Dates (medium confidence): died 1835. Source: Gross, “Descendants of Shlomo Ha’Levi” (2025) (“Dates found for undated relatives” (Dec 2026))"
 ],
 "stories": [],
@@ -9173,7 +9173,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Daughter of Rabbi Yechiel Schlesinger and sister of Rabbi Akiva Yosef; wife of Rabbi Avraham Kornfeld",
-"Named in a handwritten caption on a family portrait (confirmed)",
+"Named in a handwritten caption on a family portrait",
 "Born about 1845; died 17 Kislev 5683 (7 Dec 1922) (Pressburg register, p. 589; this replaces 5680 from an earlier source)"
 ],
 "stories": [],
@@ -9300,7 +9300,7 @@ window.PEOPLE=[
 "yechiel-yechiel"
 ],
 "facts": [
-"Daughter of Rabbi Yechiel Schlesinger; wife of Rabbi Abba Herzl (Toldot HaEsh, entry 149; confirmed)",
+"Daughter of Rabbi Yechiel Schlesinger; wife of Rabbi Abba Herzl (Toldot HaEsh, entry 149)",
 "Born 5611 (1850–51); died 11 Adar II 5681 (21 Mar 1921) (Pressburg register, p. 589)"
 ],
 "stories": [],
@@ -11530,7 +11530,7 @@ window.PEOPLE=[
 "parents": [],
 "facts": [
 "Wife of David Kalmas of Galanta and mother of Raizel",
-"Rabbi Hillel Lichtenstein thanks “my mother-in-law, Sarel” in his own book (confirmed)"
+"Rabbi Hillel Lichtenstein thanks “my mother-in-law, Sarel” in his own book"
 ],
 "stories": [],
 "recs": [],
@@ -11568,7 +11568,7 @@ window.PEOPLE=[
 "gitel-schwartz-elder"
 ],
 "facts": [
-"Father of Gitel Tova Schwartz: her son Rabbi Akiva Yosef Schlesinger calls her “Gitel daughter of Chana and Yosef Shmuel” (confirmed)",
+"Father of Gitel Tova Schwartz: her son Rabbi Akiva Yosef Schlesinger calls her “Gitel daughter of Chana and Yosef Shmuel”",
 "Dates (medium confidence): died 5611 (1850–51). Source: Hebrew article on Rabbi Yechiel Schlesinger’s family (died an old man) (“Dates found for undated relatives” (Dec 2026))",
 "Born about 1782 in Kittsee; died 21 Tevet 5611 (26 Dec 1850); son of Kalonymus Kalman and Gitel (Pressburg register, p. 217)"
 ],
@@ -11650,7 +11650,7 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
-"Mother of Rabbi Yechiel Schlesinger, named on his gravestone in Pressburg (confirmed)",
+"Mother of Rabbi Yechiel Schlesinger, named on his gravestone in Pressburg",
 "The Pressburg register (p. 27) calls her Chava Sheindel, his first wife, and gives her death as 3 Av, perhaps 5596 (17 Jul 1836); the gravestone reading is Chana. The two Hebrew names are easily confused"
 ],
 "stories": [],
@@ -11687,7 +11687,7 @@ window.PEOPLE=[
 "zissel-teben"
 ],
 "facts": [
-"Mother of Shmuel (Baruch) Ehrenreich, named in the Pressburg circumcision register, Pinkas HaMohel (confirmed)",
+"Mother of Shmuel (Baruch) Ehrenreich, named in the Pressburg circumcision register, Pinkas HaMohel",
 "Died 9 Tammuz 5640 (18 Jun 1880); daughter of Nachum Teben and Zissel (Pressburg register, p. 345)"
 ],
 "stories": [],
@@ -11720,7 +11720,7 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
-"Mother of Ruchome Yoffeh-Schlesinger, named on Ruchome’s gravestone (confirmed). Ruchome named her daughter Beila after her"
+"Mother of Ruchome Yoffeh-Schlesinger, named on Ruchome’s gravestone. Ruchome named her daughter Beila after her"
 ],
 "stories": [],
 "recs": [],
@@ -15638,7 +15638,7 @@ window.PEOPLE=[
 "facts": [
 "Son-in-law of Yaakov Shmuel Schlesinger; father of Beila, Rabbi Yechiel Weinberger’s first wife (Olami, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371])",
 "Probably the husband of Gitel (Kate) Zeitlin, née Schlesinger (probable)",
-"Captions on Geni confirm that he and Gitel Schlesinger were husband and wife, of Zagreb"
+"By captions on Geni he and Gitel Schlesinger were husband and wife, of Zagreb"
 ],
 "stories": [],
 "recs": [],
@@ -16815,7 +16815,7 @@ window.PEOPLE=[
 "esther-abrams"
 ],
 "facts": [
-"Confirmed as Lew’s brother by matching records: the birth index (David A. Ominsky, Chicago, 9 March 1903, mother Esther Abrams; it gives the father as “Hyman”, probably a mistake), his 1942 draft card (Morris, Illinois, same birth date, contact his sister Ida Omens) and the 1940 and 1950 censuses of Morris (David, storekeeper, with Anna, Estelle, and the twins, Ira and his sister). He kept a grocery store in Morris, Illinois. Birth index: https://www.ancestrylibrary.com/search/collections/2545/records/653200 ; 1940 census: https://www.ancestrylibrary.com/search/collections/2442/records/139013060",
+"Lew’s brother, by matching records: the birth index (David A. Ominsky, Chicago, 9 March 1903, mother Esther Abrams; it gives the father as “Hyman”, probably a mistake), his 1942 draft card (Morris, Illinois, same birth date, contact his sister Ida Omens) and the 1940 and 1950 censuses of Morris (David, storekeeper, with Anna, Estelle, and the twins, Ira and his sister). He kept a grocery store in Morris, Illinois. Birth index: https://www.ancestrylibrary.com/search/collections/2545/records/653200 ; 1940 census: https://www.ancestrylibrary.com/search/collections/2442/records/139013060",
 "Lew’s brother. His wife was Anna",
 "Sources: 1942 draft card https://www.ancestrylibrary.com/search/collections/2238/records/40430221 ; 1950 census https://www.ancestrylibrary.com/search/collections/62308/records/225167789 ; Find a Grave (written by volunteers) https://www.ancestrylibrary.com/search/collections/60525/records/82565624"
 ],
@@ -18111,8 +18111,7 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
-"Lew’s niece and Barbara’s first cousin, confirmed: her father David A. Omens was Lew’s brother (birth index, 1942 draft card and the 1940 census match)",
-"The cousin link is confirmed by family",
+"Lew’s niece and Barbara’s first cousin: her father David A. Omens was Lew’s brother (birth index, 1942 draft card and the 1940 census match)",
 "Married the writer Frank Gregory",
 "Portrait: Estelle Omens in Tucker’s Witch, 1983, as Mrs. Flanigan (Tucker’s Witch, via IMDb). A Dog Day Afternoon cast picture with her is on IMDb: https://www.imdb.com/name/nm0648384/mediaviewer/rm1055353344/ (the caption does not say which woman is Estelle)",
 "Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983",
@@ -18200,7 +18199,7 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
-"A twin, and brother of Estelle; son of David A. Omens, Lew’s brother (confirmed by the 1940 census of Morris, Illinois, and his obituary). Died 22 March 2018",
+"A twin, and brother of Estelle; son of David A. Omens, Lew’s brother (1940 census of Morris, Illinois, and his obituary). Died 22 March 2018",
 "Son of David A. and Anna Omens",
 "Source: his obituary https://www.mitzvahfunerals.com/memorials/ira-omens/3458991/obituary.php"
 ],
