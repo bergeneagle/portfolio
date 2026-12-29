@@ -4424,7 +4424,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).\nIrving Wolf interview index: https://www.ancestrylibrary.com/search/collections/62195/records/365190",
 "geni": [],
 "parents": [
 "rachel-farkas"
@@ -4435,7 +4435,8 @@ window.PEOPLE=[
 "Hebrew name Eliezer; born in Khust about 1874, the son of Rachel",
 "Murdered at Auschwitz in 1944, with his wife Esther (Yad Vashem)",
 "Remembered at Yad Vashem in 1980 by his granddaughter of Chicago, daughter of his daughter Berta",
-"A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)"
+"A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)",
+"Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878"
 ],
 "stories": [],
 "recs": [
@@ -4525,7 +4526,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1033435 (Chana Farkas, wife of Joseph, filed by Berta’s surviving daughter, “niece (mother’s brother’s wife)”), https://collections.yadvashem.org/en/names/1012436 (their daughter Gitla, “first cousin”), https://collections.yadvashem.org/en/names/1035778 and https://collections.yadvashem.org/en/names/1718156 (Chana and her son Chaim, filed by her relatives Shmuel Fuks and Lili Fuks Shpringer).",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1033435 (Chana Farkas, wife of Joseph, filed by Berta’s surviving daughter, “niece (mother’s brother’s wife)”), https://collections.yadvashem.org/en/names/1012436 (their daughter Gitla, “first cousin”), https://collections.yadvashem.org/en/names/1035778 and https://collections.yadvashem.org/en/names/1718156 (Chana and her son Chaim, filed by her relatives Shmuel Fuks and Lili Fuks Shpringer).\n1950 census: https://www.ancestrylibrary.com/search/collections/62308/records/220724356\nFlight list: https://www.ancestrylibrary.com/search/collections/7488/records/3023533585",
 "geni": [],
 "parents": [
 "lazar-farkas",
@@ -4536,8 +4537,10 @@ window.PEOPLE=[
 "In 1943 he paid 20 pengő to help Moses when the labor-service summons came",
 "Very probably the Joseph Farkas of Khust whose wife Chana is remembered at Yad Vashem by his niece as “mother’s brother’s wife”",
 "Father of Chaim, Ruchi and Gitla, who were murdered at Auschwitz in 1944 with their mother",
-"What happened to Joseph himself is not yet known; no Page of Testimony for him has turned up",
-"The Khust memorial book lists him among the victims as Josef-Mendel Farkas, with his wife Hanna and children Chaim, Rachel and Gitel (Khust memorial book, list of victims: https://www.jewishgen.org/yizkor/khust/khu0891.html). The book gives his father as Bezalel, probably a slip for his father-in-law. No death date is recorded, because Ethel places a Mendel in Prague in 1945: he may be a separate brother, or Yoshka himself"
+"The Khust memorial book lists him among the victims as Josef-Mendel Farkas, with his wife Hanna and children Chaim, Rachel and Gitel (Khust memorial book, list of victims: https://www.jewishgen.org/yizkor/khust/khu0891.html). The book gives his father as Bezalel, probably a slip for his father-in-law. No death date is recorded, because Ethel places a Mendel in Prague in 1945: he may be a separate brother, or Yoshka himself",
+"He survived. He is the family’s Uncle Joe: in May 1948 a Josef Farkas flew from Prague to New York with his niece [daughter] beside him, listed as his daughter",
+"1950 census: Joseph Farkas, 47, widowed, toy salesman, living with his brother Irving Wolf at 8307 Ingleside, Chicago",
+"He married again, to a woman named Suri who had also been in the camps, and they lived in Queens. No children of the second marriage (family recording, 2024)"
 ],
 "stories": [],
 "recs": [
@@ -4586,7 +4589,8 @@ window.PEOPLE=[
 "facts": [
 "Brother of Moses Farkas (name as heard on the transcript)",
 "Was in Prague in 1945 and asked Moses to stay with him there on his way home from Germany",
-"Possibly the same man as Yoshka: the Khust memorial book lists a Josef-Mendel Farkas among the victims. Ethel’s testimony places Mendel in Prague in 1945"
+"Possibly the same man as Yoshka: the Khust memorial book lists a Josef-Mendel Farkas among the victims. Ethel’s testimony places Mendel in Prague in 1945",
+"Irving Wolf’s interview lists the seven children without a Mendel, so this is very likely Joseph (Josef-Mendel) himself, who survived"
 ],
 "stories": [],
 "recs": [
@@ -4602,11 +4606,12 @@ window.PEOPLE=[
 },
 {
 "id": "yasovich-father",
-"name": "Yaakov Josovitz (probable)",
+"name": "[son] (Yaakov) Josovits",
 "names": [
-"Yaakov Josovitz (probable)",
+"[son] (Yaakov) Josovits",
+"Yaakov Josovitz",
 "Jakob Josovic",
-"Ethel’s father"
+"Josavesh"
 ],
 "alt": [],
 "nick": [],
@@ -4614,21 +4619,22 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1884",
+"date": "ABT 1879",
 "place": ""
 },
 "DEAT": {
-"date": "BET 1934 AND 1938",
+"date": "ABT 1936",
 "place": "Vlachovo"
 }
 },
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)\nAncestry: https://www.ancestrylibrary.com/search/collections/60901/records/23838323 , https://www.ancestrylibrary.com/search/collections/62195/records/362262",
 "geni": [],
 "parents": [
 "yosef-chaim-josovitz"
 ],
 "facts": [
+"Ethel’s father, now named by her own records: her Social Security record gives her parents as [son] “Josavesh” and Lea “Friman”, and her interview index gives [son] 1879 to 1936 and Lea 1876 to 1944. Yad Vashem gives other years, so the years are uncertain",
 "Death: 1934 or 1938, sources conflict. A gravestone in Vlachovo for a Yaakov Josovitz, son of Yosef Chaim, gives 13 Kislev 5695 (20 Nov 1934) (https://kehilalinks.jewishgen.org/Vilkhivka/Vilkhivka-Religious.htm), but that stone may be another man’s. Lea’s Page of Testimony gives her husband Yaakov’s death as 1938 (last digit written over) and 1884, probably his birth year",
 "Father of Ethel (Esther) Farkas; his name is not given in the testimony",
 "Had a small farm with cows and a little store in Ethel’s home village; he was ill, so his son Sender ran the business",
@@ -4664,7 +4670,7 @@ window.PEOPLE=[
 },
 {
 "id": "sura-yasovich",
-"name": "Szerene (Sara) Chaimovits, née Josovits (probable)",
+"name": "Szerene (Sara) Chaimovits, née Josovits",
 "names": [
 "Szerene (Sara) Chaimovits, née Josovits (probable)",
 "Sura"
@@ -4697,7 +4703,8 @@ window.PEOPLE=[
 "Older sister of Ethel Farkas",
 "Married in 1923, when Ethel was 15; Ethel says she and her husband were very poor and struggled",
 "Very probably Ethel’s sister Sura: Szerene (Sara) Chaimovits, born 1905 in Vlachovo to Yaakov and Lea, wife of Arie Yisrael, of Irshava, murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/791757)",
-"Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it"
+"Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
+"Born 1904, by Ethel’s interview index, which confirms her as Ethel’s sister"
 ],
 "stories": [],
 "recs": [
@@ -4718,7 +4725,8 @@ window.PEOPLE=[
 "id": "sender-yasovich",
 "name": "Sender Yasovich",
 "names": [
-"Sender Yasovich"
+"Sender Yasovich",
+"Sandor Josovits"
 ],
 "alt": [
 "Sender"
@@ -4738,7 +4746,8 @@ window.PEOPLE=[
 "Brother of Ethel Farkas",
 "Ran the family business at home because their father was ill; married about two years before Ethel",
 "Possibly the Samuel Josovic who ran the family store in Vlachovo in 1937 (a guess)",
-"His surname would be Josovits only if the probable match for Ethel’s parents holds"
+"His surname would be Josovits only if the probable match for Ethel’s parents holds",
+"Sandor, born 1906, in Ethel’s interview index"
 ],
 "stories": [],
 "recs": [
@@ -4754,15 +4763,24 @@ window.PEOPLE=[
 },
 {
 "id": "yasovich-brother",
-"name": "A brother who died young",
+"name": "Dovid Josovits",
 "names": [
-"A brother who died young"
+"Dovid Josovits"
 ],
 "alt": [],
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "1902",
+"place": ""
+},
+"DEAT": {
+"date": "1925",
+"place": ""
+}
+},
 "marr": null,
 "note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
 "geni": [],
@@ -4771,7 +4789,8 @@ window.PEOPLE=[
 "lea-josovits"
 ],
 "facts": [
-"Brother of Ethel Farkas who died of an illness at 25"
+"Brother of Ethel Farkas who died of an illness at 25",
+"Named as Dovid, 1902 to 1925, in Ethel’s interview index"
 ],
 "stories": [],
 "recs": [
@@ -4783,8 +4802,7 @@ window.PEOPLE=[
 "sum": "In 1 hour 49 minutes Ethel tells her whole story: her childhood in Vlachovo, the 1938 flight to Khust, Moses’s deportation to Auschwitz and his survival through the death march and Bergen-Belsen, how she hid the two children with a Christian family while she and David survived Budapest with a Wallenberg pass and false papers, her jailing after liberation, the move to Liberec, and the family’s arrival in America on 14 January 1949."
 }
 ],
-"sibling": true,
-"placeholder": true
+"sibling": true
 },
 {
 "id": "barbara-farkas",
@@ -7319,7 +7337,8 @@ window.PEOPLE=[
 "Lou Omens",
 "Louis Omens",
 "Lewis Omens",
-"Nachum Leib Omens"
+"Nachum Leib Omens",
+"Louis Ominsky"
 ],
 "alt": [],
 "nick": [],
@@ -7327,7 +7346,7 @@ window.PEOPLE=[
 "occu": "Proprietor of a ladies’ wear shop",
 "ev": {
 "BIRT": {
-"date": "10 APR 1901",
+"date": "12 MAR 1901",
 "place": "Chicago, Cook County, Illinois"
 },
 "DEAT": {
@@ -7341,12 +7360,14 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Sources: WWII draft registration card, Chicago Local Board 114, registered 16 Feb 1942 ( https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R ); 1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, line 19 ( https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Headstone: https://www.findagrave.com/memorial/130231385/lew-omens (photo from the family).",
+"note": "Sources: WWII draft registration card, Chicago Local Board 114, registered 16 Feb 1942 ( https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-T9F6-R ); 1950 U.S. census, Chicago, E.D. 103-2319, sheet 74, line 19 ( https://www.familysearch.org/ark:/61903/3:1:3QHJ-5QHW-NLT ). Headstone: https://www.findagrave.com/memorial/130231385/lew-omens (photo from the family).\nBirth index: https://www.ancestrylibrary.com/search/collections/2545/records/679841",
 "geni": [],
 "parents": [
-"abraham-omens"
+"abraham-omens",
+"esther-abrams"
 ],
 "facts": [
+"Born Louis Ominsky on 12 March 1901 in Chicago, to Abraham Ominsky and Esther Abrams (Cook County birth index; his Social Security record has the same date). His 1942 draft card says 10 April",
 "Father of Barbara Jo Anne Farkas, née Omens; Barbara was his only child",
 "Born 10 April 1901 in Chicago (his WWII draft card, which he signed “Lew Omens”)",
 "Registered for the draft on 16 February 1942 (the “old man’s draft”), giving his home as 1240 S. Lawndale Ave and naming his wife Esther as his contact; he then worked for Sears, Roebuck & Co. at Homan and Arthington, its headquarters on Chicago’s West Side",
@@ -7467,11 +7488,23 @@ window.PEOPLE=[
 {
 "alt": [],
 "nick": [],
-"occu": "",
-"ev": {},
+"occu": "Peddler",
+"ev": {
+"BIRT": {
+"date": "ABT 1867",
+"place": "Russia"
+},
+"DEAT": {
+"date": "8 APR 1922",
+"place": "Chicago, Illinois"
+}
+},
 "marr": null,
 "geni": [],
-"parents": [],
+"parents": [
+"mordechai-ominsky",
+"jennie-floss"
+],
 "stories": [],
 "recs": [
 {
@@ -7482,20 +7515,27 @@ window.PEOPLE=[
 }
 ],
 "id": "abraham-omens",
-"name": "Abraham Omens",
+"name": "Abraham Ominsky (Omens)",
 "names": [
+"Abraham Ominsky",
 "Abraham Omens",
 "Avraham Omens"
 ],
 "sex": "M",
 "facts": [
 "Father of Lew (Nachum Leib) Omens, named on Lew’s headstone as Avraham",
-"Born in the United States, according to the 1950 census sample line for Lew"
+"Born in Russia about 1867 (the 1950 census line for Lew wrongly says the United States)",
+"Married Esther Abrams on 30 April 1898 in Chicago",
+"A peddler: of junk in 1910, of vegetables in 1920",
+"Died 8 April 1922 in Chicago; buried at Waldheim, Forest Park, like his son"
 ],
 "bio": [
-"Abraham (Avraham) Omens was the father of Lew Omens, and so Barbara Farkas’s grandfather. He is known from Lew’s Hebrew name on his headstone, Nachum Leib son of Avraham. The 1950 census says both of Lew’s parents were born in the United States."
+"Abraham Ominsky was the father of Lew Omens, and so Barbara Farkas’s grandfather. He was born in Russia about 1867, married Esther Abrams in Chicago in 1898, and worked as a peddler. He died in Chicago in 1922."
 ],
-"note": "Source: headstone of Lew Omens ( https://www.findagrave.com/memorial/130231385/lew-omens ); 1950 census sample line for Lew Omens."
+"note": "Source: headstone of Lew Omens ( https://www.findagrave.com/memorial/130231385/lew-omens ); 1950 census sample line for Lew Omens.\nDeath record: https://www.ancestrylibrary.com/search/collections/2542/records/1694165 ; marriage: https://www.ancestrylibrary.com/search/collections/2556/records/331183",
+"spouse": [
+"esther-abrams"
+]
 },
 {
 "alt": [],
@@ -12975,9 +13015,11 @@ window.PEOPLE=[
 },
 {
 "id": "lea-josovits",
-"name": "Lea (Lenke) Josovits (probable)",
+"name": "Lea Josovits, née Friman",
 "names": [
-"Lea (Lenke) Josovits (probable)"
+"Lea Josovits, née Friman",
+"Lea (Lenke) Josovits",
+"Lea Friman"
 ],
 "alt": [],
 "nick": [],
@@ -12994,10 +13036,11 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "",
+"note": "Ancestry: https://www.ancestrylibrary.com/search/collections/60901/records/23838323",
 "geni": [],
 "parents": [],
 "facts": [
+"Ethel’s mother, now named by her own records: Lea Friman, on Ethel’s Social Security record; 1876 to 1944 by her interview index (Yad Vashem gives 1884)",
 "Very probably Ethel’s mother: Lea (Lenke) Josovits, born 1884, widow of Yaakov, of Vlachovo, murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/611652)",
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "Her Page of Testimony gives her birthplace as Rakovec (probably Velykyi Rakovets, near Irshava), her home as Vlachovo, her occupation as housewife, and her parents as Yosef Chaim and probably Sara (written over). The parents may be a mix-up with her father-in-law, so they are a note only. No maiden name is given"
@@ -15388,5 +15431,919 @@ window.PEOPLE=[
 "Youngest of the eleven children of Yaakov (Jakab) Weinberger of Budapest; lived in Vienna and was living when Olami was written (1998)",
 "Deceased, according to the family (Dec 2026); death date not known"
 ]
+},
+{
+"id": "david-wolf",
+"name": "Rabbi David Wolf, born Farkas",
+"names": [
+"Rabbi David Wolf",
+"David Farkas",
+"David Wolf"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Rabbi",
+"ev": {
+"BIRT": {
+"date": "26 MAR 1897",
+"place": "“Koselova”, Czechoslovakia"
+},
+"DEAT": {
+"date": "9 JUN 1966",
+"place": "Chicago, Illinois"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/61196/records/1858234 , https://www.ancestrylibrary.com/search/collections/62308/records/221660901 , https://www.findagrave.com/memorial/183706468/david-wolf",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"Brother of Moses Farkas. Last lived in Khust; a rabbi",
+"Married Eva on 14 October 1919 at Halmi (Romania)",
+"Reached New York on the Rotterdam on 31 January 1927 and settled in Chicago",
+"Asked in his 1932 petition for citizenship (no. 110218) to change his name to David Wolf",
+"1950 census: rabbi, 7544 Chappel, Chicago, with his wife Eva and his niece [daughter] Farkas, 24 (Berta’s surviving daughter)",
+"Raised the daughter of his brother Herman of Chile (family recording, 2024; Herman’s 1939 arrival names his brother as D. Wolf)",
+"The family also remembers him as a builder. No children",
+"Buried at Menorah Gardens, Broadview, Illinois"
+],
+"stories": [],
+"recs": [
+{
+"title": "Petition for citizenship, 1932",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/61196/records/1858234"
+},
+{
+"title": "1950 census",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62308/records/221660901"
+}
+],
+"spouse": [
+"eva-wolf"
+],
+"sibling": true
+},
+{
+"id": "eva-wolf",
+"name": "Eva Wolf",
+"names": [
+"Eva Wolf"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Rabbi David Wolf (Farkas); married 14 October 1919 at Halmi",
+"Lived with him in Chicago; in 1950 their niece [daughter] lived with them"
+],
+"stories": [],
+"recs": [],
+"spouse": [
+"david-wolf"
+]
+},
+{
+"id": "herman-farkas",
+"name": "Herman Farkas",
+"names": [
+"Herman Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1901",
+"place": "Khust (“Hustu”), Czechoslovakia"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/8842/records/3635673 , https://www.ancestrylibrary.com/search/collections/62195/records/365190",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"Brother of Moses Farkas, named in Irving Wolf’s interview index",
+"Very likely the brother who went to South America before the war. In 1939 he was a widower in Santiago, Chile, a citizen of Chile, a salesman or merchant",
+"Landed in Florida from Cuba on 1 May 1939 with his daughter, 12, born in Chile. The index names his brother as D. Wolf",
+"This fits the family recording of 2024: a brother in South America, whose daughter Uncle David raised"
+],
+"stories": [],
+"recs": [
+{
+"title": "Arrival in Florida, 1 May 1939",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/8842/records/3635673"
+},
+{
+"title": "Interview index",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62195/records/365190"
+}
+],
+"sibling": true
+},
+{
+"id": "berta-farkas-chile",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"herman-farkas"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true,
+"sibling": true
+},
+{
+"id": "leo-farkas",
+"name": "Leopold (Leo) Farkas",
+"names": [
+"Leopold Farkas",
+"Leo Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "8 SEP 1905",
+"place": "Khust, Czechoslovakia"
+},
+"DEAT": {
+"date": "JAN 1986",
+"place": "last residence Tel Aviv (US consulate address)"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/61196/records/2129289",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"Brother of Moses Farkas",
+"Married Rivka on 30 August 1930 at Khust (the 1941 declarations say Prešov)",
+"Last lived in Budapest. Sailed from Lisbon on the Lourenço Marques and landed in New York on 8 February 1941. The ship list names his father Lazar of Khust as the relative left behind, and David Wolf as his brother in America",
+"A woolen dealer in 1941; a welder in Chicago by his 1947 petition (no. 327789); later lived in Haifa (family recording, 2024)"
+],
+"stories": [],
+"recs": [
+{
+"title": "Petition for citizenship, 1947",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/61196/records/2129289"
+}
+],
+"spouse": [
+"rivka-farkas"
+],
+"sibling": true
+},
+{
+"id": "rivka-farkas",
+"name": "Rivka (Regina) Farkas",
+"names": [
+"Rivka (Regina) Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "20 APR 1894",
+"place": "Zborov"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [],
+"facts": [
+"Wife of Leo Farkas; married 30 August 1930",
+"Came to New York with Leo and their son on 8 February 1941"
+],
+"stories": [],
+"recs": [],
+"spouse": [
+"leo-farkas"
+]
+},
+{
+"id": "bernard-farkas",
+"name": "Bernard Farkas",
+"names": [
+"Bernard Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "23 OCT 1933",
+"place": "Khust, Czechoslovakia"
+},
+"DEAT": {
+"date": "8 APR 2021",
+"place": "Texas (probably him)"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"leo-farkas",
+"rivka-farkas"
+],
+"facts": [
+"Only son of Leo and Rivka Farkas; came to New York with them in 1941",
+"A Bernard Farkas with the same birth date died in Texas on 8 April 2021, probably him"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "irving-wolf",
+"name": "Irving Wolf (Srul), born Farkas",
+"names": [
+"Irving Wolf",
+"Isidor Farkas",
+"Yisroel Farkas",
+"Srul Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "9 OCT 1915",
+"place": "Khust, Czechoslovakia"
+},
+"DEAT": {
+"date": "20 JUN 2008",
+"place": "last residence Jerusalem"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/61196/records/2854730 , https://www.ancestrylibrary.com/search/collections/62195/records/365190",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"Born Isidor (Yisroel) Farkas, the youngest brother of Moses. The family calls him Uncle Srul. His interview index gives 19 October",
+"Reached New York on 23 June 1946. In 1950 he lived at 8307 Ingleside, Chicago, with his brother Joseph",
+"Married in Chicago in 1948",
+"Bought and sold scrap metal in Rolla, Missouri, and became a citizen there on 8 March 1955",
+"Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war"
+],
+"stories": [],
+"recs": [
+{
+"title": "Naturalization",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/61196/records/2854730"
+},
+{
+"title": "Interview index",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62195/records/365190"
+}
+],
+"spouse": [
+"sara-wolf"
+],
+"sibling": true
+},
+{
+"id": "sara-wolf",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true
+},
+{
+"id": "wolf-esther",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"irving-wolf",
+"sara-wolf"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true,
+"sibling": true
+},
+{
+"id": "wolf-eliezer",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"irving-wolf",
+"sara-wolf"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true,
+"sibling": true
+},
+{
+"id": "wolf-bruce",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"irving-wolf",
+"sara-wolf"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true,
+"sibling": true
+},
+{
+"id": "gitela-roth",
+"name": "Living relative",
+"names": [
+"Living relative"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "",
+"geni": [],
+"parents": [
+"moshe-berkovic",
+"berta-farkas"
+],
+"facts": [
+"Details of living family members are kept private."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": true,
+"living": true,
+"sibling": true
+},
+{
+"id": "alfred-berkovic",
+"name": "Adolf (Alfred) Berkovic",
+"names": [
+"Adolf Berkovic",
+"Alfred Berkovic"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "NOV 1926",
+"place": ""
+},
+"DEAT": {
+"date": "JUL 1990",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/62195/records/393945",
+"geni": [],
+"parents": [
+"moshe-berkovic",
+"berta-farkas"
+],
+"facts": [
+"Son of Morris and Berta Berkovic; he survived the war",
+"Came to Chicago in June 1948"
+],
+"stories": [],
+"recs": [
+{
+"title": "Interview index",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62195/records/393945"
+}
+],
+"sibling": true
+},
+{
+"id": "rivka-zisovitz",
+"name": "Rivka Zisovitz, née Josovits",
+"names": [
+"Rivka Zisovitz, née Josovits"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1900",
+"place": ""
+},
+"DEAT": {
+"date": "JUL 1944",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/62195/records/362262",
+"geni": [],
+"parents": [
+"yasovich-father",
+"lea-josovits"
+],
+"facts": [
+"Ethel’s oldest sister, in Ethel’s interview index"
+],
+"stories": [],
+"recs": [
+{
+"title": "Ethel’s interview index",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62195/records/362262"
+}
+],
+"sibling": true
+},
+{
+"id": "malka-josovits",
+"name": "Malka Josovits",
+"names": [
+"Malka Josovits"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1911",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/62195/records/362262",
+"geni": [],
+"parents": [
+"yasovich-father",
+"lea-josovits"
+],
+"facts": [
+"Ethel’s youngest sister, in Ethel’s interview index"
+],
+"stories": [],
+"recs": [
+{
+"title": "Ethel’s interview index",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/62195/records/362262"
+}
+],
+"sibling": true
+},
+{
+"id": "esther-abrams",
+"name": "Esther Ominsky, née Abrams",
+"names": [
+"Esther Ominsky, née Abrams",
+"Esther Abrams",
+"Esther Ominsky"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1879",
+"place": "England (London, on one birth certificate)"
+},
+"DEAT": {
+"date": "28 JAN 1928",
+"place": "Chicago, Illinois"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/2831757",
+"geni": [],
+"parents": [
+"joseph-abrams"
+],
+"facts": [
+"Mother of Lew Omens and his six brothers and sisters",
+"Born in England between about 1876 and 1882; the 1920 census says Russia",
+"Married Abraham Ominsky on 30 April 1898 in Chicago"
+],
+"stories": [],
+"recs": [
+{
+"title": "Death record",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/2542/records/2831757"
+}
+],
+"spouse": [
+"abraham-omens"
+]
+},
+{
+"id": "joseph-abrams",
+"name": "Joseph Abrams",
+"names": [
+"Joseph Abrams"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/2831757",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Esther Abrams, by her Chicago death record"
+],
+"stories": [],
+"recs": [
+{
+"title": "Death record",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/2542/records/2831757"
+}
+]
+},
+{
+"id": "mordechai-ominsky",
+"name": "Mordechai Ominsky",
+"names": [
+"Mordechai Ominsky"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/1694165",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Abraham Ominsky, by Abraham’s Chicago death record (written “Mardchai”)"
+],
+"stories": [],
+"recs": [
+{
+"title": "Death record",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/2542/records/1694165"
+}
+],
+"spouse": [
+"jennie-floss"
+]
+},
+{
+"id": "jennie-floss",
+"name": "Jennie Ominsky, née Floss",
+"names": [
+"Jennie Ominsky, née Floss"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026): https://www.ancestrylibrary.com/search/collections/2542/records/1694165",
+"geni": [],
+"parents": [],
+"facts": [
+"Mother of Abraham Ominsky, by his Chicago death record"
+],
+"stories": [],
+"recs": [
+{
+"title": "Death record",
+"src": "Ancestry Library",
+"url": "https://www.ancestrylibrary.com/search/collections/2542/records/1694165"
+}
+],
+"spouse": [
+"mordechai-ominsky"
+]
+},
+{
+"id": "ida-omens",
+"name": "Ida Omens",
+"names": [
+"Ida Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "31 AUG 1899",
+"place": "Chicago"
+},
+"DEAT": {
+"date": "5 MAR 1996",
+"place": "Los Angeles"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s older sister. Buried at Hollywood Forever",
+"Ida, Lillian, Florence and Rae lived together at 5316 Washington Boulevard, Chicago, in 1940 (census index)"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "david-a-omens",
+"name": "David A. Omens",
+"names": [
+"David A. Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "9 MAR 1903",
+"place": "Chicago"
+},
+"DEAT": {
+"date": "2 JUL 1972",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s brother. His wife was Anna"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "joseph-omens",
+"name": "Joseph Omens",
+"names": [
+"Joseph Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "12 FEB 1905",
+"place": "Chicago"
+},
+"DEAT": {
+"date": "17 FEB 1939",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s brother, a twin of Lillian. His wife was Mary"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "lillian-omens",
+"name": "Lillian Omens",
+"names": [
+"Lillian Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "12 FEB 1905",
+"place": "Chicago"
+},
+"DEAT": {
+"date": "26 NOV 1994",
+"place": "Los Angeles"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s sister, a twin of Joseph",
+"Ida, Lillian, Florence and Rae lived together at 5316 Washington Boulevard, Chicago, in 1940 (census index)"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "florence-omens",
+"name": "Florence (Fannie) Omens",
+"names": [
+"Florence (Fannie) Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "JUL 1907",
+"place": "near Bangor, Michigan"
+},
+"DEAT": {
+"date": "16 DEC 1997",
+"place": "Los Angeles"
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s sister. Her birth record calls her Rosa. Buried at Hollywood Forever",
+"Ida, Lillian, Florence and Rae lived together at 5316 Washington Boulevard, Chicago, in 1940 (census index)"
+],
+"stories": [],
+"recs": [],
+"sibling": true
+},
+{
+"id": "rae-omens",
+"name": "Rae Omens",
+"names": [
+"Rae Omens"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "13 DEC 1910",
+"place": "Chicago"
+},
+"DEAT": {
+"date": "3 MAY 2008",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: Ancestry finds, Mom’s side (searched 27 and 29 Dec 2026)",
+"geni": [],
+"parents": [
+"abraham-omens",
+"esther-abrams"
+],
+"facts": [
+"Lew’s youngest sister; written as “Roy”, a son, in the 1920 census. Buried at Hollywood Forever",
+"Ida, Lillian, Florence and Rae lived together at 5316 Washington Boulevard, Chicago, in 1940 (census index)"
+],
+"stories": [],
+"recs": [],
+"sibling": true
 }
 ];
