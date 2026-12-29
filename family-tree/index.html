@@ -396,10 +396,10 @@ circle.tdot{stroke:#fff;filter:drop-shadow(0 1px 3px #0006)}
  <div class="top"><div class="cap" id="lbcap"></div><span class="count" id="lbn"></span><button id="lbtr" class="trb" hidden aria-pressed="false">English translation</button><button id="lbp" aria-label="Previous">‹</button><button id="lbx" aria-label="Next">›</button><button id="lbc" aria-label="Close">✕</button></div>
  <div class="lbbody"><div class="imgw" id="lbw"><img id="lbi" alt=""></div><div class="lbt md" id="lbt" hidden></div></div>
 </div>
-<script src="data.js?v=1798582102"></script>
-<script src="places.js?v=1798582102"></script>
-<script src="trans.js?v=1798582102"></script>
-<script src="ask.js?v=1798582102" defer></script>
+<script src="data.js?v=1798585445"></script>
+<script src="places.js?v=1798585445"></script>
+<script src="trans.js?v=1798585445"></script>
+<script src="ask.js?v=1798585445" defer></script>
 <script>
 {
 const P=window.PEOPLE||[],by={};P.forEach(p=>by[p.id]=p);
@@ -586,7 +586,7 @@ const showPlace=id=>{const q=(window.PLACES||[]).find(x=>x.id===id);if(!q)return
  document.querySelectorAll('.node.sel').forEach(n=>n.classList.remove('sel'));
  panel.style.setProperty('--c','var(--deep)');
  panel.innerHTML=`<div class="ph"><button class="x" id="close" aria-label="Close">✕</button><div class="hero"><div><h2>${esc(q.name)}</h2><div class="aka">${esc(q.alt)}</div></div></div></div>
- <div class="body">${(m=>m?`<figure class="pimg"><img src="img/pl-${q.id}.jpg" alt="${esc(m[0])}"><figcaption>${esc(m[0])}. <a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a></figcaption></figure>`:'')((window.PLACEIMG||{})[q.id])}<h3>What happened here</h3><ul class="evs">${q.ev.map(([y,t,w])=>`<li><b>${esc(y)}</b>${esc(t)}<div class="fam">${w.filter(i=>by[i]).map(i=>`<button data-id="${i}">${esc(by[i].name)}</button>`).join('')}</div></li>`).join('')}</ul></div>`;
+ <div class="body">${(m=>m?`<figure class="pimg"><img src="img/pl-${q.id}.jpg" alt="${esc(m[0])}"><figcaption>${esc(m[0])}. <a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a></figcaption></figure>`:'')((window.PLACEIMG||{})[q.id])}${((window.PLACEGAL||{})[q.id]||[]).map(g=>`<figure class="pimg"><a href="img/${g[0]}.jpg" target="_blank"><img src="img/${g[0]}.jpg" alt="${esc(g[1])}" loading="lazy"></a><figcaption>${esc(g[1])} <a href="${esc(g[3])}" target="_blank" rel="noopener">${esc(g[2])}</a></figcaption></figure>`).join('')}<h3>What happened here</h3><ul class="evs">${q.ev.map(([y,t,w])=>`<li><b>${esc(y)}</b>${esc(t)}<div class="fam">${w.filter(i=>by[i]).map(i=>`<button data-id="${i}">${esc(by[i].name)}</button>`).join('')}</div></li>`).join('')}</ul></div>`;
  panel.classList.add('open');panel.scrollTop=0;FT.map?.focus(id);};
 window.FT={esc,by,showPlace};
 

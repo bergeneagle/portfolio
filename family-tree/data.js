@@ -655,7 +655,9 @@ window.PEOPLE=[
 "Petitioned for naturalization in Philadelphia on 21 Sep 1944 (petition No. 181143) and took the oath of allegiance on 21 Nov 1944 (certificate No. 6328956). Witnesses: Charles G. Cooper, court officer, and Hermina Gottlieb, housewife",
 "1950 census: head of household at 4813 N. Marshall St., Philadelphia; wine maker at a wine plant, 40 hours a week; naturalized. His age is given as 54 (he would have been 55)",
 "Hebrew name Levi; died 23 Av 5731 (14 Aug 1971) in Philadelphia; son of Moses Bruckner and Chana (Janka), née Schossberger (Deutschkreutz community book, p. 338)",
-"His birth, 11 June 1894, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9FWQ (image 170, entry 20)"
+"His birth, 11 June 1894, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9FWQ (image 170, entry 20)",
+"Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
+"Picture from a memorial book: Deutschkreutz: yeshiva students in 1927-28 and children of the local school. https://www.zikaron.tourolib.org/tseylem2000 (page 361)"
 ],
 "photos": [
 {
@@ -667,6 +669,16 @@ window.PEOPLE=[
 "img": "g/ship-europa",
 "title": "The Europa leaving Hamburg on her first trial trip in February 1930. Nine years later she carried Leopold Bruckner to New York (landed 27 July 1939). Photograph by Georg Pahl, Bundesarchiv, Bild 102-09251, CC BY-SA 3.0 DE (creativecommons.org/licenses/by-sa/3.0/de/deed.en)",
 "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09251,_Hamburg,_Probefahrt_der_%22Europa%22.jpg"
+},
+{
+"img": "g/town-dk-street",
+"title": "Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. The picture shows the community, not named relatives. Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, Hugo Gold, 1970, p. 68, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+},
+{
+"img": "g/town-dk-students",
+"title": "Deutschkreutz: yeshiva students in 1927-28 and children of the local school. The picture shows the community, not named relatives. Kehilat Tsehlim ve-hakhameha, M. A. Z. Kunstlicher and S. Y. Spitzer, 2000, p. 361, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/tseylem2000"
 }
 ],
 "bio": [
@@ -898,9 +910,22 @@ window.PEOPLE=[
 "Died 7 Av 5747 (2 Aug 1987) in Philadelphia (Deutschkreutz community book, p. 338)",
 "Max and Laura Hacker were her uncle and aunt, and their children her first cousins",
 "Not a daughter of Max and Laura Hacker, as was once thought: they already had a daughter Sara, born 1894, who married Wilhelm Dux. The Deutschkreutz community book names her father as Shlomo, Max’s brother",
-"The voyage on the Hikawa Maru, landing at Seattle on 17 Nov 1940, is documented by the ship list"
+"The voyage on the Hikawa Maru, landing at Seattle on 17 Nov 1940, is documented by the ship list",
+"Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
+"Picture from a memorial book: Deutschkreutz: yeshiva students in 1927-28 and children of the local school. https://www.zikaron.tourolib.org/tseylem2000 (page 361)"
 ],
-"photos": [],
+"photos": [
+{
+"img": "g/town-dk-street",
+"title": "Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. The picture shows the community, not named relatives. Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, Hugo Gold, 1970, p. 68, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+},
+{
+"img": "g/town-dk-students",
+"title": "Deutschkreutz: yeshiva students in 1927-28 and children of the local school. The picture shows the community, not named relatives. Kehilat Tsehlim ve-hakhameha, M. A. Z. Kunstlicher and S. Y. Spitzer, 2000, p. 361, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/tseylem2000"
+}
+],
 "bio": [
 "Sara (Sarah) Hacker was born in Deutschkreutz on 20 February 1897 and married Leopold Bruckner. Other Hacker families of Deutschkreutz appear in the 1938 Aryanization files and may be her relatives.",
 "With Leopold in the camps and then in America, she was left in Vienna with her daughter Gertrud, living on Jewish Community welfare at Malzgasse 12. Her emigration file runs from November 1939 to September 1940: passage costed at $493, a handwritten plea that the tickets were paid and only the fees for photographs, papers and the visa were missing, “so that at the last moment I am not prevented from departing with my daughter Gertrud,” and finally two train tickets to Berlin.",
@@ -3801,7 +3826,8 @@ window.PEOPLE=[
 "In her testimony she says a brother lent her the money for the nursing home, so at least one brother was still alive after 1949; she doesn’t name him",
 "Records still to check: her Social Security application, which should name both parents including her mother’s maiden name; her gravestone or marriage record; JewishGen’s civil records for the Bereg region; the Arolsen Archives",
 "She settled in Israel in old age",
-"Open question: where is she buried? No record has been found in the JewishGen burial registry"
+"Open question: where is she buried? No record has been found in the JewishGen burial registry",
+"Picture from a memorial book: Vilkhivka (Vlachovo): a Jewish wedding. https://www.zikaron.tourolib.org/maramures1983 (page 308)"
 ],
 "stories": [],
 "recs": [
@@ -3866,6 +3892,11 @@ window.PEOPLE=[
 {
 "img": "g/grave-ethel",
 "title": "Gravestone of Ethel Farkas, Esther Gitel daughter of Yaakov, born 22 Adar II 5668 (25 March 1908). The first letters of the verses spell her name. Photograph from the family"
+},
+{
+"img": "g/town-vlachovo-wedding",
+"title": "Vilkhivka (Vlachovo): a Jewish wedding. The picture shows the community, not named relatives. Sefer Marmarosh, S. Y. Gross, 1983, p. 308, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/maramures1983"
 }
 ]
 },
@@ -3918,7 +3949,8 @@ window.PEOPLE=[
 "Died in Miami Beach in about 1994; Ethel says he was about 80, though the census suggests he was born about 1908",
 "Had died by May 1995 (“the late Moses” in his son David’s death notice)",
 "Birth date from the JewishGen index of the Khust civil registers",
-"Born 4 January 1908 by the Khust civil register (JewishGen index), the same date as his Social Security record"
+"Born 4 January 1908 by the Khust civil register (JewishGen index), the same date as his Social Security record",
+"Picture from a memorial book: Khust: the central synagogue. https://www.zikaron.tourolib.org/khust2007 (page 27)"
 ],
 "stories": [],
 "recs": [],
@@ -3941,6 +3973,11 @@ window.PEOPLE=[
 {
 "img": "g/grave-moses-front",
 "title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+},
+{
+"img": "g/town-khust-synagogue",
+"title": "Khust: the central synagogue. The picture shows the community, not named relatives. Hust u-venoteha, part 1, Abraham Fuchs, 2007, p. 27, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/khust2007"
 }
 ]
 },
@@ -4753,7 +4790,9 @@ window.PEOPLE=[
 "A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)",
 "Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878",
 "Born 24 October 1869 in Koshelovo, near Khust (Yiddish Kasheli), son of David Farkas, a tailor, and Rachel Markovics. He and Esther had a civil marriage in Khust on 10 July 1940 (JewishGen index of the civil registers). His Page of Testimony gives Khust as his birthplace and about 1874 as his birth year",
-"His Hebrew name on his son Moses’s gravestone: Eliezer son of David"
+"His Hebrew name on his son Moses’s gravestone: Eliezer son of David",
+"Picture from a memorial book: Khust: the central synagogue. https://www.zikaron.tourolib.org/khust2007 (page 27)",
+"Picture from a memorial book: Khust: some of the yeshiva students, 1931-32 (no one named). https://www.zikaron.tourolib.org/khust2007 (page 29)"
 ],
 "stories": [],
 "recs": [
@@ -4777,6 +4816,16 @@ window.PEOPLE=[
 {
 "img": "g/grave-moses-front",
 "title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+},
+{
+"img": "g/town-khust-synagogue",
+"title": "Khust: the central synagogue. The picture shows the community, not named relatives. Hust u-venoteha, part 1, Abraham Fuchs, 2007, p. 27, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/khust2007"
+},
+{
+"img": "g/town-khust-students",
+"title": "Khust: some of the yeshiva students, 1931-32 (no one named). The picture shows the community, not named relatives. Hust u-venoteha, part 1, Abraham Fuchs, 2007, p. 29, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/khust2007"
 }
 ]
 },
@@ -4820,7 +4869,9 @@ window.PEOPLE=[
 "Open question: was Jakub Rosenberg, a baker born in 1863 (in Koshelovo by the 1921 census) who died in Khust on 8 March 1932, her brother? His parents were Josef and Gizela",
 "Open question: was Ginda, born 1866 to Osip and Gitela, her sister?",
 "Source for Jakub and Ginda: JewishGen indexes, searched at https://www.jewishgen.org/databases/all/",
-"Search page for Jakub Rosenberg’s death (Subcarpathia Deaths, Delo 402, 9-50): https://www.jewishgen.org/databases/Hungary/"
+"Search page for Jakub Rosenberg’s death (Subcarpathia Deaths, Delo 402, 9-50): https://www.jewishgen.org/databases/Hungary/",
+"Picture from a memorial book: Khust: the central synagogue. https://www.zikaron.tourolib.org/khust2007 (page 27)",
+"Picture from a memorial book: Khust: some of the yeshiva students, 1931-32 (no one named). https://www.zikaron.tourolib.org/khust2007 (page 29)"
 ],
 "stories": [],
 "recs": [
@@ -4844,6 +4895,16 @@ window.PEOPLE=[
 {
 "img": "g/grave-moses-front",
 "title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+},
+{
+"img": "g/town-khust-synagogue",
+"title": "Khust: the central synagogue. The picture shows the community, not named relatives. Hust u-venoteha, part 1, Abraham Fuchs, 2007, p. 27, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/khust2007"
+},
+{
+"img": "g/town-khust-students",
+"title": "Khust: some of the yeshiva students, 1931-32 (no one named). The picture shows the community, not named relatives. Hust u-venoteha, part 1, Abraham Fuchs, 2007, p. 29, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/khust2007"
 }
 ]
 },
@@ -4990,7 +5051,8 @@ window.PEOPLE=[
 "In the small online photo of the gravestone the last letter of the year is unclear; if it is ח rather than ה, the date would be 17 Nov 1937, closer to the 1938 on Lea’s page. That is a possibility, not a reading, and no surname can be made out. A clear photo of the stone would settle it",
 "Open question: is the grave in Vlachovo of Yaakov Josovitz, son of Yosef Chaim, who died on 20 November 1934, Ethel’s father? The match is on name and town only, and there is no photo (JewishGen burial registry)",
 "Source: JewishGen burial registry https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451",
-"Likely grave record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451"
+"Likely grave record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451",
+"Picture from a memorial book: Vilkhivka (Vlachovo): a Jewish wedding. https://www.zikaron.tourolib.org/maramures1983 (page 308)"
 ],
 "stories": [],
 "recs": [
@@ -5015,7 +5077,13 @@ window.PEOPLE=[
 "spouse": [
 "lea-josovits"
 ],
-"photos": []
+"photos": [
+{
+"img": "g/town-vlachovo-wedding",
+"title": "Vilkhivka (Vlachovo): a Jewish wedding. The picture shows the community, not named relatives. Sefer Marmarosh, S. Y. Gross, 1983, p. 308, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/maramures1983"
+}
+]
 },
 {
 "id": "sura-yasovich",
@@ -5284,7 +5352,9 @@ window.PEOPLE=[
 "Open question: likely siblings are Abraham (born 11 July 1860, mother Hani Fux) and Mari (born 30 July 1875); Helena (born 3 May 1872, mother written “Cati”) is less certain",
 "Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
 "His birth, 8 April 1867, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XFC (image 89)",
-"Search page for the likely siblings (register pages not looked up): https://www.jewishgen.org/databases/AustriaCzech/"
+"Search page for the likely siblings (register pages not looked up): https://www.jewishgen.org/databases/AustriaCzech/",
+"Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
+"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)"
 ],
 "stories": [
 {
@@ -5310,7 +5380,18 @@ window.PEOPLE=[
 "spouse": [
 "chana-schossberger"
 ],
-"photos": []
+"photos": [
+{
+"img": "g/town-dk-street",
+"title": "Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. The picture shows the community, not named relatives. Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, Hugo Gold, 1970, p. 68, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+},
+{
+"img": "g/town-dk-houselist",
+"title": "A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. Gold, Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, 1970, p. 59, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+}
+]
 },
 {
 "id": "oswald-bruckner",
@@ -7935,7 +8016,9 @@ window.PEOPLE=[
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas",
 "As Ester Sass she gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929",
 "Her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens",
-"Her birth register page online (AGAD, fond 300): http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
+"Her birth register page online (AGAD, fond 300): http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html",
+"Picture from a memorial book: Borszczów: the Dolina (valley) quarter. https://www.zikaron.tourolib.org/borshchiv1960 (page 20)",
+"Picture from a memorial book: Borszczów: a house on the main street. https://www.zikaron.tourolib.org/borshchiv1960 (page 21)"
 ],
 "stories": [],
 "recs": [
@@ -7973,6 +8056,16 @@ window.PEOPLE=[
 "img": "g/doc-esther-birth-1902",
 "title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
 "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
+},
+{
+"img": "g/town-borszczow-dolina",
+"title": "Borszczów: the Dolina (valley) quarter. The picture shows the community, not named relatives. Sefer Borshtshiv, Nachman Blumental, 1960, p. 20, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/borshchiv1960"
+},
+{
+"img": "g/town-borszczow-street",
+"title": "Borszczów: a house on the main street. The picture shows the community, not named relatives. Sefer Borshtshiv, Nachman Blumental, 1960, p. 21, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/borshchiv1960"
 }
 ],
 "spouse": [
@@ -8080,7 +8173,9 @@ window.PEOPLE=[
 "A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his",
 "His children were born in Wierzchniakowce (1890 to 1894) and then in Borszczów (1897 to 1904): Mordko Nussen (very likely Milton), Boruch Leib, Taube (Toby), Kalman, Simon, Mojzesz (Morris), Ester and Sprincie (Sophie) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Petition for naturalization no. 56275, Chicago, 30 April 1928: born May 1865 in Grzymałów; sailed from Cherbourg on 26 November 1920 and reached New York on 7 December on the Finland; living at 1231 South Homan Avenue; declaration of intention 31 July 1924. It lists eight children born in Poland (the dates differ from the birth registers) (https://www.ancestrylibrary.com/imageviewer/collections/61196/images/101574756_00847)",
-"A death notice appeared in the Chicago Tribune on 19 July 1939 (seen in an index only): https://www.ancestrylibrary.com/search/collections/61843/records/511934270"
+"A death notice appeared in the Chicago Tribune on 19 July 1939 (seen in an index only): https://www.ancestrylibrary.com/search/collections/61843/records/511934270",
+"Picture from a memorial book: Borszczów: the Dolina (valley) quarter. https://www.zikaron.tourolib.org/borshchiv1960 (page 20)",
+"Picture from a memorial book: Borszczów: a house on the main street. https://www.zikaron.tourolib.org/borshchiv1960 (page 21)"
 ],
 "bio": [
 "David was the father of Esther Omens, Barbara Farkas’s mother. His name is known from Esther’s headstone. He was presumably from Russia, where Esther was born, but his surname is not yet known."
@@ -8100,6 +8195,16 @@ window.PEOPLE=[
 "img": "g/doc-esther-birth-1902",
 "title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
 "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
+},
+{
+"img": "g/town-borszczow-dolina",
+"title": "Borszczów: the Dolina (valley) quarter. The picture shows the community, not named relatives. Sefer Borshtshiv, Nachman Blumental, 1960, p. 20, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/borshchiv1960"
+},
+{
+"img": "g/town-borszczow-street",
+"title": "Borszczów: a house on the main street. The picture shows the community, not named relatives. Sefer Borshtshiv, Nachman Blumental, 1960, p. 21, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/borshchiv1960"
 }
 ],
 "spouse": [
@@ -12995,11 +13100,24 @@ window.PEOPLE=[
 "facts": [
 "Mother of Sara (Chaya Sarah) Hacker, Leopold Bruckner’s wife",
 "Daughter of Pinchas Müller",
-"Died 21 Cheshvan 5699 (15 Nov 1938) in Vienna"
+"Died 21 Cheshvan 5699 (15 Nov 1938) in Vienna",
+"Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
+"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)"
 ],
 "stories": [],
 "recs": [],
-"photos": [],
+"photos": [
+{
+"img": "g/town-dk-street",
+"title": "Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. The picture shows the community, not named relatives. Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, Hugo Gold, 1970, p. 68, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+},
+{
+"img": "g/town-dk-houselist",
+"title": "A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. Gold, Gedenkbuch der untergegangenen Judengemeinden des Burgenlandes, 1970, p. 59, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/burgenlandes1970"
+}
+],
 "spouse": [
 "shlomo-hacker"
 ]
@@ -13617,7 +13735,8 @@ window.PEOPLE=[
 "Open question: was her father Tzvi Elimelech? Moses’s gravestone says so; a 1956 Page of Testimony says Yosef Chaim, which may be a mix-up with her husband’s father",
 "Open question: was Yehuda son of Tzvi Elimelech, buried in Vlachovo, her brother?",
 "Source: the Vlachovo burial of Yehuda son of Tzvi Elimelech https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533",
-"Possible brother’s burial record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533"
+"Possible brother’s burial record: https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533",
+"Picture from a memorial book: Vilkhivka (Vlachovo): a Jewish wedding. https://www.zikaron.tourolib.org/maramures1983 (page 308)"
 ],
 "stories": [],
 "recs": [
@@ -13633,6 +13752,11 @@ window.PEOPLE=[
 {
 "img": "g/grave-moses-front",
 "title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+},
+{
+"img": "g/town-vlachovo-wedding",
+"title": "Vilkhivka (Vlachovo): a Jewish wedding. The picture shows the community, not named relatives. Sefer Marmarosh, S. Y. Gross, 1983, p. 308, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/maramures1983"
 }
 ],
 "spouse": [
@@ -17011,7 +17135,8 @@ window.PEOPLE=[
 "Her maiden name is from the death records of three of her children",
 "Died 1947, very likely",
 "Born January 1866 in Russia, by her husband’s 1928 petition for naturalization",
-"Sources: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html ; David’s 1928 petition https://www.ancestrylibrary.com/imageviewer/collections/61196/images/101574756_00847"
+"Sources: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html ; David’s 1928 petition https://www.ancestrylibrary.com/imageviewer/collections/61196/images/101574756_00847",
+"Picture from a memorial book: Borszczów: the Dolina (valley) quarter. https://www.zikaron.tourolib.org/borshchiv1960 (page 20)"
 ],
 "stories": [],
 "recs": [],
@@ -17028,6 +17153,11 @@ window.PEOPLE=[
 "img": "g/doc-esther-birth-1902",
 "title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
 "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
+},
+{
+"img": "g/town-borszczow-dolina",
+"title": "Borszczów: the Dolina (valley) quarter. The picture shows the community, not named relatives. Sefer Borshtshiv, Nachman Blumental, 1960, p. 20, via Project Zikaron, Touro University Libraries",
+"url": "https://www.zikaron.tourolib.org/borshchiv1960"
 }
 ]
 },
