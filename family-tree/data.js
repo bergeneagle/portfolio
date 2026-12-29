@@ -5354,7 +5354,8 @@ window.PEOPLE=[
 "His birth, 8 April 1867, register page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XFC (image 89)",
 "Search page for the likely siblings (register pages not looked up): https://www.jewishgen.org/databases/AustriaCzech/",
 "Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
-"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)"
+"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)",
+"Source for the 1938 house at Neugasse 11: Gold 1970, p. 59 https://www.zikaron.tourolib.org/burgenlandes1970"
 ],
 "stories": [
 {
@@ -13102,7 +13103,8 @@ window.PEOPLE=[
 "Daughter of Pinchas Müller",
 "Died 21 Cheshvan 5699 (15 Nov 1938) in Vienna",
 "Picture from a memorial book: Deutschkreutz: the Jewish street before 1938 and the entrance to the former synagogue. https://www.zikaron.tourolib.org/burgenlandes1970 (page 68)",
-"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)"
+"Picture from a memorial book: A 1938 list of Jewish property in Deutschkreutz: Moses Bruckner is no. 22 (Neugasse 11), and Rosa Hacker, née Müller, no. 31. https://www.zikaron.tourolib.org/burgenlandes1970 (page 59)",
+"In 1938 she owned a house at Mittelgasse 25 in Deutschkreutz (no. 31 on a list of Jewish property, as Rosa Hacker née Müller, in Gold 1970, p. 59) https://www.zikaron.tourolib.org/burgenlandes1970"
 ],
 "stories": [],
 "recs": [],
@@ -17189,7 +17191,9 @@ window.PEOPLE=[
 "Born Taube Sass on 13 August 1894 in Wierzchniakowce, a village by Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page), not 1902 as later records say",
 "Sister of Esther Omens, née Sass",
 "25 on the ship list of 1920 (her own papers say 15 July 1902)",
-"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html",
+"Very likely she is the “T. Sass-Weber” thanked in the Borszczów memorial book for a letter and money: the writer had left the town about 40 years earlier and saw a notice about the book in the New York Forverts (Sefer Borshtshiv, 1960, p. 335) https://www.zikaron.tourolib.org/borshchiv1960",
+"Open question: was it Toby? The book gives only the initial T"
 ],
 "stories": [],
 "recs": [],
