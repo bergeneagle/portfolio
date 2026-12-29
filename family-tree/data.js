@@ -5337,7 +5337,7 @@ window.PEOPLE=[
 },
 {
 "id": "martha-bruckner",
-"name": "Mattil (Matel) Bruckner, née Erdman (probably the Martha the family remembers)",
+"name": "Martha (Mattil) Bruckner, née Erdman",
 "names": [
 "Mattil (Matel) Bruckner, née Erdman",
 "Martha Bruckner",
@@ -5353,10 +5353,11 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
+"Wife of Adalbert (Bentzion) Bruckner, Leopold’s brother: confirmed by the family (Ezra, December 2026). No marriage record has been found yet",
 "A sister-in-law of Leopold Bruckner, not his sister (confirmed by the family)",
-"Probably Mattil, née Erdman, of Vienna, the wife of Leopold’s brother Adalbert (Bentzion), as the Deutschkreutz community book (p. 338) names her; the marriage is probable",
+"Mattil, née Erdman, of Vienna, the wife of Leopold’s brother Adalbert (Bentzion), as the Deutschkreutz community book (p. 338) names her",
 "Her son was a cousin of Gertrude (Breindel)",
-"Wife of Adalbert: Matel, 25, landed with him in New York on 14 September 1939 on the Statendam. The community book names her Mattil Erdman and makes Adalbert Howard’s father. So the Martha the family remembers is probably this sister-in-law"
+"Wife of Adalbert: Matel, 25, landed with him in New York on 14 September 1939 on the Statendam. The community book names her Mattil Erdman and makes Adalbert Howard’s father. So the Martha the family remembers is this sister-in-law"
 ],
 "stories": [],
 "recs": [],
@@ -17860,9 +17861,9 @@ window.PEOPLE=[
 },
 {
 "img": "g/estelle-tv",
-"url": "https://www.imdb.com/name/nm0648384/mediaindex/",
+"url": "https://www.imdb.com/title/tt0519143/mediaviewer/rm958824449/",
 "i": 1,
-"title": "Estelle Omens, seated at the desk, in a television role. Picture via IMDb"
+"title": "Estelle Omens as Felice Douglas in the Barney Miller episode “The Spy”, 1979, most likely; the matching IMDb picture names Ron Carey and Hal Linden. Barney Miller, via IMDb"
 }
 ],
 "placeholder": false,
