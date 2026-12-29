@@ -4699,7 +4699,8 @@ window.PEOPLE=[
 "Murdered at Auschwitz in 1944, with his wife Esther (Yad Vashem)",
 "Remembered at Yad Vashem in 1980 by his granddaughter of Chicago, daughter of his daughter Berta",
 "A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)",
-"Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878"
+"Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878",
+"Probably from the village of Koshelovo near Khust (Yiddish Kasheli): his son David was born in “Koselova” in 1897. His Page of Testimony gives Khust as his birthplace, and no record of Lazar in Koshelovo has been found"
 ],
 "stories": [],
 "recs": [
@@ -4789,7 +4790,12 @@ window.PEOPLE=[
 "nick": [],
 "sex": "M",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "1903",
+"place": "Khust"
+}
+},
 "marr": null,
 "note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1033435 (Chana Farkas, wife of Joseph, filed by Berta’s surviving daughter, “niece (mother’s brother’s wife)”), https://collections.yadvashem.org/en/names/1012436 (their daughter Gitla, “first cousin”), https://collections.yadvashem.org/en/names/1035778 and https://collections.yadvashem.org/en/names/1718156 (Chana and her son Chaim, filed by her relatives Shmuel Fuks and Lili Fuks Shpringer).\n1950 census: https://www.ancestrylibrary.com/search/collections/62308/records/220724356\nFlight list: https://www.ancestrylibrary.com/search/collections/7488/records/3023533585",
 "geni": [],
@@ -4805,7 +4811,8 @@ window.PEOPLE=[
 "The Khust memorial book lists him among the victims as Josef-Mendel Farkas, with his wife Hanna and children Chaim, Rachel and Gitel (Khust memorial book, list of victims: https://www.jewishgen.org/yizkor/khust/khu0891.html). The book gives his father as Bezalel, probably a slip for his father-in-law. No death date is recorded, because Ethel places a Mendel in Prague in 1945: he may be a separate brother, or Yoshka himself",
 "He survived. He is the family’s Uncle Joe: in May 1948 a Josef Farkas flew from Prague to New York with his niece [daughter] beside him, listed as his daughter",
 "1950 census: Joseph Farkas, 47, widowed, toy salesman, living with his brother Irving Wolf at 8307 Ingleside, Chicago",
-"He married again, to a woman named Suri who had also been in the camps, and they lived in Queens. No children of the second marriage (family recording, 2024)"
+"He married again, to a woman named Suri who had also been in the camps, and they lived in Queens. No children of the second marriage (family recording, 2024)",
+"Born in 1903: he is number 50 on the 1945 list of Jews back in Khust, which names his mother as Eszter Rosenberg"
 ],
 "stories": [],
 "recs": [
@@ -16154,7 +16161,8 @@ window.PEOPLE=[
 "Reached New York on 23 June 1946. In 1950 he lived at 8307 Ingleside, Chicago, with his brother Joseph",
 "Married in Chicago in 1948",
 "Bought and sold scrap metal in Rolla, Missouri, and became a citizen there on 8 March 1955",
-"Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war"
+"Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war",
+"Sailed from Le Havre on 8 June 1946 on the Desirade as Isidore Farkas and landed in New York on 22 or 23 June (passenger list). He is number 519 on a survivors’ list from Linz, 1945"
 ],
 "stories": [],
 "recs": [],
