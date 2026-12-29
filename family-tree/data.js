@@ -15472,18 +15472,7 @@ window.PEOPLE=[
 "Buried at Menorah Gardens, Broadview, Illinois"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Petition for citizenship, 1932",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/61196/records/1858234"
-},
-{
-"title": "1950 census",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62308/records/221660901"
-}
-],
+"recs": [],
 "spouse": [
 "eva-wolf"
 ],
@@ -15527,7 +15516,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "ABT 1901",
-"place": "Khust (“Hustu”), Czechoslovakia"
+"place": "Khust, Czechoslovakia"
 }
 },
 "marr": null,
@@ -15544,18 +15533,7 @@ window.PEOPLE=[
 "This fits the family recording of 2024: a brother in South America, whose daughter Uncle David raised"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Arrival in Florida, 1 May 1939",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/8842/records/3635673"
-},
-{
-"title": "Interview index",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62195/records/365190"
-}
-],
+"recs": [],
 "sibling": true
 },
 {
@@ -15603,7 +15581,7 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "JAN 1986",
-"place": "last residence Tel Aviv (US consulate address)"
+"place": "Tel Aviv"
 }
 },
 "marr": null,
@@ -15620,13 +15598,7 @@ window.PEOPLE=[
 "A woolen dealer in 1941; a welder in Chicago by his 1947 petition (no. 327789); later lived in Haifa (family recording, 2024)"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Petition for citizenship, 1947",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/61196/records/2129289"
-}
-],
+"recs": [],
 "spouse": [
 "rivka-farkas"
 ],
@@ -15679,7 +15651,7 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "8 APR 2021",
-"place": "Texas (probably him)"
+"place": "Texas"
 }
 },
 "marr": null,
@@ -15717,7 +15689,7 @@ window.PEOPLE=[
 },
 "DEAT": {
 "date": "20 JUN 2008",
-"place": "last residence Jerusalem"
+"place": "Jerusalem"
 }
 },
 "marr": null,
@@ -15735,18 +15707,7 @@ window.PEOPLE=[
 "Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Naturalization",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/61196/records/2854730"
-},
-{
-"title": "Interview index",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62195/records/365190"
-}
-],
+"recs": [],
 "spouse": [
 "sara-wolf"
 ],
@@ -15921,13 +15882,7 @@ window.PEOPLE=[
 "Came to Chicago in June 1948"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Interview index",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62195/records/393945"
-}
-],
+"recs": [],
 "sibling": true
 },
 {
@@ -15961,13 +15916,7 @@ window.PEOPLE=[
 "Ethel’s oldest sister, in Ethel’s interview index"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Ethel’s interview index",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62195/records/362262"
-}
-],
+"recs": [],
 "sibling": true
 },
 {
@@ -15997,13 +15946,7 @@ window.PEOPLE=[
 "Ethel’s youngest sister, in Ethel’s interview index"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Ethel’s interview index",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/62195/records/362262"
-}
-],
+"recs": [],
 "sibling": true
 },
 {
@@ -16021,7 +15964,7 @@ window.PEOPLE=[
 "ev": {
 "BIRT": {
 "date": "ABT 1879",
-"place": "England (London, on one birth certificate)"
+"place": "England"
 },
 "DEAT": {
 "date": "28 JAN 1928",
@@ -16040,13 +15983,7 @@ window.PEOPLE=[
 "Married Abraham Ominsky on 30 April 1898 in Chicago"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Death record",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/2542/records/2831757"
-}
-],
+"recs": [],
 "spouse": [
 "abraham-omens"
 ]
@@ -16070,13 +16007,7 @@ window.PEOPLE=[
 "Father of Esther Abrams, by her Chicago death record"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Death record",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/2542/records/2831757"
-}
-]
+"recs": []
 },
 {
 "id": "mordechai-ominsky",
@@ -16097,13 +16028,7 @@ window.PEOPLE=[
 "Father of Abraham Ominsky, by Abraham’s Chicago death record (written “Mardchai”)"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Death record",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/2542/records/1694165"
-}
-],
+"recs": [],
 "spouse": [
 "jennie-floss"
 ]
@@ -16127,13 +16052,7 @@ window.PEOPLE=[
 "Mother of Abraham Ominsky, by his Chicago death record"
 ],
 "stories": [],
-"recs": [
-{
-"title": "Death record",
-"src": "Ancestry Library",
-"url": "https://www.ancestrylibrary.com/search/collections/2542/records/1694165"
-}
-],
+"recs": [],
 "spouse": [
 "mordechai-ominsky"
 ]
