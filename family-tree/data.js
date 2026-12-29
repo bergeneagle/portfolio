@@ -664,8 +664,8 @@ window.PEOPLE=[
 },
 {
 "img": "g/ship-europa",
-"url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09251,_Hamburg,_Probefahrt_der_%22Europa%22.jpg",
-"title": "The Europa leaving Hamburg on her first trial trip in February 1930. Nine years later she carried Leopold Bruckner to New York (landed 27 July 1939). Photograph by Georg Pahl, Bundesarchiv, Bild 102-09251, CC BY-SA 3.0 DE (creativecommons.org/licenses/by-sa/3.0/de/deed.en)"
+"title": "The Europa leaving Hamburg on her first trial trip in February 1930. Nine years later she carried Leopold Bruckner to New York (landed 27 July 1939). Photograph by Georg Pahl, Bundesarchiv, Bild 102-09251, CC BY-SA 3.0 DE (creativecommons.org/licenses/by-sa/3.0/de/deed.en)",
+"url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09251,_Hamburg,_Probefahrt_der_%22Europa%22.jpg"
 }
 ],
 "bio": [
@@ -3744,8 +3744,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-batory",
-"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
-"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg"
 }
 ],
 "spouse": [
@@ -3781,6 +3781,7 @@ window.PEOPLE=[
 "lea-josovits"
 ],
 "facts": [
+"Her Hebrew name was Esther Gitel daughter of Yaakov: the first letters of the verses on her gravestone spell it. The stone gives her birth as 22 Adar II 5668 (25 March 1908) and names no birthplace",
 "Born Esther Yasovich (spelling as heard on the transcript) on 25 March 1908 in the village she calls “Alahava”, which the archive catalogs as Vlachovo",
 "One of six children; her family had a small farm with cows and a little shop",
 "Married Moses Farkas in about March or April 1931; their son David was born on 14 January 1932",
@@ -3856,8 +3857,12 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-batory",
-"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
-"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg"
+},
+{
+"img": "g/grave-ethel",
+"title": "Gravestone of Ethel Farkas, Esther Gitel daughter of Yaakov, born 22 Adar II 5668 (25 March 1908). The first letters of the verses spell her name. Photograph from the family"
 }
 ]
 },
@@ -3877,8 +3882,12 @@ window.PEOPLE=[
 "place": "Czechoslovakia (“Bohemia” in the census)"
 },
 "DEAT": {
-"date": "ABT 1994",
-"place": "Miami Beach, Florida"
+"date": "26 JUL 1988",
+"place": "Miami, Florida"
+},
+"BURI": {
+"date": "28 JUL 1988",
+"place": ""
 }
 },
 "marr": {
@@ -3892,6 +3901,7 @@ window.PEOPLE=[
 "esther-rosenberg"
 ],
 "facts": [
+"His gravestone: Rav Moshe Farkas, son of Eliezer, a student of Rabbi Yosef Tzvi Dushinsky. Died in Miami on 12 Av 5748 (26 July 1988), buried 14 Av (28 July). Its front remembers his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and his mother-in-law Leah daughter of Tzvi Elimelech",
 "Father of Rabbi David Farkas, named on his son’s gravestone as Rav Moshe",
 "Son of Lazar Farkas and Esther, née Rosenberg; his parents lived in Khust (photo of 1925 shown in Ethel’s testimony)",
 "Married Ethel (Esther) about March or April 1931",
@@ -3918,8 +3928,16 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-batory",
-"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg",
-"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain"
+"title": "The Batory, which carried Moses, Ethel and David Farkas to New York (landed 15 January 1949), on a Polish postcard of 1937 to 1939. National Library of Poland, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:M.S_%22Batory%22._1937-1939_(81562876)_(cropped).jpg"
+},
+{
+"img": "g/grave-moses-top",
+"title": "Gravestone of Rav Moshe Farkas, son of Eliezer, student of Rabbi Yosef Tzvi Dushinsky. He died in Miami on 12 Av 5748 (26 July 1988) and was buried on 14 Av (28 July). Photograph from the family"
+},
+{
+"img": "g/grave-moses-front",
+"title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
 }
 ]
 },
@@ -4731,7 +4749,8 @@ window.PEOPLE=[
 "Remembered at Yad Vashem in 1980 by his granddaughter of Chicago, daughter of his daughter Berta",
 "A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)",
 "Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878",
-"Born 24 October 1869 in Koshelovo, near Khust (Yiddish Kasheli), son of David Farkas, a tailor, and Rachel Markovics. He and Esther had a civil marriage in Khust on 10 July 1940 (JewishGen index of the civil registers). His Page of Testimony gives Khust as his birthplace and about 1874 as his birth year"
+"Born 24 October 1869 in Koshelovo, near Khust (Yiddish Kasheli), son of David Farkas, a tailor, and Rachel Markovics. He and Esther had a civil marriage in Khust on 10 July 1940 (JewishGen index of the civil registers). His Page of Testimony gives Khust as his birthplace and about 1874 as his birth year",
+"His Hebrew name on his son Moses’s gravestone: Eliezer son of David"
 ],
 "stories": [],
 "recs": [
@@ -4751,7 +4770,12 @@ window.PEOPLE=[
 "bio": [
 "Lazar (Eliezer) Farkas was born in Khust in about 1874, the son of Rachel. He and his wife Esther, née Rosenberg, lived there in a small, poor house with a little shop, and in 1938 they took in their son Moses, Ethel and young David when they fled antisemitism. A 1925 photo of Lazar, his wife and one of their sons was shown in Ethel’s 1995 testimony. In 1944 Lazar and Esther were deported from Khust to Auschwitz and murdered. Their granddaughter, a daughter of their daughter Berta, filed Pages of Testimony for them in Chicago in 1980."
 ],
-"photos": []
+"photos": [
+{
+"img": "g/grave-moses-front",
+"title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+}
+]
 },
 {
 "id": "esther-rosenberg",
@@ -4788,7 +4812,8 @@ window.PEOPLE=[
 "Lived in Khust; cared for her grandchildren the two children when Ethel went to Budapest in 1943",
 "Born in Khust about 1878; her mother was Gitel Rosenberg",
 "Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)",
-"Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). Born about 1878 to 1880; by 1941 her officially claimed birth date was 11 July 1862"
+"Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). Born about 1878 to 1880; by 1941 her officially claimed birth date was 11 July 1862",
+"Her Hebrew name on her son Moses’s gravestone: Esther daughter of Yosef Tzvi"
 ],
 "stories": [],
 "recs": [
@@ -4808,7 +4833,12 @@ window.PEOPLE=[
 "bio": [
 "Esther Farkas, née Rosenberg, was born in Khust in about 1878, the daughter of Gitel Rosenberg. She married Lazar (Eliezer) Farkas and was the mother of Moses and Berta, among others. In Khust she gave her son’s family a room next to the family shop, and in 1943 she offered to look after her grandchildren the two children so that Ethel could go to Budapest with Moses. She was deported to Auschwitz in 1944 and murdered there."
 ],
-"photos": []
+"photos": [
+{
+"img": "g/grave-moses-front",
+"title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+}
+]
 },
 {
 "id": "yoshka-farkas",
@@ -5319,8 +5349,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-statendam",
-"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg",
-"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped"
+"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped",
+"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg"
 }
 ]
 },
@@ -5398,8 +5428,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-statendam",
-"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg",
-"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped"
+"title": "The Statendam, which carried Adalbert and Martha Bruckner to New York (landed 14 September 1939), at her quay in Rotterdam between 1936 and 1940. Photograph by Richard Boske, Stadsarchief Rotterdam, CC0. Cropped",
+"url": "https://commons.wikimedia.org/wiki/File:De_Statendam_van_de_Holland_Amerika_Lijn_bij_de_Wilhelminakade_1936_-_1940.jpg"
 }
 ]
 },
@@ -7910,8 +7940,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ],
 "spouse": [
@@ -7976,20 +8006,26 @@ window.PEOPLE=[
 {
 "alt": [],
 "nick": [],
-"occu": "",
+"occu": "Rabbi",
 "ev": {
 "BIRT": {
 "date": "ABT 1865",
-"place": ""
+"place": "Grzymałów, Galicia (now Hrymailiv, Ukraine)"
 },
 "DEAT": {
 "date": "18 JUL 1939",
-"place": "Chicago area"
+"place": "Chicago, Illinois"
+},
+"BURI": {
+"date": "",
+"place": "Kahilas [son] cemetery, Forest Park, Illinois"
 }
 },
 "marr": null,
 "geni": [],
-"parents": [],
+"parents": [
+"abraham-sacks"
+],
 "stories": [],
 "recs": [
 {
@@ -8007,6 +8043,7 @@ window.PEOPLE=[
 ],
 "sex": "M",
 "facts": [
+"Death certificate, Chicago, 18 July 1939: a rabbi, husband of Mirel, of 1336 South Lawndale Avenue; born in Grzymałów (now Hrymailiv, Ukraine), son of Abraham Sacks, mother not known. Buried at Kahilas [son], Forest Park. The certificate gives his age as about 69, but other records suggest about 74; its details came from hospital records",
 "Father of Esther Omens, named on her headstone (Esther bat David) and in her death record",
 "The merchant of Borszczów who landed in New York with his family on 7 December 1920",
 "A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his"
@@ -8018,8 +8055,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ],
 "spouse": [
@@ -13515,7 +13552,8 @@ window.PEOPLE=[
 "Ethel’s mother, now named by her own records: Lea Friman, on Ethel’s Social Security record; 1876 to 1944 by her interview index (Yad Vashem gives 1884)",
 "Very probably Ethel’s mother: Lea (Lenke) Josovits, born 1884, widow of Yaakov, of Vlachovo, murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/611652)",
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
-"Her Page of Testimony gives her birthplace as Rakovec (probably Velykyi Rakovets, near Irshava), her home as Vlachovo, her occupation as housewife, and her parents as Yosef Chaim and probably Sara (written over). The parents may be a mix-up with her father-in-law, so they are a note only. No maiden name is given"
+"Her Page of Testimony gives her birthplace as Rakovec (probably Velykyi Rakovets, near Irshava), her home as Vlachovo, her occupation as housewife, and her parents as Yosef Chaim and probably Sara (written over). The parents may be a mix-up with her father-in-law, so they are a note only. No maiden name is given",
+"Her father’s name differs between sources: Tzvi Elimelech on her son-in-law Moses Farkas’s gravestone, and Yosef Chaim on a 1956 Page of Testimony (which names her mother as Sara)"
 ],
 "stories": [],
 "recs": [
@@ -13527,7 +13565,12 @@ window.PEOPLE=[
 "yr": "1956"
 }
 ],
-"photos": [],
+"photos": [
+{
+"img": "g/grave-moses-front",
+"title": "The front of Moses Farkas’s gravestone, a memorial to his parents, Eliezer son of David and Esther daughter of Yosef Tzvi, and to his mother-in-law Leah daughter of Tzvi Elimelech. Photograph from the family"
+}
+],
 "spouse": [
 "yasovich-father"
 ]
@@ -16078,8 +16121,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-cuba",
-"url": "https://commons.wikimedia.org/wiki/File:80-G-271225_-_USAT_Cuba_May_1944.jpg",
-"title": "The Cuba, which carried Herman Farkas and his daughter from Havana (landed 1 May 1939). Photographed by the U.S. Navy in May 1944, when she was an army transport. National Archives, 80-G-271225, public domain. Cropped"
+"title": "The Cuba, which carried Herman Farkas and his daughter from Havana (landed 1 May 1939). Photographed by the U.S. Navy in May 1944, when she was an army transport. National Archives, 80-G-271225, public domain. Cropped",
+"url": "https://commons.wikimedia.org/wiki/File:80-G-271225_-_USAT_Cuba_May_1944.jpg"
 }
 ]
 },
@@ -16160,8 +16203,8 @@ window.PEOPLE=[
 },
 {
 "img": "g/ship-lourenco-marques",
-"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg",
-"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped"
+"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped",
+"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg"
 }
 ]
 },
@@ -16204,8 +16247,8 @@ window.PEOPLE=[
 },
 {
 "img": "g/ship-lourenco-marques",
-"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg",
-"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped"
+"title": "The Lourenço Marques, which carried Leo and Rivka Farkas to New York (landed 8 February 1941), in Lisbon in April 1919, still in First World War stripes. Wikimedia Commons, public domain. Cropped",
+"url": "https://commons.wikimedia.org/wiki/File:Louren%C3%A7o_Marques_vapor.jpg"
 }
 ]
 },
@@ -16907,8 +16950,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -16949,8 +16992,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -16997,8 +17040,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -17042,8 +17085,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -17087,8 +17130,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -17134,8 +17177,8 @@ window.PEOPLE=[
 "photos": [
 {
 "img": "g/ship-finland",
-"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg",
-"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain"
+"title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
+"url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
 }
 ]
 },
@@ -17545,7 +17588,7 @@ window.PEOPLE=[
 },
 {
 "id": "jozsef-rosenberg",
-"name": "Jozsef Rosenberg",
+"name": "Jozsef (Yosef Tzvi) Rosenberg",
 "names": [
 "Jozsef Rosenberg"
 ],
@@ -17559,7 +17602,8 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
-"Father of Esther Farkas, née Rosenberg (JewishGen index)"
+"Father of Esther Farkas, née Rosenberg (JewishGen index)",
+"Named Yosef Tzvi on his grandson Moses Farkas’s gravestone. Likely, but not proven, the Jozsef Hers Rosenberg who died in Koshelovo in 1893, aged 70"
 ],
 "stories": [],
 "recs": [],
@@ -18208,5 +18252,35 @@ window.PEOPLE=[
 "spouse": [
 "joseph-abrams"
 ]
+},
+{
+"id": "abraham-sacks",
+"name": "Abraham Sacks",
+"names": [
+"Abraham Sacks",
+"Abraham Sass"
+],
+"alt": [],
+"sex": "M",
+"ev": {
+"BIRT": {
+"date": "",
+"place": "Grzymałów, Galicia (now Hrymailiv, Ukraine)"
+}
+},
+"parents": [],
+"spouse": [],
+"facts": [
+"Father of the rabbi David Sacks (Sass) of Chicago, named on David’s 1939 death certificate, which says the family was all born in Grzymałów"
+],
+"note": "Source: death certificate of David Sacks, Cook County, Illinois, 1939 (Ancestry; picture from Ezra)",
+"stories": [],
+"recs": [],
+"photos": [],
+"nick": [],
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false
 }
 ];
