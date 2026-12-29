@@ -3734,7 +3734,10 @@ window.PEOPLE=[
 "Living in Chicago with his parents and siblings (U.S. census)"
 ]
 ],
-"photos": []
+"photos": [],
+"spouse": [
+"barbara-farkas"
+]
 },
 {
 "id": "ethel-farkas",
@@ -5153,7 +5156,10 @@ window.PEOPLE=[
 "bio": [
 "Barbara Farkas was the wife of Rabbi David Farkas and the mother of Deborah, Miriam and Shoshana. Ethel’s 1995 testimony shows her with David in a photo from her sister-in-law’s wedding in Chicago in 1968. She was born Barbara Omens. She was born on 22 February 1939, outlived David by 27 years, and died on 2 September 2022 at 83, while living in Fort Lee, New Jersey. She was buried at Waldheim Cemetery in Forest Park, Illinois, where David also lies."
 ],
-"photos": []
+"photos": [],
+"spouse": [
+"farkas-father"
+]
 },
 {
 "id": "bruckner-father",
@@ -7674,7 +7680,10 @@ window.PEOPLE=[
 "Nachum Leib Omens",
 "Louis Ominsky"
 ],
-"alt": [],
+"alt": [
+"Louis Ominsky",
+"Lou Omens"
+],
 "nick": [],
 "sex": "M",
 "occu": "Proprietor of a ladies’ wear shop",
@@ -7702,17 +7711,16 @@ window.PEOPLE=[
 ],
 "facts": [
 "Born Louis Ominsky on 12 March 1901 in Chicago, to Abraham Ominsky and Esther Abrams (Cook County birth index; his Social Security record has the same date). His 1942 draft card says 10 April",
+"The birth date here is the one in the Cook County birth index and his Social Security record. His draft card says 10 April 1901 and gives his age as 41, and the 1950 census age is written over",
 "Father of Barbara Jo Anne Farkas, née Omens; Barbara was his only child",
-"Born 10 April 1901 in Chicago (his WWII draft card, which he signed “Lew Omens”)",
 "Registered for the draft on 16 February 1942 (the “old man’s draft”), giving his home as 1240 S. Lawndale Ave and naming his wife Esther as his contact; he then worked for Sears, Roebuck & Co. at Homan and Arthington, its headquarters on Chicago’s West Side",
 "Blue eyes, brown hair, light complexion (draft card)",
-"The card gives his age as 41, though the birth date makes him 40; the 1950 census age is written over and reads 42 or 49. The draft card’s date of birth is used here",
 "In the 1950 census, “Lou Omens”, head of household in Chicago; he and Esther were both proprietors of a ladies’ wear shop",
 "His parents were both born in the United States (1950 census sample line); finished 8th grade",
 "In 1942 and 1950 the family lived at 1240 S. Lawndale Avenue, Chicago (draft card and census)",
 "Hebrew name Nachum Leib ben Avraham (headstone)",
 "Died 10 Tevet 5754, which is 24 December 1993 (headstone); buried beside his wife Esther",
-"His headstone gives his birth year as 1901, matching his draft card",
+"His headstone gives his birth year as 1901",
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas"
 ],
 "stories": [],
@@ -7748,7 +7756,10 @@ window.PEOPLE=[
 "bio": [
 "Lew (Louis) Omens was born in Chicago on 10 April 1901 to American-born parents. When he registered for the World War II draft in February 1942 he was working for Sears, Roebuck & Co. at its West Side headquarters, and he named his wife Esther as his contact. Their only child, Barbara, was born in 1939. By 1950 Lew and Esther ran their own ladies’ wear shop, and the family lived in Chicago’s Lawndale neighborhood. He died on 24 December 1993 (10 Tevet 5754), six months after Esther, and is buried beside her; his Hebrew name was Nachum Leib son of Avraham."
 ],
-"photos": []
+"photos": [],
+"spouse": [
+"esther-omens"
+]
 },
 {
 "id": "esther-omens",
@@ -7760,7 +7771,10 @@ window.PEOPLE=[
 "Ester Sass",
 "Esther Sacks"
 ],
-"alt": [],
+"alt": [
+"Ester Sass",
+"Esther Sacks"
+],
 "nick": [],
 "sex": "F",
 "occu": "Proprietor of a ladies’ wear shop",
@@ -7792,11 +7806,11 @@ window.PEOPLE=[
 "Named by her husband Lew as his contact on his 1942 draft card",
 "Listed as Esther, wife, 40, born in Russia and a naturalized citizen, in the 1950 census of Chicago",
 "Ran a ladies’ wear shop with her husband; worked 50 weeks in 1949",
-"Her maiden name is not yet known",
 "Hebrew name Esther bat David (headstone)",
 "Died 27 Sivan 5753, which is 16 June 1993 (headstone)",
 "Her headstone gives her birth year as 1903 (the last digit is partly hidden by grass); the 1950 census age of 40 would put it about 1910. The headstone year is used here",
-"Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas"
+"Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas",
+"The Ester Sass who is very likely her gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929"
 ],
 "stories": [],
 "recs": [
@@ -7824,10 +7838,15 @@ window.PEOPLE=[
 "bio": [
 "Esther Omens was born in Russia in about 1910 and came to the United States, where she became a citizen. She married Lou Omens and they had one child, Barbara, born in Chicago in 1939. In 1950 the family lived in Lawndale, and Esther and Lou were both proprietors of their ladies’ wear shop. She died on 16 June 1993 (27 Sivan 5753); her headstone, shared with Lew, gives her Hebrew name as Esther daughter of David."
 ],
-"photos": []
+"photos": [],
+"spouse": [
+"louis-omens"
+]
 },
 {
-"alt": [],
+"alt": [
+"Abraham Omens"
+],
 "nick": [],
 "occu": "Peddler",
 "ev": {
@@ -16772,8 +16791,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1895",
-"place": ""
+"date": "15 JUL 1902",
+"place": "Borszczów, Galicia"
 }
 },
 "marr": null,
@@ -16798,7 +16817,9 @@ window.PEOPLE=[
 "Kalman Sacks",
 "Kalman Sass"
 ],
-"alt": [],
+"alt": [
+"Kalman Sass"
+],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -16820,7 +16841,8 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens"
+"Brother of Ester Sass, who is very likely Esther Omens",
+"Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
 "recs": [],
@@ -16833,7 +16855,9 @@ window.PEOPLE=[
 "Simon Sacks",
 "Simon Sass"
 ],
-"alt": [],
+"alt": [
+"Simon Sass"
+],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -16855,7 +16879,8 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens"
+"Brother of Ester Sass, who is very likely Esther Omens",
+"Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
 "recs": [],
@@ -16868,7 +16893,9 @@ window.PEOPLE=[
 "Morris Sacks",
 "Mojsesz Sass"
 ],
-"alt": [],
+"alt": [
+"Morris Sass"
+],
 "nick": [],
 "sex": "M",
 "occu": "",
@@ -16890,7 +16917,8 @@ window.PEOPLE=[
 "mirel-taub"
 ],
 "facts": [
-"Brother of Ester Sass, who is very likely Esther Omens"
+"Brother of Ester Sass, who is very likely Esther Omens",
+"Born Sass in Borszczów; the family wrote the name Sacks in America"
 ],
 "stories": [],
 "recs": [],
@@ -16910,8 +16938,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1904",
-"place": ""
+"date": "5 JUN 1907",
+"place": "Borszczów, Galicia"
 }
 },
 "marr": null,
