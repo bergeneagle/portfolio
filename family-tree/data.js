@@ -3799,7 +3799,8 @@ window.PEOPLE=[
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "In her testimony she says a brother lent her the money for the nursing home, so at least one brother was still alive after 1949; she doesn’t name him",
 "Records still to check: her Social Security application, which should name both parents including her mother’s maiden name; her gravestone or marriage record; JewishGen’s civil records for the Bereg region; the Arolsen Archives",
-"She settled in Israel in old age"
+"She settled in Israel in old age",
+"Open question: where is she buried? No record has been found in the JewishGen burial registry"
 ],
 "stories": [],
 "recs": [
@@ -4814,7 +4815,9 @@ window.PEOPLE=[
 "Born in Khust about 1878; her mother was Gitel Rosenberg",
 "Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)",
 "Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). Born about 1878 to 1880; by 1941 her officially claimed birth date was 11 July 1862",
-"Her Hebrew name on her son Moses’s gravestone: Esther daughter of Yosef Tzvi"
+"Her Hebrew name on her son Moses’s gravestone: Esther daughter of Yosef Tzvi",
+"Open question: was Jakub Rosenberg, a baker born in 1863 (in Koshelovo by the 1921 census) who died in Khust on 8 March 1932, her brother? His parents were Josef and Gizela",
+"Open question: was Ginda, born 1866 to Osip and Gitela, her sister?"
 ],
 "stories": [],
 "recs": [
@@ -4981,7 +4984,8 @@ window.PEOPLE=[
 "Jakob Josovic kept a general store in Vlachovo in the 1930 business directory; by 1937 a Samuel Josovic had it, which fits Ethel’s account of her ill father and the brother who took over",
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "Possibly a son of Chaim Yosef and Chaya Sheva Josovitz of Beregrosztoka, and a brother of Shmuel (Asher Anshel) Josovitz (unproven; see Yosef Chaim’s profile)",
-"In the small online photo of the gravestone the last letter of the year is unclear; if it is ח rather than ה, the date would be 17 Nov 1937, closer to the 1938 on Lea’s page. That is a possibility, not a reading, and no surname can be made out. A clear photo of the stone would settle it"
+"In the small online photo of the gravestone the last letter of the year is unclear; if it is ח rather than ה, the date would be 17 Nov 1937, closer to the 1938 on Lea’s page. That is a possibility, not a reading, and no surname can be made out. A clear photo of the stone would settle it",
+"Open question: is the grave in Vlachovo of Yaakov Josovitz, son of Yosef Chaim, who died on 20 November 1934, Ethel’s father? The match is on name and town only, and there is no photo (JewishGen burial registry)"
 ],
 "stories": [],
 "recs": [
@@ -5248,10 +5252,18 @@ window.PEOPLE=[
 "place": "Poland"
 }
 },
-"marr": null,
+"marr": [
+{
+"date": "15 MAY 1892",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+],
 "note": "Sources (Yad Vashem, Central Database of Shoah Victims’ Names):\n• Page of Testimony by his granddaughter Rifka (Rivka) Hacker, née Bruck/Bruk: born in Deutschkreutz; trade “mevashel shekhar” (distiller/brewer); lived in Vienna; murdered in Poland, 1943. https://collections.yadvashem.org/en/names/4330242\n• List of murdered Jews from Austria and Łódź ghetto list: born 8 April 1867 in Deutschkreutz; lived in Vienna; in the Łódź ghetto at Alexanderhofstrasse 37, flat 20. https://collections.yadvashem.org/en/names/15002163\n\nNeither record names Leopold; the family confirmed in December 2026 that this Moses is Leopold’s father and that Rivka Hacker is the family’s Rivka.\n\nRelated Deutschkreutz Bruckners (relationship not yet known): Mozhes Bruckner, born 1877, son of Leopold and Johanna, https://collections.yadvashem.org/en/names/1336610 ; his wife Johanna née Shusberg, https://collections.yadvashem.org/en/names/423068 ; their son David’s wife Lea née Katz, https://collections.yadvashem.org/en/names/13730365\nCase: https://claude.ai/artifact/LgX5HMzVPLBmyy5hkGPhvk ; scans in Bruckner/Leopold Bruckner, Sara Hacker, Adalbert Bruckner and Hacker family",
 "geni": [],
-"parents": [],
+"parents": [
+"lipot-bruckner-sr",
+"hani-fuchs"
+],
 "facts": [
 "Father of Leopold Bruckner, confirmed by the family (December 2026); the Yad Vashem records themselves do not name Leopold",
 "Born in Deutschkreutz on 8 April 1867 (Yad Vashem: list of murdered Jews from Austria; Lodz ghetto list)",
@@ -5262,7 +5274,9 @@ window.PEOPLE=[
 "The Deutschkreutz community book (p. 338) gives his children as Berta Krauss, Leopold, Sarah Hacker, David, Matilda and Anna Bock, Mina Weis, Frida and Adalbert; it lists no Martha",
 "The three family ship lists (Leopold, July 1939; Adalbert, September 1939; Sara, November 1940) name Moses (Moritz) Bruckner of Negerlegasse, Vienna, as the relative left behind. This Moses, born 1867, was deported from that street, so he is Leopold’s father",
 "His son David’s Page of Testimony gives his birth year as 1877, his wife as née “Shusberg” and nine children; the community book gives Chana née Schossberger and nine children. They are the same man",
-"His father was probably Leopold and his mother Johanna (David’s page); Rivka’s page gives his father as Moses"
+"Born on 8 April 1867 in Deutschkreutz to Lipot (Lewy) Bruckner and Hani (JewishGen birth index, the same date as the family’s)",
+"Married Hani Schosberger on 15 May 1892: a day labourer, written as 28 (a birth in 1867 would make him 25), son of Lipot Bruckner and Hani Fuchs (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch, checked on the original page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
+"Open question: likely siblings are Abraham (born 11 July 1860, mother Hani Fux) and Mari (born 30 July 1875); Helena (born 3 May 1872, mother written “Cati”) is less certain"
 ],
 "stories": [
 {
@@ -8017,7 +8031,7 @@ window.PEOPLE=[
 "occu": "Rabbi",
 "ev": {
 "BIRT": {
-"date": "ABT 1865",
+"date": "MAY 1865",
 "place": "Grzymałów, Galicia (now Hrymailiv, Ukraine)"
 },
 "DEAT": {
@@ -8055,7 +8069,9 @@ window.PEOPLE=[
 "Father of Esther Omens, named on her headstone (Esther bat David) and in her death record",
 "The merchant of Borszczów who landed in New York with his family on 7 December 1920",
 "A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his",
-"His children were born in Wierzchniakowce (1890 to 1894) and then in Borszczów (1897 to 1904): Mordko Nussen (very likely Milton), Boruch Leib, Taube (Toby), Kalman, Simon, Mojzesz (Morris), Ester and Sprincie (Sophie) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)"
+"His children were born in Wierzchniakowce (1890 to 1894) and then in Borszczów (1897 to 1904): Mordko Nussen (very likely Milton), Boruch Leib, Taube (Toby), Kalman, Simon, Mojzesz (Morris), Ester and Sprincie (Sophie) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
+"Petition for naturalization no. 56275, Chicago, 30 April 1928: born May 1865 in Grzymałów; sailed from Cherbourg on 26 November 1920 and reached New York on 7 December on the Finland; living at 1231 South Homan Avenue; declaration of intention 31 July 1924. It lists eight children born in Poland (the dates differ from the birth registers) (https://www.ancestrylibrary.com/imageviewer/collections/61196/images/101574756_00847)",
+"A death notice appeared in the Chicago Tribune on 19 July 1939 (seen in an index only): https://www.ancestrylibrary.com/search/collections/61843/records/511934270"
 ],
 "bio": [
 "David was the father of Esther Omens, Barbara Farkas’s mother. His name is known from Esther’s headstone. He was presumably from Russia, where Esther was born, but his surname is not yet known."
@@ -12993,15 +13009,29 @@ window.PEOPLE=[
 "DEAT": {
 "date": "1939",
 "place": "Vienna"
+},
+"BIRT": {
+"date": "",
+"place": "Szil-Sárkány, Hungary"
 }
 },
-"marr": null,
+"marr": [
+{
+"date": "15 MAY 1892",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+],
 "note": "Source: Deutschkreutz community book (Tseylem, 2000), p. 338, Touro Zikaron library: https://www.zikaron.tourolib.org/tseylem2000/340",
 "geni": [],
-"parents": [],
+"parents": [
+"david-schosberger",
+"sali-schosberger"
+],
 "facts": [
 "Wife of Moses Bruckner and mother of Leopold",
-"Died in Vienna in 5699 (1938–39)"
+"Died in Vienna in 5699 (1938–39)",
+"Born in Szil-Sárkány; married Moses Bruckner on 15 May 1892, daughter of David Schosberger and a mother born Fleischmann (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Her children’s birth entries say she came from Teth",
+"Open question: likely sisters are Kati (born 10 January 1869, Beled) and Lina (born in Teth; married Jozsef Lustig in Budapest, 30 July 1893). Her own birth entry has not been found"
 ],
 "stories": [],
 "recs": [],
@@ -13534,7 +13564,8 @@ window.PEOPLE=[
 "facts": [
 "Possible, not probable: he is Yaakov’s father only according to a gravestone that may be another Yaakov Josovitz’s. Lea’s Page of Testimony also names a Yosef Chaim, as her own father, which may be a mix-up with her father-in-law",
 "Father of Yaakov Josovitz, from Yaakov’s burial record in Vlachovo (https://kehilalinks.jewishgen.org/Vilkhivka/Vilkhivka-Religious.htm)",
-"Possible identification, unproven: a Chaim Yosef and Chaya Sheva Josovitz of Beregrosztoka, near Irshava, had a son Shmuel (Asher Anshel), born about 1880–81 and murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/13747331). They may be Yaakov’s parents and Shmuel his brother; the evidence is only the father’s name and that Sura named a daughter Chaya Sheva"
+"Possible identification, unproven: a Chaim Yosef and Chaya Sheva Josovitz of Beregrosztoka, near Irshava, had a son Shmuel (Asher Anshel), born about 1880–81 and murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/13747331). They may be Yaakov’s parents and Shmuel his brother; the evidence is only the father’s name and that Sura named a daughter Chaya Sheva",
+"Open question: was he Yaakov’s father? That rests on a gravestone that may not be Ethel’s father’s"
 ],
 "stories": [],
 "recs": [],
@@ -13571,7 +13602,9 @@ window.PEOPLE=[
 "Very probably Ethel’s mother: Lea (Lenke) Josovits, born 1884, widow of Yaakov, of Vlachovo, murdered at Auschwitz (Yad Vashem https://collections.yadvashem.org/en/names/611652)",
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "Her Page of Testimony gives her birthplace as Rakovec (probably Velykyi Rakovets, near Irshava), her home as Vlachovo, her occupation as housewife, and her parents as Yosef Chaim and probably Sara (written over). The parents may be a mix-up with her father-in-law, so they are a note only. No maiden name is given",
-"Her father’s name differs between sources: Tzvi Elimelech on her son-in-law Moses Farkas’s gravestone, and Yosef Chaim on a 1956 Page of Testimony (which names her mother as Sara)"
+"Her father’s name differs between sources: Tzvi Elimelech on her son-in-law Moses Farkas’s gravestone, and Yosef Chaim on a 1956 Page of Testimony (which names her mother as Sara)",
+"Open question: was her father Tzvi Elimelech? Moses’s gravestone says so; a 1956 Page of Testimony says Yosef Chaim, which may be a mix-up with her husband’s father",
+"Open question: was Yehuda son of Tzvi Elimelech, buried in Vlachovo, her brother?"
 ],
 "stories": [],
 "recs": [
@@ -16943,8 +16976,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1866",
-"place": ""
+"date": "JAN 1866",
+"place": "Russia"
 },
 "DEAT": {
 "date": "1947",
@@ -16962,7 +16995,8 @@ window.PEOPLE=[
 "Daughter of Abraham Taub, a shopkeeper, and Scheindel, of Satanów, then in Russia (now Sataniv, Ukraine) (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Mother of Esther Omens, by Esther’s death record",
 "Her maiden name is from the death records of three of her children",
-"Died 1947, very likely"
+"Died 1947, very likely",
+"Born January 1866 in Russia, by her husband’s 1928 petition for naturalization"
 ],
 "stories": [],
 "recs": [],
@@ -18361,7 +18395,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Born on 10 July 1891 in Wierzchniakowce, a village by Borszczów, son of David Sass and Mirel Taub (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
-"Possibly the brother the family knew as Leo, but that is not proven"
+"Possibly the brother the family knew as Leo, but that is not proven",
+"Open question: is he the “Leo”, born 4 July 1892, on his father’s 1928 petition?"
 ]
 },
 {
@@ -18442,5 +18477,262 @@ window.PEOPLE=[
 "photos": [],
 "placeholder": true,
 "living": true
+},
+{
+"id": "lipot-bruckner-sr",
+"name": "Lipot (Leopold) Bruckner",
+"names": [
+"Lipot (Leopold) Bruckner"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Glazier",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {
+"BIRT": {
+"date": "ABT 1831",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+},
+"DEAT": {
+"date": "5 JAN 1888",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+},
+"BURI": {
+"date": "7 JAN 1888",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+},
+"parents": [],
+"spouse": [
+"hani-fuchs"
+],
+"facts": [
+"A glazier, born in Deutschkreutz; died there on 5 January 1888, aged 57, married, and was buried on 7 January (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XPS)",
+"Named with Hani Fuchs as the parents of Moses on Moses’s 1892 marriage entry",
+"Open question: who were Lipot’s parents? None has been found. A guess only: Moses Bruckner and Katti, who had children in Deutschkreutz about 1828 to 1836, might be them",
+"Open question: is the grave of a “Levi Bruckner” in Deutschkreutz (row 29, grave 77, no date) his? It cannot be tied to him"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Sources: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch; JewishGen"
+},
+{
+"id": "hani-fuchs",
+"name": "Hani Bruckner, née Fuchs",
+"names": [
+"Hani Bruckner, née Fuchs"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {},
+"parents": [],
+"spouse": [
+"lipot-bruckner-sr"
+],
+"facts": [
+"Named with Lipot Bruckner as the parents of Moses on Moses’s 1892 marriage entry (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
+"Open question: who were her parents? None has been found"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch"
+},
+{
+"id": "david-schosberger",
+"name": "David Schosberger",
+"names": [
+"David Schosberger"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {},
+"parents": [],
+"spouse": [
+"sali-schosberger"
+],
+"facts": [
+"Father of Hani, who married Moses Bruckner, and of Pepi, who married Lipot Goldner, both on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
+"Open question: was his middle name Leib? A gravestone in Beled names Sarah, wife of David Leib Schosberger",
+"Open question: his parents and his grave have not been found. A Salamon Schosberger’s family in the 1848 census of Teth does not list a David"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch; JewishGen"
+},
+{
+"id": "sali-schosberger",
+"name": "Sarah (Sali) Schosberger, née Fleischmann",
+"names": [
+"Sarah (Sali) Schosberger, née Fleischmann"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {},
+"parents": [],
+"spouse": [
+"david-schosberger"
+],
+"facts": [
+"Wife of David Schosberger; their daughters’ 1892 marriage entries give her surname as Fleischman, without a first name",
+"Open question: her first name, Sali (a form of Sarah), comes from birth entries of daughters who are likely Hani’s sisters",
+"Open question: is the gravestone of Sarah Schossberger, wife of David Leib, who died on 23 May 1876 and was buried in Beled, hers? https://www.jewishgen.org/search/jowbr-record.php?rec=J_HUNGARY_0041067",
+"Open question: her parents have not been found"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch; JewishGen"
+},
+{
+"id": "pepi-goldner",
+"name": "Pepi Goldner, née Schosberger",
+"names": [
+"Pepi Goldner, née Schosberger"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"geni": "",
+"marr": [
+{
+"date": "15 MAY 1892",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+],
+"placeholder": false,
+"ev": {},
+"parents": [
+"david-schosberger",
+"sali-schosberger"
+],
+"spouse": [
+"lipot-goldner"
+],
+"facts": [
+"Sister of Hani: they married on the same day, 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Born in Szil-Sárkány, daughter of David Schosberger and a mother born Fleischmann",
+"Open question: is she the Pepi born in Beled on 29 June 1868? The marriage entry gives Szil-Sárkány",
+"Open question: was Irma Zeidman, née Goldner, her daughter? Irma’s Page of Testimony says she was born in Deutschkreutz and calls Rivka Hacker her cousin, but no birth record for Irma was found"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch; JewishGen"
+},
+{
+"id": "lipot-goldner",
+"name": "Lipot Goldner",
+"names": [
+"Lipot Goldner"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Peddler",
+"geni": "",
+"marr": [
+{
+"date": "15 MAY 1892",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+],
+"placeholder": false,
+"ev": {},
+"parents": [],
+"spouse": [
+"pepi-goldner"
+],
+"facts": [
+"A peddler of Deutschkreutz, son of Lázár Goldner and Marie Kopstein; married Pepi Schosberger on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch"
+},
+{
+"id": "sara-goldner",
+"name": "Sara Goldner",
+"names": [
+"Sara Goldner"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {
+"BIRT": {
+"date": "15 SEP 1893",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+},
+"parents": [
+"lipot-goldner",
+"pepi-goldner"
+],
+"spouse": [],
+"facts": [
+"Born in Deutschkreutz on 15 September 1893 (Burgenland birth index)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: JewishGen"
+},
+{
+"id": "lazar-goldner",
+"name": "Lazar Goldner",
+"names": [
+"Lazar Goldner"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"geni": "",
+"marr": [],
+"placeholder": false,
+"ev": {
+"BIRT": {
+"date": "5 JUL 1895",
+"place": "Deutschkreutz, Austria (then Németkeresztúr, Hungary)"
+}
+},
+"parents": [
+"lipot-goldner",
+"pepi-goldner"
+],
+"spouse": [],
+"facts": [
+"Born in Deutschkreutz on 5 July 1895 (Burgenland birth index)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"note": "Source: JewishGen"
 }
 ];
