@@ -148,5 +148,10 @@ figure.wide img{max-height:min(66dvh,540px)}
 #weinberger .qp{background:#1d3f66}#lichtenstein .qp{background:#2f6a45}#schlesinger .qp{background:#7d3557}#bruckner .qp{background:#12686f}#farkas .qp{background:#54489a}#omens .qp{background:#625f16}
 @media(min-width:1000px){.qp{margin-left:-90px;margin-right:-90px}.pq{margin-right:-60px}}
 @media(max-width:599px){.qp,.qp.even{grid-template-columns:1fr;margin:40px -20px 42px;border-radius:0}.qp>img{height:auto;min-height:0;max-height:112vw!important}.qp blockquote{padding:26px 20px 26px}.pq{margin:42px 0 46px}}
+.est img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.ship{clear:both;margin:0 0 22px}.ship>p{margin-top:0}.ship figure{margin:14px 0 0}.ship img{width:100%;height:auto}
+@media(min-width:700px){.ship{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:0 26px;align-items:start}.ship figure{margin:6px 0 0}}
+@media(min-width:1000px){.ship{margin-right:-110px;grid-template-columns:minmax(0,1fr) 330px}}
 
 .recs img.strip{object-fit:contain;object-position:50% 50%}

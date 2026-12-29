@@ -4817,7 +4817,8 @@ window.PEOPLE=[
 "Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). Born about 1878 to 1880; by 1941 her officially claimed birth date was 11 July 1862",
 "Her Hebrew name on her son Moses’s gravestone: Esther daughter of Yosef Tzvi",
 "Open question: was Jakub Rosenberg, a baker born in 1863 (in Koshelovo by the 1921 census) who died in Khust on 8 March 1932, her brother? His parents were Josef and Gizela",
-"Open question: was Ginda, born 1866 to Osip and Gitela, her sister?"
+"Open question: was Ginda, born 1866 to Osip and Gitela, her sister?",
+"Source for Jakub and Ginda: JewishGen indexes, searched at https://www.jewishgen.org/databases/all/"
 ],
 "stories": [],
 "recs": [
@@ -4985,7 +4986,8 @@ window.PEOPLE=[
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "Possibly a son of Chaim Yosef and Chaya Sheva Josovitz of Beregrosztoka, and a brother of Shmuel (Asher Anshel) Josovitz (unproven; see Yosef Chaim’s profile)",
 "In the small online photo of the gravestone the last letter of the year is unclear; if it is ח rather than ה, the date would be 17 Nov 1937, closer to the 1938 on Lea’s page. That is a possibility, not a reading, and no surname can be made out. A clear photo of the stone would settle it",
-"Open question: is the grave in Vlachovo of Yaakov Josovitz, son of Yosef Chaim, who died on 20 November 1934, Ethel’s father? The match is on name and town only, and there is no photo (JewishGen burial registry)"
+"Open question: is the grave in Vlachovo of Yaakov Josovitz, son of Yosef Chaim, who died on 20 November 1934, Ethel’s father? The match is on name and town only, and there is no photo (JewishGen burial registry)",
+"Source: JewishGen burial registry https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013451"
 ],
 "stories": [],
 "recs": [
@@ -5276,7 +5278,8 @@ window.PEOPLE=[
 "His son David’s Page of Testimony gives his birth year as 1877, his wife as née “Shusberg” and nine children; the community book gives Chana née Schossberger and nine children. They are the same man",
 "Born on 8 April 1867 in Deutschkreutz to Lipot (Lewy) Bruckner and Hani (JewishGen birth index, the same date as the family’s)",
 "Married Hani Schosberger on 15 May 1892: a day labourer, written as 28 (a birth in 1867 would make him 25), son of Lipot Bruckner and Hani Fuchs (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch, checked on the original page: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
-"Open question: likely siblings are Abraham (born 11 July 1860, mother Hani Fux) and Mari (born 30 July 1875); Helena (born 3 May 1872, mother written “Cati”) is less certain"
+"Open question: likely siblings are Abraham (born 11 July 1860, mother Hani Fux) and Mari (born 30 July 1875); Helena (born 3 May 1872, mother written “Cati”) is less certain",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [
 {
@@ -13031,7 +13034,8 @@ window.PEOPLE=[
 "Wife of Moses Bruckner and mother of Leopold",
 "Died in Vienna in 5699 (1938–39)",
 "Born in Szil-Sárkány; married Moses Bruckner on 15 May 1892, daughter of David Schosberger and a mother born Fleischmann (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Her children’s birth entries say she came from Teth",
-"Open question: likely sisters are Kati (born 10 January 1869, Beled) and Lina (born in Teth; married Jozsef Lustig in Budapest, 30 July 1893). Her own birth entry has not been found"
+"Open question: likely sisters are Kati (born 10 January 1869, Beled) and Lina (born in Teth; married Jozsef Lustig in Budapest, 30 July 1893). Her own birth entry has not been found",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -13604,7 +13608,8 @@ window.PEOPLE=[
 "Her Page of Testimony gives her birthplace as Rakovec (probably Velykyi Rakovets, near Irshava), her home as Vlachovo, her occupation as housewife, and her parents as Yosef Chaim and probably Sara (written over). The parents may be a mix-up with her father-in-law, so they are a note only. No maiden name is given",
 "Her father’s name differs between sources: Tzvi Elimelech on her son-in-law Moses Farkas’s gravestone, and Yosef Chaim on a 1956 Page of Testimony (which names her mother as Sara)",
 "Open question: was her father Tzvi Elimelech? Moses’s gravestone says so; a 1956 Page of Testimony says Yosef Chaim, which may be a mix-up with her husband’s father",
-"Open question: was Yehuda son of Tzvi Elimelech, buried in Vlachovo, her brother?"
+"Open question: was Yehuda son of Tzvi Elimelech, buried in Vlachovo, her brother?",
+"Source: the Vlachovo burial of Yehuda son of Tzvi Elimelech https://www.jewishgen.org/search/jowbr-record.php?rec=J_TRANSCAR_0013533"
 ],
 "stories": [],
 "recs": [
@@ -16811,7 +16816,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Confirmed as Lew’s brother by matching records: the birth index (David A. Ominsky, Chicago, 9 March 1903, mother Esther Abrams; it gives the father as “Hyman”, probably a mistake), his 1942 draft card (Morris, Illinois, same birth date, contact his sister Ida Omens) and the 1940 and 1950 censuses of Morris (David, storekeeper, with Anna, Estelle, and the twins, Ira and his sister). He kept a grocery store in Morris, Illinois. Birth index: https://www.ancestrylibrary.com/search/collections/2545/records/653200 ; 1940 census: https://www.ancestrylibrary.com/search/collections/2442/records/139013060",
-"Lew’s brother. His wife was Anna"
+"Lew’s brother. His wife was Anna",
+"Sources: 1942 draft card https://www.ancestrylibrary.com/search/collections/2238/records/40430221 ; 1950 census https://www.ancestrylibrary.com/search/collections/62308/records/225167789 ; Find a Grave (written by volunteers) https://www.ancestrylibrary.com/search/collections/60525/records/82565624"
 ],
 "stories": [],
 "recs": [],
@@ -16996,7 +17002,8 @@ window.PEOPLE=[
 "Mother of Esther Omens, by Esther’s death record",
 "Her maiden name is from the death records of three of her children",
 "Died 1947, very likely",
-"Born January 1866 in Russia, by her husband’s 1928 petition for naturalization"
+"Born January 1866 in Russia, by her husband’s 1928 petition for naturalization",
+"Sources: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html ; David’s 1928 petition https://www.ancestrylibrary.com/imageviewer/collections/61196/images/101574756_00847"
 ],
 "stories": [],
 "recs": [],
@@ -17043,7 +17050,8 @@ window.PEOPLE=[
 "facts": [
 "Born Taube Sass on 13 August 1894 in Wierzchniakowce, a village by Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page), not 1902 as later records say",
 "Sister of Esther Omens, née Sass",
-"25 on the ship list of 1920 (her own papers say 15 July 1902)"
+"25 on the ship list of 1920 (her own papers say 15 July 1902)",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -17097,7 +17105,8 @@ window.PEOPLE=[
 "facts": [
 "Born 20 February 1897 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
-"Born Sass in Borszczów; the family wrote the name Sacks in America"
+"Born Sass in Borszczów; the family wrote the name Sacks in America",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/1747/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -17151,7 +17160,8 @@ window.PEOPLE=[
 "facts": [
 "Born 2 December 1898 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
-"Born Sass in Borszczów; the family wrote the name Sacks in America"
+"Born Sass in Borszczów; the family wrote the name Sacks in America",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -17202,7 +17212,8 @@ window.PEOPLE=[
 "facts": [
 "Born Mojzesz Sass on 7 October 1900 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Brother of Esther Omens, née Sass",
-"Born Sass in Borszczów; the family wrote the name Sacks in America"
+"Born Sass in Borszczów; the family wrote the name Sacks in America",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -17252,7 +17263,8 @@ window.PEOPLE=[
 "facts": [
 "Born Sprincie Sass on 10 June 1904 in Borszczów (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page), not 1907 as later records say",
 "Sister of Esther Omens, née Sass",
-"16 on the ship list of 1920 (her own papers say 5 June 1907)"
+"16 on the ship list of 1920 (her own papers say 5 June 1907)",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2541/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -17870,7 +17882,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Very likely the Mordko Nussen Sass born on 21 January 1890 in Wierzchniakowce, a village by Borszczów, to David Sass and Mirel Taub (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
-"Brother of Esther Omens, née Sass (Omens relatives research)"
+"Brother of Esther Omens, née Sass (Omens relatives research)",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
 ],
 "stories": [],
 "recs": [],
@@ -18108,7 +18121,8 @@ window.PEOPLE=[
 "She was in Marathon Man (1976) with Dustin Hoffman and Laurence Olivier, in Stir Crazy (1980) with Gene Wilder and Richard Pryor, and in Mr. Mom (1983) with Michael Keaton and Teri Garr",
 "On television: Barney Miller (1979), Newhart (1982 to 1983) and the pilot of St. Elsewhere (1982). On stage: Summer and Smoke (1952, her New York debut), The Grass Harp, and Gandhi on Broadway (1970)",
 "Died in North Hollywood on 5 December 1983 (encyclopedia.com says 4 December)",
-"Links: her IMDb profile https://www.imdb.com/name/nm0648384/ and photos https://www.imdb.com/name/nm0648384/mediaindex/ ; a Dog Day Afternoon clip on Turner Classic Movies’ YouTube channel https://www.youtube.com/watch?v=d7o-TKmrlKs&t=100s (the bank staff, about 1:40 to 1:51); Tucker’s Witch, “Formula for Revenge”, free on Tubi https://tubitv.com/tv-shows/478905/s01-e10-formula-for-revenge"
+"Links: her IMDb profile https://www.imdb.com/name/nm0648384/ and photos https://www.imdb.com/name/nm0648384/mediaindex/ ; a Dog Day Afternoon clip on Turner Classic Movies’ YouTube channel https://www.youtube.com/watch?v=d7o-TKmrlKs&t=100s (the bank staff, about 1:40 to 1:51); Tucker’s Witch, “Formula for Revenge”, free on Tubi https://tubitv.com/tv-shows/478905/s01-e10-formula-for-revenge",
+"Sources: Social Security index https://www.ancestrylibrary.com/search/collections/60901/records/29122006 ; https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/omens-estelle-1928-1983"
 ],
 "stories": [],
 "recs": [],
@@ -18187,7 +18201,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "A twin, and brother of Estelle; son of David A. Omens, Lew’s brother (confirmed by the 1940 census of Morris, Illinois, and his obituary). Died 22 March 2018",
-"Son of David A. and Anna Omens"
+"Son of David A. and Anna Omens",
+"Source: his obituary https://www.mitzvahfunerals.com/memorials/ira-omens/3458991/obituary.php"
 ],
 "stories": [],
 "recs": [],
@@ -18433,7 +18448,8 @@ window.PEOPLE=[
 "facts": [
 "Born on 10 July 1891 in Wierzchniakowce, a village by Borszczów, son of David Sass and Mirel Taub (Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page)",
 "Possibly the brother the family knew as Leo, but that is not proven",
-"Open question: is he the “Leo”, born 4 July 1892, on his father’s 1928 petition?"
+"Open question: is he the “Leo”, born 4 July 1892, on his father’s 1928 petition?",
+"Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
 ]
 },
 {
@@ -18550,7 +18566,8 @@ window.PEOPLE=[
 "A glazier, born in Deutschkreutz; died there on 5 January 1888, aged 57, married, and was buried on 7 January (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XPS)",
 "Named with Hani Fuchs as the parents of Moses on Moses’s 1892 marriage entry",
 "Open question: who were Lipot’s parents? None has been found. A guess only: Moses Bruckner and Katti, who had children in Deutschkreutz about 1828 to 1836, might be them",
-"Open question: is the grave of a “Levi Bruckner” in Deutschkreutz (row 29, grave 77, no date) his? It cannot be tied to him"
+"Open question: is the grave of a “Levi Bruckner” in Deutschkreutz (row 29, grave 77, no date) his? It cannot be tied to him",
+"Sources: death entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XPS ; Moses’s marriage entry https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18577,7 +18594,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Named with Lipot Bruckner as the parents of Moses on Moses’s 1892 marriage entry (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
-"Open question: who were her parents? None has been found"
+"Open question: who were her parents? None has been found",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18605,7 +18623,8 @@ window.PEOPLE=[
 "facts": [
 "Father of Hani, who married Moses Bruckner, and of Pepi, who married Lipot Goldner, both on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
 "Open question: was his middle name Leib? A gravestone in Beled names Sarah, wife of David Leib Schosberger",
-"Open question: his parents and his grave have not been found. A Salamon Schosberger’s family in the 1848 census of Teth does not list a David"
+"Open question: his parents and his grave have not been found. A Salamon Schosberger’s family in the 1848 census of Teth does not list a David",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18634,7 +18653,9 @@ window.PEOPLE=[
 "Wife of David Schosberger; their daughters’ 1892 marriage entries give her surname as Fleischman, without a first name",
 "Open question: her first name, Sali (a form of Sarah), comes from birth entries of daughters who are likely Hani’s sisters",
 "Open question: is the gravestone of Sarah Schossberger, wife of David Leib, who died on 23 May 1876 and was buried in Beled, hers? https://www.jewishgen.org/search/jowbr-record.php?rec=J_HUNGARY_0041067",
-"Open question: her parents have not been found"
+"Open question: her parents have not been found",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9",
+"Source: photograph of the Beled gravestone https://data.jewishgen.org/imagedata/jowbr/HUNG-10722/Y5.jpg"
 ],
 "stories": [],
 "recs": [],
@@ -18670,7 +18691,8 @@ window.PEOPLE=[
 "facts": [
 "Sister of Hani: they married on the same day, 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9). Born in Szil-Sárkány, daughter of David Schosberger and a mother born Fleischmann",
 "Open question: is she the Pepi born in Beled on 29 June 1868? The marriage entry gives Szil-Sárkány",
-"Open question: was Irma Zeidman, née Goldner, her daughter? Irma’s Page of Testimony says she was born in Deutschkreutz and calls Rivka Hacker her cousin, but no birth record for Irma was found"
+"Open question: was Irma Zeidman, née Goldner, her daughter? Irma’s Page of Testimony says she was born in Deutschkreutz and calls Rivka Hacker her cousin, but no birth record for Irma was found",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18701,7 +18723,8 @@ window.PEOPLE=[
 "pepi-goldner"
 ],
 "facts": [
-"A peddler of Deutschkreutz, son of Lázár Goldner and Marie Kopstein; married Pepi Schosberger on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)"
+"A peddler of Deutschkreutz, son of Lázár Goldner and Marie Kopstein; married Pepi Schosberger on 15 May 1892 (Deutschkreutz (Németkeresztúr) Jewish register, original page on FamilySearch: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9)",
+"Source: the 1892 marriage page https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18733,7 +18756,8 @@ window.PEOPLE=[
 ],
 "spouse": [],
 "facts": [
-"Born in Deutschkreutz on 15 September 1893 (Burgenland birth index)"
+"Born in Deutschkreutz on 15 September 1893 (Burgenland birth index)",
+"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
@@ -18765,7 +18789,8 @@ window.PEOPLE=[
 ],
 "spouse": [],
 "facts": [
-"Born in Deutschkreutz on 5 July 1895 (Burgenland birth index)"
+"Born in Deutschkreutz on 5 July 1895 (Burgenland birth index)",
+"Source: JewishGen birth index, searched at https://www.jewishgen.org/databases/all/ ; parents’ marriage https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8W-9XB9"
 ],
 "stories": [],
 "recs": [],
