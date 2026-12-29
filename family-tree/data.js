@@ -16716,7 +16716,8 @@ window.PEOPLE=[
 "esther-abrams"
 ],
 "facts": [
-"Lew’s brother. His wife was Anna"
+"Very likely Lew’s brother David, son of Abraham and Esther Omens, but no record found yet says so: the records of his own family name him only as David A. Omens, husband of Anna Sears. A family story that he kept a store in Morris, Illinois, is unchecked",
+"Very likely Lew’s brother (not proven). His wife was Anna"
 ],
 "stories": [],
 "recs": [],
@@ -17949,6 +17950,7 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
+"Her link to the family is very likely, not confirmed: her parents are named as David A. Omens and Anna Sears, but no record found yet says this David was Lew’s brother",
 "Portrait: Estelle Omens in Tucker’s Witch, 1983, as Mrs. Flanigan (Tucker’s Witch, via IMDb). A Dog Day Afternoon cast picture with her is on IMDb: https://www.imdb.com/name/nm0648384/mediaviewer/rm1055353344/ (the caption does not say which woman is Estelle)",
 "Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983",
 "A character actress on the New York stage from the early 1950s, and later in film and television; IMDb lists 28 screen titles from 1966 to 1984",
@@ -18032,6 +18034,7 @@ window.PEOPLE=[
 "anna-sears"
 ],
 "facts": [
+"His link to the family is very likely, not confirmed: his obituary names Estelle as his sister and David and Ann Omens as his parents, but does not mention Lew",
 "Son of David A. and Anna Omens (very likely, not proven)"
 ],
 "stories": [],
