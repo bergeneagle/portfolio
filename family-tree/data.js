@@ -3798,7 +3798,8 @@ window.PEOPLE=[
 "Her parents were very probably Yaakov Josovitz (died 1934) and Lea (Lenke) Josovits (murdered 1944), of Vlachovo; probable, since no record yet names Ethel as their daughter",
 "Family naming supports the probable match: later generations carry the names Leah, Yaakov (Yankl) and Sura Malka, matching Lea, Yaakov and Sura Josovits. A relative passed this on, noting that the family never spoke about it, so it can’t be confirmed this way; Ethel’s gravestone or marriage record would settle it",
 "In her testimony she says a brother lent her the money for the nursing home, so at least one brother was still alive after 1949; she doesn’t name him",
-"Records still to check: her Social Security application, which should name both parents including her mother’s maiden name; her gravestone or marriage record; JewishGen’s civil records for the Bereg region; the Arolsen Archives"
+"Records still to check: her Social Security application, which should name both parents including her mother’s maiden name; her gravestone or marriage record; JewishGen’s civil records for the Bereg region; the Arolsen Archives",
+"She settled in Israel in old age"
 ],
 "stories": [],
 "recs": [
@@ -8017,7 +8018,7 @@ window.PEOPLE=[
 "place": "Chicago, Illinois"
 },
 "BURI": {
-"date": "",
+"date": "19 JUL 1939",
 "place": "Kahilas [son] cemetery, Forest Park, Illinois"
 }
 },
@@ -8036,14 +8037,14 @@ window.PEOPLE=[
 }
 ],
 "id": "david-esther-father",
-"name": "David Sass",
+"name": "Rabbi David Sass (Sacks)",
 "names": [
 "David Sass",
 "David Sacks"
 ],
 "sex": "M",
 "facts": [
-"Death certificate, Chicago, 18 July 1939: a rabbi, husband of Mirel, of 1336 South Lawndale Avenue; born in Grzymałów (now Hrymailiv, Ukraine), son of Abraham Sacks, mother not known. Buried at Kahilas [son], Forest Park. The certificate gives his age as about 69, but other records suggest about 74; its details came from hospital records",
+"Death certificate, Chicago, 18 July 1939: a rabbi for 45 years and still working in 1939, husband of Mirel, of 1336 South Lawndale Avenue; born in Grzymałów (now Hrymailiv, Ukraine), son of Abraham Sacks, mother not known. Buried the next day at Kahilas [son], Forest Park. The certificate gives his age as about 69, but other records suggest about 74; its details came from hospital records",
 "Father of Esther Omens, named on her headstone (Esther bat David) and in her death record",
 "The merchant of Borszczów who landed in New York with his family on 7 December 1920",
 "A David Sass with these dates is buried at Waldheim Cemetery, Forest Park, beside a wife named Mirel; the death date is very likely his"
@@ -8057,6 +8058,10 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sacks-1939",
+"title": "Death certificate of David Sacks, 1939, cropped to the personal details. It names his father, Abraham, and calls him a rabbi for 45 years; the details came from hospital records. State of Illinois"
 }
 ],
 "spouse": [
@@ -18276,7 +18281,12 @@ window.PEOPLE=[
 "note": "Source: death certificate of David Sacks, Cook County, Illinois, 1939 (Ancestry; picture from Ezra)",
 "stories": [],
 "recs": [],
-"photos": [],
+"photos": [
+{
+"img": "g/doc-sacks-1939",
+"title": "Death certificate of David Sacks, 1939, cropped to the personal details. It names his father, Abraham, and calls him a rabbi for 45 years; the details came from hospital records. State of Illinois"
+}
+],
 "nick": [],
 "occu": "",
 "geni": "",
