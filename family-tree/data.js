@@ -3453,7 +3453,8 @@ window.PEOPLE=[
 "In England by 4 Mar 1940 (his father’s declaration of intention); living in Philadelphia in 1944",
 "1950 census: living with his parents at 4813 N. Marshall St., age 20, never married; usher at a movie house, 28 hours a week; not yet naturalized",
 "Profile picture: cropped from the Philadelphia newspaper photo of 27 Nov 1940; the caption names “Alexander, 15” and “David, 11”, and he is the younger of the two boys",
-"Died 6 Dec 2024. His death notice calls him the devoted husband of the late Anna Bruckner, née Epstein, and names four children, grandchildren and great-grandchildren, who are not listed here because they are living (text shared by the family). His birth date, 6 Sep 1929, fits his age of 11 in the November 1940 newspaper"
+"Died 6 Dec 2024. His death notice calls him the devoted husband of the late Anna Bruckner, née Epstein, and names four children, grandchildren and great-grandchildren, who are not listed here because they are living (text shared by the family). His birth date, 6 Sep 1929, fits his age of 11 in the November 1940 newspaper",
+"Served in the U.S. Navy in the Korean War (the family; no record found yet)"
 ],
 "stories": [],
 "recs": [
