@@ -17056,6 +17056,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sass-toby",
+"title": "The birth register entry of Taube (Toby) Sass, born 13 August 1894, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
 }
 ]
 },
@@ -17105,6 +17110,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sass-kalman",
+"title": "The birth register entry of Kalman Sass, born 20 February 1897, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/1747/index.html"
 }
 ]
 },
@@ -17151,6 +17161,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sass-simon",
+"title": "The birth register entry of Szymon (Simon) Sass, born 2 December 1898, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 }
 ]
 },
@@ -17197,6 +17212,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sass-morris",
+"title": "The birth register entry of Mojzesz (Morris) Sass, born 7 October 1900, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 }
 ]
 },
@@ -17245,6 +17265,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-sass-sophie",
+"title": "The birth register entry of Sprincie (Sophie) Sass, born 10 June 1904, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2541/index.html"
 }
 ]
 },
@@ -17849,7 +17874,13 @@ window.PEOPLE=[
 ],
 "stories": [],
 "recs": [],
-"photos": [],
+"photos": [
+{
+"img": "g/doc-sass-milton",
+"title": "The birth register entry of Mordko Nussen Sass (very likely Milton Nate), born 21 January 1890, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
+}
+],
 "placeholder": false,
 "spouse": [
 "mary-sacks"
@@ -18375,7 +18406,13 @@ window.PEOPLE=[
 "spouse": [],
 "stories": [],
 "recs": [],
-"photos": [],
+"photos": [
+{
+"img": "g/doc-sass-boruch",
+"title": "The birth register entry of Boruch Leib Sass, born 10 July 1891, naming Mirel Taub and David Sass. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
+}
+],
 "note": "Source: Borszczów Jewish birth register (AGAD Warsaw, fond 300), read from the original page; Ezra’s Ancestry finds",
 "id": "boruch-leib-sass",
 "name": "Boruch Leib Sass",
