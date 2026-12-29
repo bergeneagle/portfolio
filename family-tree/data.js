@@ -18034,6 +18034,8 @@ window.PEOPLE=[
 ],
 "facts": [
 "Lew’s niece and Barbara’s first cousin, confirmed: her father David A. Omens was Lew’s brother (birth index, 1942 draft card and the 1940 census match)",
+"The cousin link is confirmed by family",
+"Married the writer Frank Gregory",
 "Portrait: Estelle Omens in Tucker’s Witch, 1983, as Mrs. Flanigan (Tucker’s Witch, via IMDb). A Dog Day Afternoon cast picture with her is on IMDb: https://www.imdb.com/name/nm0648384/mediaviewer/rm1055353344/ (the caption does not say which woman is Estelle)",
 "Daughter of David A. and Anna Omens; the actress Estelle Omens. Died on 4 or 5 December 1983",
 "A character actress on the New York stage from the early 1950s, and later in film and television; IMDb lists 28 screen titles from 1966 to 1984",
@@ -18067,9 +18069,9 @@ window.PEOPLE=[
 },
 {
 "id": "frank-gregory",
-"name": "Living relative",
+"name": "Frank Gregory",
 "names": [
-"Living relative"
+"Frank Gregory"
 ],
 "alt": [],
 "nick": [],
@@ -18077,17 +18079,19 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "",
+"note": "Source: Omens relatives research (29 Dec 2026), see “Omens relatives - summary.md” in the Farkas folder",
 "geni": [],
 "parents": [],
 "facts": [
-"Details of living family members are kept private."
+"Husband of the actress Estelle Omens"
 ],
 "stories": [],
 "recs": [],
 "photos": [],
-"placeholder": true,
-"living": true
+"placeholder": false,
+"spouse": [
+"estelle-omens"
+]
 },
 {
 "id": "ira-omens",
