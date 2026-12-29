@@ -7911,7 +7911,8 @@ window.PEOPLE=[
 "Her headstone gives her birth year as 1903 (the last digit is partly hidden by grass); the 1950 census age of 40 would put it about 1910. The headstone year is used here",
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas",
 "As Ester Sass she gave her birth as 1 May 1905 in Borszczów on her declaration of intention of 14 March 1929",
-"Confirmed: her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens"
+"Confirmed: her sister Toby Weber’s 1968 death notice names their parents David and Mirel Sass and her sister Esther Omens",
+"Her birth register page online (AGAD, fond 300): http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
 ],
 "stories": [],
 "recs": [
@@ -7944,6 +7945,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-esther-birth-1902",
+"title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
 }
 ],
 "spouse": [
@@ -8064,6 +8070,11 @@ window.PEOPLE=[
 {
 "img": "g/doc-sacks-1939",
 "title": "Death certificate of David Sacks, 1939, cropped to the personal details. It names his father, Abraham, and calls him a rabbi for 45 years; the details came from hospital records. State of Illinois"
+},
+{
+"img": "g/doc-esther-birth-1902",
+"title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
 }
 ],
 "spouse": [
@@ -16963,6 +16974,11 @@ window.PEOPLE=[
 "img": "g/ship-finland",
 "title": "The Finland, which carried the Sass family to New York (landed 7 December 1920), in harbor before 1917. U.S. Naval Historical Center, NH 100549, public domain",
 "url": "https://commons.wikimedia.org/wiki/File:SS_Finland_underway_in_harbor_before_1917.jpg"
+},
+{
+"img": "g/doc-esther-birth-1902",
+"title": "Ester Sass’s entry in the Borszczów Jewish birth register, 19 July 1902, daughter of David Sass and Mirel Taub. Central Archives of Historical Records (AGAD), Warsaw, fond 300",
+"url": "http://agadd2.home.net.pl/metrykalia/300_new/album/2238/index.html"
 }
 ]
 },
