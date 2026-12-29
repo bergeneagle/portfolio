@@ -3854,7 +3854,7 @@ window.PEOPLE=[
 "occu": "Merchant; at Swift & Company, Chicago; nursing home owner",
 "ev": {
 "BIRT": {
-"date": "ABT 1908",
+"date": "4 JAN 1908",
 "place": "Czechoslovakia (“Bohemia” in the census)"
 },
 "DEAT": {
@@ -3884,7 +3884,9 @@ window.PEOPLE=[
 "In 1950 the household was Moses (42), Ethel (42), Dave (18) and three younger children, all born in “Bohemia” (Czechoslovakia) and none yet naturalized",
 "Never worked on Shabbat",
 "Died in Miami Beach in about 1994; Ethel says he was about 80, though the census suggests he was born about 1908",
-"Had died by May 1995 (“the late Moses” in his son David’s death notice)"
+"Had died by May 1995 (“the late Moses” in his son David’s death notice)",
+"Birth date from the JewishGen index of the Khust civil registers",
+"Born 4 January 1908 by the Khust civil register (JewishGen index), the same date as his Social Security record"
 ],
 "stories": [],
 "recs": [],
@@ -4681,8 +4683,8 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1874",
-"place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
+"date": "24 OCT 1869",
+"place": "Koshelovo, near Khust"
 },
 "DEAT": {
 "date": "1944",
@@ -4690,9 +4692,10 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).\nIrving Wolf interview index: https://www.ancestrylibrary.com/search/collections/62195/records/365190",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).\nIrving Wolf interview index: https://www.ancestrylibrary.com/search/collections/62195/records/365190\nSource: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
 "geni": [],
 "parents": [
+"david-farkas-tailor",
 "rachel-farkas"
 ],
 "facts": [
@@ -4703,7 +4706,7 @@ window.PEOPLE=[
 "Remembered at Yad Vashem in 1980 by his granddaughter of Chicago, daughter of his daughter Berta",
 "A Khust memorial list names an Eliezer Farkash, son of David, with wife Ester, daughter of Tzvi; this is probably the same couple, which would make Lazar’s father David and Esther’s father Tzvi (not yet confirmed)",
 "Father of seven children, by the index of his son Irving Wolf’s 1995 Shoah Foundation interview: David, Herman, Berta, Joseph, Leo, Moishe and Irving. That index gives his birth year as 1868 and Esther’s as 1878",
-"Probably from the village of Koshelovo near Khust (Yiddish Kasheli): his son David was born in “Koselova” in 1897. His Page of Testimony gives Khust as his birthplace, and no record of Lazar in Koshelovo has been found"
+"Born 24 October 1869 in Koshelovo, near Khust (Yiddish Kasheli), son of David Farkas, a tailor, and Rachel Markovics. He and Esther had a civil marriage in Khust on 10 July 1940 (JewishGen index of the civil registers). His Page of Testimony gives Khust as his birthplace and about 1874 as his birth year"
 ],
 "stories": [],
 "recs": [
@@ -4752,13 +4755,15 @@ window.PEOPLE=[
 "note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1020145 (Esther Farkas, born Chust 1878, mother Gitel Rosenberg, husband Eliezer, murdered at Auschwitz 1944), and https://collections.yadvashem.org/en/names/743352 (her daughter Berta, whose mother is given as “Esther Rosenberg Farkas”).",
 "geni": [],
 "parents": [
+"jozsef-rosenberg",
 "gitel-rosenberg"
 ],
 "facts": [
 "Mother of Moses Farkas; maiden name Rosenberg",
 "Lived in Khust; cared for her grandchildren the two children when Ethel went to Budapest in 1943",
 "Born in Khust about 1878; her mother was Gitel Rosenberg",
-"Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)"
+"Murdered at Auschwitz in 1944 with her husband Lazar (Yad Vashem)",
+"Daughter of Jozsef Rosenberg and Gitel Friedman (JewishGen index). The index entry gives 1862, which must be wrong; about 1878 is used here"
 ],
 "stories": [],
 "recs": [
@@ -4795,7 +4800,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "1903",
+"date": "4 SEP 1903",
 "place": "Khust"
 }
 },
@@ -4815,7 +4820,8 @@ window.PEOPLE=[
 "He survived. He is the family’s Uncle Joe: in May 1948 a Josef Farkas flew from Prague to New York with his niece [daughter] beside him, listed as his daughter",
 "1950 census: Joseph Farkas, 47, widowed, toy salesman, living with his brother Irving Wolf at 8307 Ingleside, Chicago",
 "He married again, to a woman named Suri who had also been in the camps, and they lived in Queens. No children of the second marriage (family recording, 2024)",
-"Born in 1903: he is number 50 on the 1945 list of Jews back in Khust, which names his mother as Eszter Rosenberg"
+"Born in 1903: he is number 50 on the 1945 list of Jews back in Khust, which names his mother as Eszter Rosenberg",
+"Birth date from the JewishGen index of the Khust civil registers"
 ],
 "stories": [],
 "recs": [
@@ -6841,23 +6847,35 @@ window.PEOPLE=[
 },
 {
 "id": "rachel-farkas",
-"name": "Rachel Farkas",
+"name": "Rachel Farkas, née Markovics",
 "names": [
-"Rachel Farkas",
+"Rachel Farkas, née Markovics",
+"Rachel Markovics",
 "Rachel"
 ],
 "alt": [],
 "nick": [],
 "sex": "F",
 "occu": "",
-"ev": {},
+"ev": {
+"BIRT": {
+"date": "ABT 1839",
+"place": ""
+},
+"DEAT": {
+"date": "24 DEC 1912",
+"place": ""
+}
+},
 "marr": null,
-"note": "Source: https://collections.yadvashem.org/en/names/1034936",
+"note": "Source: https://collections.yadvashem.org/en/names/1034936\nSource: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
 "geni": [],
-"parents": [],
+"parents": [
+"marton-markovics"
+],
 "facts": [
 "Mother of Lazar (Eliezer) Farkas, according to his Page of Testimony",
-"Her maiden name is not known"
+"Born Rachel Markovics, daughter of Marton (Mordechai) Markovics; died 24 December 1912 (JewishGen index)"
 ],
 "stories": [],
 "recs": [
@@ -6872,13 +6890,17 @@ window.PEOPLE=[
 "Rachel was the mother of Lazar (Eliezer) Farkas of Khust. Her name comes from the Page of Testimony her great-granddaughter filed for Lazar in 1980. Nothing else about her is known yet."
 ],
 "placeholder": false,
-"photos": []
+"photos": [],
+"spouse": [
+"david-farkas-tailor"
+]
 },
 {
 "id": "gitel-rosenberg",
-"name": "Gitel Rosenberg",
+"name": "Gitel Rosenberg, née Friedman",
 "names": [
-"Gitel Rosenberg"
+"Gitel Rosenberg, née Friedman",
+"Gitel Friedman"
 ],
 "alt": [],
 "nick": [],
@@ -6890,7 +6912,8 @@ window.PEOPLE=[
 "geni": [],
 "parents": [],
 "facts": [
-"Mother of Esther Farkas, née Rosenberg, according to Esther’s Page of Testimony"
+"Mother of Esther Farkas, née Rosenberg, according to Esther’s Page of Testimony",
+"Born Gitel Friedman (JewishGen index)"
 ],
 "stories": [],
 "recs": [
@@ -6904,7 +6927,10 @@ window.PEOPLE=[
 "bio": [
 "Gitel Rosenberg was the mother of Esther Farkas, née Rosenberg, of Khust. Her name comes from the Page of Testimony her great-granddaughter filed for Esther in 1980."
 ],
-"photos": []
+"photos": [],
+"spouse": [
+"jozsef-rosenberg"
+]
 },
 {
 "id": "berta-farkas",
@@ -6919,7 +6945,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "1899",
+"date": "15 JUN 1899",
 "place": "Khust (Huszt, Chust), Subcarpathia, Czechoslovakia"
 },
 "DEAT": {
@@ -6938,7 +6964,9 @@ window.PEOPLE=[
 "Daughter of Eliezer (Lazar) Farkas and Esther, née Rosenberg; an older sister of Moses Farkas",
 "Married Morris (Chaim Moshe) Berkovic of Khust",
 "Deported from Khust to Auschwitz in 1944 and murdered",
-"Mother of Herman, Ezra, Efrayim, Jankel, Sheindl, Helena and Yehuda, all murdered at Auschwitz in 1944, and of a daughter, who survived and lived in the Chicago area"
+"Mother of Herman, Ezra, Efrayim, Jankel, Sheindl, Helena and Yehuda, all murdered at Auschwitz in 1944, and of a daughter, who survived and lived in the Chicago area",
+"Birth date from the JewishGen index of the Khust civil registers",
+"Registered at birth as Basza"
 ],
 "stories": [],
 "recs": [
@@ -15963,7 +15991,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {
 "BIRT": {
-"date": "ABT 1901",
+"date": "15 AUG 1901",
 "place": "Khust, Czechoslovakia"
 },
 "DEAT": {
@@ -15988,7 +16016,8 @@ window.PEOPLE=[
 "Landed in Florida from Cuba on 1 May 1939 with his daughter, 12, born in Chile. The index names his brother as D. Wolf",
 "This fits the family recording of 2024: a brother in South America, whose daughter Uncle David raised",
 "Brother of Moses Farkas, by the index of his death record, which names Lazar Farkas and Esther Rosenberg as his parents and Jennie as his wife",
-"Died near Chicago on 26 November 1939, less than seven months after he landed. In 1940 his daughter was living with his brother David (census)"
+"Died near Chicago on 26 November 1939, less than seven months after he landed. In 1940 his daughter was living with his brother David (census)",
+"Birth date from the JewishGen index of the Khust civil registers"
 ],
 "stories": [],
 "recs": [],
@@ -16181,14 +16210,19 @@ window.PEOPLE=[
 "Married in Chicago in 1948",
 "Bought and sold scrap metal in Rolla, Missouri, and became a citizen there on 8 March 1955",
 "Gave a USC Shoah Foundation interview in Skokie in 1995. He helped hide a brother’s two children in Budapest and collected them after the war",
-"Sailed from Le Havre on 8 June 1946 on the Desirade as Isidore Farkas and landed in New York on 22 or 23 June (passenger list). He is number 519 on a survivors’ list from Linz, 1945"
+"Sailed from Le Havre on 8 June 1946 on the Desirade as Isidore Farkas and landed in New York on 22 or 23 June (passenger list). He is number 519 on a survivors’ list from Linz, 1945",
+"Two recorded interviews: 30 August 1987, for the Illinois Holocaust Museum (USHMM collection, https://youtu.be/W36j9mJpFvM), and 10 May 1995, USC Shoah Foundation, © USC Shoah Foundation (https://www.youtube.com/watch?v=Xf-h36kRZ8M)"
 ],
 "stories": [],
 "recs": [],
 "spouse": [
 "sara-wolf"
 ],
-"sibling": true
+"sibling": true,
+"video": {
+"url": "https://www.youtube.com/watch?v=Xf-h36kRZ8M",
+"title": "Watch his 1995 USC Shoah Foundation testimony on YouTube (© USC Shoah Foundation)"
+}
 },
 {
 "id": "sara-wolf",
@@ -17129,5 +17163,401 @@ window.PEOPLE=[
 "spouse": [
 "david-bruckner-moses"
 ]
+},
+{
+"id": "marton-markovics",
+"name": "Marton (Mordechai) Markovics",
+"names": [
+"Marton (Mordechai) Markovics"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Rachel Markovics, the mother of Lazar Farkas (JewishGen index)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "david-farkas-tailor",
+"name": "David Farkas",
+"names": [
+"David Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "Tailor",
+"ev": {
+"BIRT": {
+"date": "ABT 1821",
+"place": ""
+},
+"DEAT": {
+"date": "1881",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Lazar Farkas, named in Lazar and Esther’s civil marriage record, Khust, 10 July 1940 (JewishGen index)",
+"A tailor"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"rachel-farkas"
+]
+},
+{
+"id": "mariem-farkas",
+"name": "Mariem Farkas",
+"names": [
+"Mariem Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1863",
+"place": ""
+},
+"DEAT": {
+"date": "1928",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"david-farkas-tailor",
+"rachel-farkas"
+],
+"facts": [
+"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "berko-farkas",
+"name": "Berko Farkas",
+"names": [
+"Berko Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1865",
+"place": ""
+},
+"DEAT": {
+"date": "1927",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"david-farkas-tailor",
+"rachel-farkas"
+],
+"facts": [
+"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "leba-farkas",
+"name": "Leba Farkas",
+"names": [
+"Leba Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1872",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"david-farkas-tailor",
+"rachel-farkas"
+],
+"facts": [
+"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "chaja-farkas",
+"name": "Chaja Farkas",
+"names": [
+"Chaja Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "ABT 1873",
+"place": ""
+},
+"DEAT": {
+"date": "1933",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"david-farkas-tailor",
+"rachel-farkas"
+],
+"facts": [
+"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "abraham-farkas",
+"name": "Abraham Farkas",
+"names": [
+"Abraham Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "1874",
+"place": ""
+},
+"DEAT": {
+"date": "1937",
+"place": ""
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"david-farkas-tailor",
+"rachel-farkas"
+],
+"facts": [
+"Sister or brother of Lazar Farkas, a child of David Farkas and Rachel Markovics (JewishGen index). His mother is written Ruzena in the index, so this link is slightly less certain"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "jozsef-rosenberg",
+"name": "Jozsef Rosenberg",
+"names": [
+"Jozsef Rosenberg"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [],
+"facts": [
+"Father of Esther Farkas, née Rosenberg (JewishGen index)"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false,
+"spouse": [
+"gitel-rosenberg"
+]
+},
+{
+"id": "leopold-farkas-1910",
+"name": "Leopold Farkas",
+"names": [
+"Leopold Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "26 APR 1910",
+"place": "Khust"
+},
+"DEAT": {
+"date": "28 JUL 1910",
+"place": "Khust"
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"A child of Lazar and Esther Farkas who died in infancy (JewishGen index of the Khust civil registers)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "samu-farkas",
+"name": "Samu Farkas",
+"names": [
+"Samu Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "15 JUN 1911",
+"place": "Khust"
+},
+"DEAT": {
+"date": "7 NOV 1912",
+"place": "Khust"
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"A child of Lazar and Esther Farkas who died in infancy (JewishGen index of the Khust civil registers)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "roza-farkas",
+"name": "Roza Farkas",
+"names": [
+"Roza Farkas"
+],
+"alt": [],
+"nick": [],
+"sex": "F",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "27 SEP 1913",
+"place": "Khust"
+},
+"DEAT": {
+"date": "1914",
+"place": "Khust"
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"A child of Lazar and Esther Farkas who died in infancy (JewishGen index of the Khust civil registers)."
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
+},
+{
+"id": "jozsef-farkas-1896",
+"name": "Jozsef Farkas (probably)",
+"names": [
+"Jozsef Farkas (probably)"
+],
+"alt": [],
+"nick": [],
+"sex": "M",
+"occu": "",
+"ev": {
+"BIRT": {
+"date": "18 JAN 1896",
+"place": "Khust"
+},
+"DEAT": {
+"date": "16 MAR 1896",
+"place": "Khust"
+}
+},
+"marr": null,
+"note": "Source: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"geni": [],
+"parents": [
+"lazar-farkas",
+"esther-rosenberg"
+],
+"facts": [
+"A child of Lazar and Esther Farkas who died in infancy (JewishGen index of the Khust civil registers). Registered under the name Rozenberg with no father named, so probably, not certainly, their first child"
+],
+"stories": [],
+"recs": [],
+"photos": [],
+"placeholder": false
 }
 ];

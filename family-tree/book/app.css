@@ -127,5 +127,8 @@ a.adr{color:inherit;text-underline-offset:3px}
 figure.wide img{max-height:min(66dvh,540px)}
 @media(min-width:1000px){figure.right{width:330px;margin-right:-110px}}
 @media(max-width:699px){figure.right img{max-height:420px}.recs{grid-template-columns:1fr 1fr;padding:12px}.pair4{gap:8px 10px}.pair4 div{gap:3px}}
+.vids{clear:both;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}.vids figure{margin:14px 0}.vids+.vid{margin-bottom:26px}.vids .play img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:559px){.vids{grid-template-columns:1fr}}
+.vids .pb1{width:62px;height:62px;margin:0;left:auto;right:14px;top:auto;bottom:14px}.vids .pb1 svg{width:32px}.vids .pb2{right:86px;bottom:30px}
 
 .recs img.strip{object-fit:contain;object-position:50% 50%}
