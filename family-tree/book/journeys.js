@@ -1,5 +1,5 @@
 // Places are [longitude, latitude]. Each step moves from one place to the next.
-const PL={Halmi:[23.02,47.98],Garany:[21.79,48.53],Kassa:[21.26,48.72],'Świętochłowice':[18.92,50.29],Linz:[14.29,48.31],Paris:[2.35,48.86],Reichenberg:[15.06,50.77],Shosburg:[17.14,48.64],Pezinok:[17.27,48.29],Pressburg:[17.107,48.144],Serdahely:[17.616,47.994],Negresht:[23.43,47.87],Margareten:[22.34,47.34],Khust:[23.30,48.17],Kolomea:[25.04,48.53],Kerestur:[21.36,48.16],Nagybánya:[23.57,47.66],Auschwitz:[19.18,50.03],Mauthausen:[14.52,48.24],Gunskirchen:[13.94,48.13],Vecs:[17.88,48.16],Galanta:[17.73,48.19],Klausenburg:[23.59,46.77],Szikszó:[20.93,48.2],Deutschkreutz:[16.63,47.6],Vienna:[16.37,48.21],Budapest:[19.04,47.5],'Bergen-Belsen':[9.91,52.76],Liberec:[15.06,50.77],Prague:[14.42,50.09],Dachau:[11.43,48.26],Buchenwald:[11.25,51.02],'“Banyhida”':[18.38,47.57],'“Shottendorf”':[16.51,47.71],Antwerp:[4.4,51.22],Rotterdam:[4.48,51.92],Vlachovo:[23.12,48.36],'Jászfelsőszentgyörgy':[19.8,47.5],Jerusalem:[35.23,31.78],'Petah Tikva':[34.89,32.09],Berlin:[13.4,52.5],Moscow:[37.6,55.75],Novosibirsk:[82.9,55],Irkutsk:[104.3,52.3],Manchuria:[126.6,45.8],Yokohama:[139.6,35.4],Seattle:[-122.3,47.6],Philadelphia:[-75.16,39.95],'New York':[-74,40.7],Southampton:[-1.4,50.9],Liverpool:[-2.98,53.4],England:[-0.13,51.5]};
+const PL={'Biharpüspöki':[21.98,47.1],Lisbon:[-9.14,38.72],Chicago:[-87.63,41.88],Haifa:[34.99,32.8],Halmi:[23.02,47.98],Garany:[21.79,48.53],Kassa:[21.26,48.72],'Świętochłowice':[18.92,50.29],Linz:[14.29,48.31],Paris:[2.35,48.86],Reichenberg:[15.06,50.77],Shosburg:[17.14,48.64],Pezinok:[17.27,48.29],Pressburg:[17.107,48.144],Serdahely:[17.616,47.994],Negresht:[23.43,47.87],Margareten:[22.34,47.34],Khust:[23.30,48.17],Kolomea:[25.04,48.53],Kerestur:[21.36,48.16],Nagybánya:[23.57,47.66],Auschwitz:[19.18,50.03],Mauthausen:[14.52,48.24],Gunskirchen:[13.94,48.13],Vecs:[17.88,48.16],Galanta:[17.73,48.19],Klausenburg:[23.59,46.77],Szikszó:[20.93,48.2],Deutschkreutz:[16.63,47.6],Vienna:[16.37,48.21],Budapest:[19.04,47.5],'Bergen-Belsen':[9.91,52.76],Liberec:[15.06,50.77],Prague:[14.42,50.09],Dachau:[11.43,48.26],Buchenwald:[11.25,51.02],'“Banyhida”':[18.38,47.57],'“Shottendorf”':[16.51,47.71],Antwerp:[4.4,51.22],Rotterdam:[4.48,51.92],Vlachovo:[23.12,48.36],'Jászfelsőszentgyörgy':[19.8,47.5],Jerusalem:[35.23,31.78],'Petah Tikva':[34.89,32.09],Berlin:[13.4,52.5],Moscow:[37.6,55.75],Novosibirsk:[82.9,55],Irkutsk:[104.3,52.3],Manchuria:[126.6,45.8],Yokohama:[139.6,35.4],Seattle:[-122.3,47.6],Philadelphia:[-75.16,39.95],'New York':[-74,40.7],Southampton:[-1.4,50.9],Liverpool:[-2.98,53.4],England:[-0.13,51.5]};
 // y: when, c: side color, go: places passed on the way (first is the start), t: what happened, z: a "world around them" section
 const JOURNEYS={
 wein:{base:'eu',ch:'weinberger',title:'The Weinbergers, from Shosburg to Serdahely',steps:[
@@ -23,6 +23,13 @@ akiva:{base:'eu',ch:'weinberger',title:'Akiva Yosef, from Pressburg to the ship'
 {y:'May 1945',c:'X',go:['Mauthausen','Gunskirchen'],t:'He is freed at Gunskirchen.'},
 {y:'By early 1947',c:'W',dash:1,go:['Gunskirchen','Antwerp'],t:'His last home in Europe is Antwerp. How he got there is not recorded.',z:'serd4'},
 {y:'13 February 1947',c:'W',go:['Antwerp','Rotterdam'],t:'He sails on the Almeria Lykes, listed as a student, aged 24. The ship is stamped as seen at Galveston, Texas, on 3 March.'}]},
+hsons:{base:'eu',ch:'weinberger',title:"Rabbi Hillel’s sons in the camps",steps:[
+{y:"June 1944",c:'W',go:["Biharpüspöki","Auschwitz"],t:"Pinchas, living at Biharpüspöki, is sent to Auschwitz on 2 June."},
+{y:"19 June 1944",c:'W',go:["Auschwitz","Mauthausen"],t:"Pinchas is moved to Gusen, a part of the Mauthausen camp."},
+{y:"18 June 1944",c:'X',go:["Serdahely","Auschwitz"],t:"Yechiel arrives from Serdahely with his family. His parents, his wife and their three children are murdered."},
+{y:"11 July 1944",c:'X',go:["Auschwitz","Dachau"],t:"Yechiel is sent to Dachau and registered as Jenő Weinberger, a teacher."},
+{y:"February 1945",c:'X',go:["Dachau"],t:"A card shows him coming from Allach, a subcamp of Dachau. He survives."},
+{y:"March 1945",c:'L',go:["Serdahely","Buchenwald"],t:"Their brother Moshe Zev was taken to a labor camp. We believe he is the Vilmos who dies at Buchenwald, about three weeks before it is freed."}]},
 lich:{base:'eu',ch:'lichtenstein',title:'Rabbi Hillel Lichtenstein, from Vecs to Kolomea',steps:[
 {y:'24 November 1814',c:'L',go:['Vecs'],t:'Hillel Lichtenstein is born, by most accounts.'},
 {y:'As a young man',c:'L',go:['Vecs','Pressburg'],t:'He studies under the Chatam Sofer, who counts him among his best students.',z:'press1'},
@@ -57,6 +64,13 @@ irving:{base:'eu',ch:'farkas',title:'Irving Wolf, through the war and out',steps
 {y:"May 1945",c:'F',go:["Mauthausen","Linz"],t:"American soldiers free him at Gusen. In Linz he washes dishes for the army and has a suit made."},
 {y:"1945",c:'F',go:["Linz","Khust","Budapest"],t:"He goes home to Khust, then leaves for Budapest."},
 {y:"1946",c:'F',go:["Budapest","Prague","Paris"],t:"He goes by way of Prague and Paris. On 8 June 1946 he sails from Le Havre to New York."}]},
+leo:{base:'pol',ch:'farkas',title:"Leo and Rivka, from Khust to America",steps:[
+{y:"1933",c:'F',go:["Khust"],t:"Leo Farkas marries Rivka Kohn in Khust in August."},
+{y:"Before 1941",c:'F',go:["Khust","Budapest"],t:"Their last home in Europe is in Budapest."},
+{y:"Early 1941",c:'F',go:["Budapest","Lisbon"],t:"They reach Lisbon and board the Lourenço Marques."},
+{y:"8 February 1941",c:'F',go:["Lisbon","New York"],t:"They land in New York, in the middle of the war."},
+{y:"In America",c:'F',go:["New York","Chicago"],t:"In Chicago Leo deals in woolens and later works as a welder."},
+{y:"Later",c:'F',go:["Chicago","Haifa"],t:"In the end they make their home in Haifa."}]},
 fark:{base:'eu',ch:'farkas',title:'The Farkas family, 1908 to 1949',steps:[
 {y:'25 March 1908',c:'F',go:['Vlachovo'],t:'Ethel Yasovich is born. In 1931 she marries Moses Farkas of Khust.'},
 {y:'1938',c:'F',go:['Vlachovo','Khust'],t:'A neighbor tells them to leave everything. With their son David they go to Moses’s parents in Khust.',z:'khust'},
