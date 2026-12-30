@@ -44,7 +44,7 @@ $('.cl',lp).onclick=()=>{au.pause();lp.hidden=true;document.body.classList.remov
 $('.t',lp).onclick=()=>{const id=T[n].id;const go=()=>cur?.scrollIntoView({block:'center'});const v=cur&&(cur.closest('#book>section')||cur.closest('.view'));if(!cur||v?.hidden){location.hash=v?v.id:id=='dedication'?'cover':id;setTimeout(go,150)}else go()};
 if('mediaSession'in navigator)for(const[a,f]of[['play',()=>start()],['pause',()=>au.pause()],['seekbackward',()=>hop(-15)],['seekforward',()=>hop(30)]])try{navigator.mediaSession.setActionHandler(a,f)}catch{}
 fetch('audio/tracks.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(t=>{t.forEach(x=>x.file+='?v='+Math.round(x.dur*10));T=t;
-  T.forEach((t,i)=>{const s=document.getElementById(t.id);if(!s)return;const b=document.createElement('button');b.className='lb';b.dataset.id=t.id;b.innerHTML=`<i>${ic('play')}</i><span>Listen</span><small>${Math.max(1,Math.round(t.dur/60))} min</small>`;b.onclick=()=>toggle(i);const h=$('.ph0',s)||$('h1',s);h.after(b)});
-  const g=$('#cover .go');if(g){const a=document.createElement('a');a.href='#joined';a.textContent=`Listen to the book (${Math.floor(T.reduce((a,t)=>a+t.dur,0)/3600)} hr ${Math.round(T.reduce((a,t)=>a+t.dur,0)%3600/60)} min)`;a.onclick=()=>toggle(0);g.append(a)}
+  T.forEach((t,i)=>{const s=document.getElementById(t.id);if(!s)return;const b=document.createElement('button');b.className='lb';b.dataset.id=t.id;b.innerHTML=`<i>${ic('play')}</i><span>Listen</span><small>${Math.max(1,Math.round(t.dur/60))} min</small>`;b.onclick=()=>toggle(i);const h=$('.ph0',s)||$('h1',s)||$('h2',s);h.after(b)});
+  const g=$('#cover .go');if(g){const a=document.createElement('a');a.href='#'+(T[0].id=='dedication'?'cover':T[0].id);a.textContent=`Listen to the book (${Math.floor(T.reduce((a,t)=>a+t.dur,0)/3600)} hr ${Math.round(T.reduce((a,t)=>a+t.dur,0)%3600/60)} min)`;a.onclick=()=>toggle(0);g.append(a)}
 }).catch(()=>{});
 }
