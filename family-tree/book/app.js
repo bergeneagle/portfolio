@@ -114,16 +114,16 @@ const sibs=p=>[...new Set((p.p||[]).flatMap(x=>BY[x].k))].filter(x=>x!=p.id);
 function route(a,b){const prev={[a]:null},q=[a];while(q.length){const x=q.shift();if(x==b)break;const p=BY[x];for(const[y,r]of[...(p.p||[]).map(y=>[y,{M:'father',F:'mother'}[BY[y].s]||'parent']),...(p.w||[]).map(y=>[y,{M:'husband',F:'wife'}[BY[y].s]||'spouse']),...p.k.map(y=>[y,{M:'son',F:'daughter'}[BY[y].s]||'child'])])if(!(y in prev)){prev[y]=[x,r];q.push(y)}}
   if(!(b in prev))return null;const out=[];let x=b;while(x){out.unshift([x,prev[x]?.[1]]);x=prev[x]?.[0]}return out}
 const bookFor=id=>READ[id]&&document.getElementById(READ[id])?READ[id]:null;
-let toId='akiva-weinberger',cur=null;
+let toId=null,cur=null;
 function openTree(id){ppl.then(()=>{if(id&&!BY[id])id=null;cur=id||cur||'akiva-weinberger';person()})}
-function person(){const p=BY[cur],G=(p.p||[]).flatMap(x=>BY[x].p||[]),r=cur==toId?null:route(cur,toId),bk=bookFor(cur),row=(t,h)=>h?`<p class="lab">${t}</p><div class="gen">${h}</div>`:'';
+function person(){const p=BY[cur],G=(p.p||[]).flatMap(x=>BY[x].p||[]),r=!toId||cur==toId?null:route(cur,toId),bk=bookFor(cur),row=(t,h)=>h?`<p class="lab">${t}</p><div class="gen">${h}</div>`:'';
   const ev=[['Born',p.e.b],['Married',p.m],['Died',p.e.d],['Buried',p.e.g]].filter(x=>x[1]).map(([l,v])=>`<p><b>${l}</b> ${esc(v.filter(Boolean).join(', '))}</p>`).join('');
   $('#who').innerHTML=row('Grandparents',G.map(x=>pc(x)).join(''))+row('Parents',(p.p||[]).map(x=>pc(x)).join(''))+
   `<div class="me" style="--d:var(--${p.c})">${face(p)}<div><h2 tabindex="-1">${esc(p.n)}</h2>${ev||'<p>No dates found yet.</p>'}${bk?`<p><a href="#${bk}">Read this part of the book</a></p>`:''}</div>${p.a?`<p class="full"><b>Also written</b> ${esc(p.a.join('; '))}</p>`:''}${p.f?`<details class="full"${p.f.length<4?' open':''}><summary><b>What is recorded</b> (${p.f.length})</summary><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>${p.r?`<p>Main source: ${esc(p.r)}</p>`:''}</details>`:''}
-  ${r?`<div class="full"><p><b>The line to ${esc(BY[toId].n)}</b></p><div class="path">${r.map(([x,l])=>(l?`<span>${l}</span>`:'')+`<button data-p="${x}" style="--d:var(--${BY[x].c})">${esc(BY[x].n)}</button>`).join('')}</div></div>`:cur!=toId?`<p class="full">No line to ${esc(BY[toId].n)} has been found in the records.</p>`:''}
-  ${cur!=toId?`<p class="full"><button class="pc" id="setto">Show lines to ${esc(p.n)} instead</button></p>`:''}</div>`+
+  ${r?`<div class="full"><p><b>The line to ${esc(BY[toId].n)}</b></p><div class="path">${r.map(([x,l])=>(l?`<span>${l}</span>`:'')+`<button data-p="${x}" style="--d:var(--${BY[x].c})">${esc(BY[x].n)}</button>`).join('')}</div></div>`:toId&&cur!=toId?`<p class="full">No line to ${esc(BY[toId].n)} has been found in the records.</p>`:''}
+  ${cur!=toId?`<p class="full"><button class="pc" id="setto">Show how others connect to ${esc(p.n)}</button></p>`:''}${toId?`<p class="full"><button class="pc" id="clearto">Stop showing lines to ${esc(BY[toId].n)}</button></p>`:''}</div>`+
   row('Married to',(p.w||[]).map(x=>pc(x)).join(''))+row('Children',p.k.map(x=>pc(x)).join(''))+row('Brothers and sisters',sibs(p).map(x=>pc(x)).join(''));
-  if($('#setto'))$('#setto').onclick=()=>{toId=cur;person()}}
+  if($('#setto'))$('#setto').onclick=()=>{toId=cur;person()};if($('#clearto'))$('#clearto').onclick=()=>{toId=null;person()}}
 $('#tree').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;$('#q').value='';$('#qr').innerHTML='';location.hash='p-'+b.dataset.p;setTimeout(()=>$('#who .me')?.scrollIntoView({block:'center'}),60)});
 
 /* ---------- search: spelling is forgiving ---------- */
