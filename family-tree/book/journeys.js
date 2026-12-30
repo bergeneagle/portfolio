@@ -54,7 +54,7 @@ bruck:{base:'pol',ch:'bruckner',title:'The Bruckners, three roads around the wor
 irving:{base:'eu',ch:'farkas',title:'Irving Wolf, through the war and out',steps:[
 {y:"About 1934",c:'F',go:["Khust","Reichenberg"],t:"At nineteen Irving goes to the far end of Czechoslovakia and builds a good business in rags and scrap."},
 {y:"1939",c:'F',go:["Reichenberg","Khust"],t:"His army service ends after the Germans take over his barracks, and he returns to Khust, now part of Hungary."},
-{y:"About 1941 and 1942",c:'F',go:["Khust","Budapest"],t:"He will not serve in the Hungarian army. He is arrested in Budapest and spends 18 months in prison, and later time in a punishment camp."},
+{y:"About 1941 and 1942",c:'F',go:["Khust","Budapest"],t:"He is arrested in Budapest for defecting and spends 18 months in prison, and later time in a punishment camp."},
 {y:"Afterward",c:'F',go:["Budapest","Garany"],t:"Police hold him at the detention camp at Garany, until he gets away."},
 {y:"March 1944",c:'F',go:["Garany","Budapest"],t:"The Germans occupy Hungary. In Budapest he helps his brother hide the two younger children."},
 {y:"Spring 1944",c:'F',go:["Budapest","Halmi","Khust"],t:"He goes home, very likely by way of Halmi, and reaches Khust before Passover."},
