@@ -212,7 +212,7 @@ leopold:[
  ['early 1939','…and in Buchenwald.'],
  ['27 Jul 1939','Freed, Leopold sails from Southampton on the Europa and lands in New York.','leo-decl'],
  ['7 Nov 1940','His sons Alex and David sail from Liverpool on the Samaria.','ship-samaria'],
- ['19 Nov 1940','The boys land in New York.','alex-uk'],
+ ['19 Nov 1940','The boys land in New York.','samaria-lines'],
  ['27 Nov 1940','Leopold, who landed in New York in July 1939, welcomes his whole family in Philadelphia.','leo-news']],
 alex:[
  ['1944','At 18, a student at Dobbins Vocational School, Alex registers for the draft.','alex-draft'],

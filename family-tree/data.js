@@ -3435,12 +3435,6 @@ window.PEOPLE=[
 "yr": "1945"
 },
 {
-"img": "alex-uk",
-"title": "U.K. outward passenger list, Cunard White Star, with David",
-"src": "Alex Bruckner records",
-"yr": "1940"
-},
-{
 "img": "bb-20",
 "title": "Petition to emigrate to Shanghai, Feb 1939, signed for Leopold by his brother Adalbert; lists Sara, Gertrude, Alex and David",
 "src": "Bruckner family emigration file, IKG Vienna. The English on this image is an older translation with errors; “open the original” gives the corrected side-by-side transcription",
@@ -3544,12 +3538,6 @@ window.PEOPLE=[
 "img": "leo-news",
 "title": "Newspaper clipping: “Reunion Delayed by Prison Camp” / “Refugee Family Reunited”, Philadelphia, 27 Nov 1940",
 "src": "Philadelphia newspaper, probably The Evening Bulletin (not yet confirmed)"
-},
-{
-"img": "alex-uk",
-"title": "U.K. outward passenger list, Cunard White Star, with Alex",
-"src": "Alex Bruckner records",
-"yr": "1940"
 },
 {
 "img": "bb-20",
