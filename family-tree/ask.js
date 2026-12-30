@@ -180,7 +180,7 @@ function searchAnswer(qn, who, opts = {}) {
   const seenT = new Set();
   return top.map(({d}) => {
     const t = snip(d.t, qw, d.ts ? 420 : 320); if (seenT.has(t)) return ''; seenT.add(t);
-    const src = d.ts ? `Ethel’s testimony at ${d.ts} (automatic transcript)` : d.src;
+    const src = d.ts ? `Ethel’s testimony at ${d.ts}` : d.src;
     const go = d.ts ? `<button class="ak-p" data-prof="ethel-farkas">open her profile</button>` : d.pl ? plink(d.pl) : d.j ? `<button class="ak-p" data-play="${d.j.id}">play the journey</button>` : d.who && by[d.who] ? link(d.who) : '';
     return `<blockquote>${hl(t, qw)}<cite>${esc(src)}${go ? ' · ' + go : ''}</cite></blockquote>`;
   }).join('');

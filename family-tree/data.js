@@ -3829,7 +3829,7 @@ window.PEOPLE=[
 "Ethel Farkas"
 ],
 "alt": [
-"Esther (née Yasovich, as heard on the transcript)"
+"Esther (née Yasovich)"
 ],
 "nick": [],
 "sex": "F",
@@ -3852,7 +3852,7 @@ window.PEOPLE=[
 ],
 "facts": [
 "Her Hebrew name was Esther Gitel daughter of Yaakov: the first letters of the verses on her gravestone spell it. The stone gives her birth as 22 Adar II 5668 (25 March 1908) and names no birthplace",
-"Born Esther Yasovich (spelling as heard on the transcript) on 25 March 1908 in the village she calls “Alahava”, which the archive catalogs as Vlachovo",
+"Born Esther Yasovich on 25 March 1908 in the village she calls “Alahava”, which the archive catalogs as Vlachovo",
 "One of six children; her family had a small farm with cows and a little shop",
 "Married Moses Farkas in about March or April 1931; their son David was born on 14 January 1932",
 "Mother of David (1932), a daughter (December 1938), a son (about 1940) and a younger daughter born after the war",
@@ -3925,7 +3925,7 @@ window.PEOPLE=[
 "Moses would not work on Shabbat and bought a job at Swift & Company; they ran a nursing home, married their children (David to Barbara), and retired to Miami Beach, where Moses died in about 1994."
 ]
 ],
-"note": "Taken from an automatic transcript of the video. Names and places are spelled as heard and some dates are uncertain."
+"note": "Some dates are uncertain."
 },
 "photos": [
 {
@@ -4849,7 +4849,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard).\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).\nIrving Wolf interview index: https://www.ancestrylibrary.com/search/collections/62195/records/365190\nSource: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
+"note": "Sources: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995.\nYad Vashem: https://collections.yadvashem.org/en/names/1034936 (Eliezer Farkas, born Chust 1874, mother Rachel, wife Esther, murdered at Auschwitz). The link is very likely rather than proven: the page for his daughter Berta (https://collections.yadvashem.org/en/names/743352) names her parents as Eliezer Farkas and “Esther Rosenberg Farkas” of Chust, which matches Ethel’s account of Lazar and Esther née Rosenberg of Khust exactly.\nLeads not added: Sandor Farkas, born in Huszt on 10 Oct 1915, father Lazar, a Mauthausen prisoner (https://collections.yadvashem.org/en/names/4147985), may be another son. A second couple named Eliezer and Ester Farkas lived in nearby Koshelevo (https://collections.yadvashem.org/en/names/1012410).\nKhust memorial list, submitted by David Volf Farkash: https://collections.yadvashem.org/en/names/13373807 (Eliezer, son of David; wife Ester) and https://collections.yadvashem.org/en/names/13373848 (Ester, daughter of Tzvi).\nIrving Wolf interview index: https://www.ancestrylibrary.com/search/collections/62195/records/365190\nSource: JewishGen index of the Hungarian civil registers (typed index; the register pages were not seen). Details in the Farkas Ancestry finds summary, section “Lazar’s parents, from JewishGen”",
 "geni": [],
 "parents": [
 "david-farkas-tailor",
@@ -5059,14 +5059,14 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995",
 "geni": [],
 "parents": [
 "lazar-farkas",
 "esther-rosenberg"
 ],
 "facts": [
-"Brother of Moses Farkas (name as heard on the transcript)",
+"Brother of Moses Farkas",
 "Was in Prague in 1945 and asked Moses to stay with him there on his way home from Germany",
 "Possibly the same man as Yoshka: the Khust memorial book lists a Josef-Mendel Farkas among the victims. Ethel’s testimony places Mendel in Prague in 1945",
 "Irving Wolf’s interview lists the seven children without a Mendel, so this is very likely Joseph (Josef-Mendel) himself, who survived"
@@ -5108,7 +5108,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)\nAncestry: https://www.ancestrylibrary.com/search/collections/60901/records/23838323 , https://www.ancestrylibrary.com/search/collections/62195/records/362262",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995\nAncestry: https://www.ancestrylibrary.com/search/collections/60901/records/23838323 , https://www.ancestrylibrary.com/search/collections/62195/records/362262",
 "geni": [],
 "parents": [
 "yosef-chaim-josovitz"
@@ -5184,7 +5184,7 @@ window.PEOPLE=[
 "date": "1923",
 "place": ""
 },
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995",
 "geni": [],
 "parents": [
 "yasovich-father",
@@ -5228,7 +5228,7 @@ window.PEOPLE=[
 "occu": "",
 "ev": {},
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995",
 "geni": [],
 "parents": [
 "yasovich-father",
@@ -5275,7 +5275,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995",
 "geni": [],
 "parents": [
 "yasovich-father",
@@ -5326,7 +5326,7 @@ window.PEOPLE=[
 }
 },
 "marr": null,
-"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995 (auto-transcript; names spelled as heard)\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )\nDeath and burial: obituary pages from Gutterman and Musicant, Hackensack, NJ ( https://www.dignitymemorial.com/obituaries/hackensack-nj/barbara-farkas-10911857 ) and Weinstein & Piser, Wilmette, IL ( https://www.dignitymemorial.com/obituaries/wilmette-il/barbara-farkas-10916386 ). Neither names her parents or siblings.",
+"note": "Source: Ethel Farkas, USC Shoah Foundation testimony, 13 Mar 1995\nSource: Death notice of David Farkas, Chicago Tribune, 4 May 1995 (clipping on Newspapers.com: https://www.newspapers.com/article/chicago-tribune-obituary-of-david-farkas/138100233/ )\nDeath and burial: obituary pages from Gutterman and Musicant, Hackensack, NJ ( https://www.dignitymemorial.com/obituaries/hackensack-nj/barbara-farkas-10911857 ) and Weinstein & Piser, Wilmette, IL ( https://www.dignitymemorial.com/obituaries/wilmette-il/barbara-farkas-10916386 ). Neither names her parents or siblings.",
 "geni": [],
 "parents": [
 "louis-omens",
