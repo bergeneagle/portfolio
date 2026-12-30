@@ -115,7 +115,7 @@ function route(a,b){const prev={[a]:null},q=[a];while(q.length){const x=q.shift(
   if(!(b in prev))return null;const out=[];let x=b;while(x){out.unshift([x,prev[x]?.[1]]);x=prev[x]?.[0]}return out}
 const bookFor=id=>READ[id]&&document.getElementById(READ[id])?READ[id]:null;
 let toId=null,cur=null;
-function openTree(id){ppl.then(()=>{if(id&&!BY[id])id=null;cur=id||cur||'akiva-weinberger';person()})}
+function openTree(id){ppl.then(()=>{if(id&&!BY[id])id=null;cur=id||cur;if(cur)person()})}
 function person(){const p=BY[cur],G=(p.p||[]).flatMap(x=>BY[x].p||[]),r=!toId||cur==toId?null:route(cur,toId),bk=bookFor(cur),row=(t,h)=>h?`<p class="lab">${t}</p><div class="gen">${h}</div>`:'';
   const ev=[['Born',p.e.b],['Married',p.m],['Died',p.e.d],['Buried',p.e.g]].filter(x=>x[1]).map(([l,v])=>`<p><b>${l}</b> ${esc(v.filter(Boolean).join(', '))}</p>`).join('');
   $('#who').innerHTML=row('Grandparents',G.map(x=>pc(x)).join(''))+row('Parents',(p.p||[]).map(x=>pc(x)).join(''))+
