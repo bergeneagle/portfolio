@@ -5,7 +5,7 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const NAMES={W:'Weinberger',L:'Lichtenstein',S:'Schlesinger',E:'Ehrenreich',B:'Bruckner',H:'Hacker',F:'Farkas',O:'Omens'};
 let PEOPLE=[],BY={};
 const load=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f);return r.json()});
-const maps=load('maps.json'),ppl=load('people.json?v=1798591205').then(p=>{PEOPLE=p;BY=Object.fromEntries(p.map(x=>[x.id,x]));for(const x of p)x.k=PEOPLE.filter(c=>(c.p||[]).includes(x.id)).map(c=>c.id)});
+const maps=load('maps.json'),ppl=load('people.json?v=1798595933').then(p=>{PEOPLE=p;BY=Object.fromEntries(p.map(x=>[x.id,x]));for(const x of p)x.k=PEOPLE.filter(c=>(c.p||[]).includes(x.id)).map(c=>c.id)});
 
 /* ---------- pages, by the # in the address ---------- */
 const VIEWS=['cover','roads','tree',...$$('#book>section').map(s=>s.id)],CHN=$$('#menu a').filter(a=>$('#book>'+a.hash)).map(a=>[a.hash.slice(1),a.textContent.trim()]);
