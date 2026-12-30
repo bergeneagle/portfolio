@@ -4250,10 +4250,33 @@ window.PEOPLE=[
 "Died 11 Kislev 5756 (4 Dec 1995) and buried in Kiryas Joel. In 5696 (1935–36) he married Beila, daughter of his uncle Shmuel Zeitlin, a son-in-law of Yaakov Shmuel Schlesinger, so she was his first cousin (Olami, pp. 371–373 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=384 scan from p. 371]). Olami’s birth year for him, 5673 (1912–13), falls before his parents’ 1914 wedding and is set aside",
 "Born 8 Apr 1915 (Geni; the same date is on a Dachau file for Jenő Weinberger, Arolsen Archives https://collections.arolsen-archives.org/en/search/person/10360607)",
 "Called Jenő in camp papers and Eugen in U.S. records (Geni)",
-"His gravestone names his father, his grandfather and Rabbi Hillel of Kolomea, and says he descended from the Maharal of Prague"
+"His gravestone names his father, his grandfather and Rabbi Hillel of Kolomea, and says he descended from the Maharal of Prague",
+"Reached Dachau from Auschwitz on 11 July 1944 and became prisoner 79779; his card was stamped “from Allach”, a Dachau subcamp, on 21 February 1945 (Arolsen Archives, https://collections.arolsen-archives.org/en/document/9898739 and https://collections.arolsen-archives.org/en/document/10360607)"
 ],
 "stories": [],
-"recs": [],
+"recs": [
+{
+"img": "yech-list",
+"title": "Dachau arrival list, 11 July 1944",
+"src": "Arolsen Archives",
+"sum": "His line, as Jenő Weinberger, among prisoners from Auschwitz. Other names left out.",
+"url": "https://collections.arolsen-archives.org/en/document/9898739"
+},
+{
+"img": "yech-form",
+"title": "Dachau registration form, signed by him",
+"src": "Arolsen Archives",
+"sum": "Names his parents, his wife Bella Zeitlin and three children; occupation teacher.",
+"url": "https://collections.arolsen-archives.org/en/document/10360607"
+},
+{
+"img": "yech-allach",
+"title": "Dachau card, from Allach",
+"src": "Arolsen Archives",
+"sum": "Stamped 21 February 1945.",
+"url": "https://collections.arolsen-archives.org/en/document/10360607"
+}
+],
 "bio": [
 "Rabbi Yechiel Weinberger was a son of Rabbi Hillel and Leah, and one of the three sons who survived the war. He is likely the Rabbi Yechiel Weinberger who came back to Dunajská Streda after liberation, served as rabbi for southern Slovakia and then emigrated to the United States. The family remembers that he went to Uruguay.",
 "In 1980 he recorded the names of his murdered family in a memorial book printed in New York, and submitted Pages of Testimony to Yad Vashem for his brothers Moshe Zev and Yaakov Shmuel. His first wife, his cousin Beila Zeitlin, was murdered with their three children in June 1944."
