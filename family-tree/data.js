@@ -116,7 +116,7 @@ window.PEOPLE=[
 ],
 "name": "Breindel (Gertrude) Bruckner",
 "alt": [],
-"recs": [
+"recs": [{"img": "sara-manifest-2", "title": "Passenger list of the Hikawa Maru, 1940, with Sara and Gertrude (second half)", "src": "National Archives, by way of Ancestry"}, {"img": "sara-manifest-1", "title": "Passenger list of the Hikawa Maru, 1940, with Sara and Gertrude (first half)", "src": "National Archives, by way of Ancestry"}, {"img": "leopold-petition-1939", "title": "Leopold Bruckner’s petition to the Vienna Jewish Community, 18 June 1939", "src": "Bruckner family emigration file, IKG Vienna"}, 
 {
 "img": "ship-hikawa",
 "title": "The NYK liner Hikawa Maru, on which Sarah and Gertrud sailed from Yokohama to Seattle in 1940 (photo 1930)",
@@ -480,7 +480,7 @@ window.PEOPLE=[
 ],
 "name": "Leopold Bruckner",
 "alt": [],
-"recs": [
+"recs": [{"img": "leopold-manifest-2", "title": "Passenger list of the Europa, Southampton, 22 July 1939, with Leopold on line 18 (second half)", "src": "National Archives, by way of Ancestry"}, {"img": "leopold-manifest-1", "title": "Passenger list of the Europa, Southampton, 22 July 1939, with Leopold on line 18 (first half)", "src": "National Archives, by way of Ancestry"}, {"img": "leopold-petition-1939", "title": "Leopold Bruckner’s petition to the Vienna Jewish Community, 18 June 1939", "src": "Bruckner family emigration file, IKG Vienna"}, 
 {
 "img": "leo-decl",
 "title": "Declaration of intention No. 140208, Bronx, 4 Mar 1940, with his certificate of arrival (SS Europa, New York, 27 Jul 1939)",
@@ -746,7 +746,7 @@ window.PEOPLE=[
 "alt": [
 "Sarah Brückner, née Hacker"
 ],
-"recs": [
+"recs": [{"img": "sara-manifest-2", "title": "Passenger list of the Hikawa Maru, 1940, with Sara and Gertrude (second half)", "src": "National Archives, by way of Ancestry"}, {"img": "sara-manifest-1", "title": "Passenger list of the Hikawa Maru, 1940, with Sara and Gertrude (first half)", "src": "National Archives, by way of Ancestry"}, {"img": "leopold-petition-1939", "title": "Leopold Bruckner’s petition to the Vienna Jewish Community, 18 June 1939", "src": "Bruckner family emigration file, IKG Vienna"}, 
 {
 "img": "ship-hikawa",
 "title": "The NYK liner Hikawa Maru, on which Sarah and Gertrud sailed from Yokohama to Seattle in 1940 (photo 1930)",
@@ -1396,7 +1396,7 @@ window.PEOPLE=[
 "alt": [
 "שמואל לוי שמי וינברגר"
 ],
-"recs": [
+"recs": [{"img": "marriage-1879", "title": "Marriage of Shmuel Levi Weinberger and Hadassah Lichtenstein, Kolomea register, 20 August 1879", "src": "From the family’s Geni tree"}, 
 {
 "img": "chart-lichtenstein",
 "title": "Hebrew family chart: descendants of Rabbi Hillel Lichtenstein of Kolomea (undated; translated)",
@@ -3219,7 +3219,7 @@ window.PEOPLE=[
 "alt": [
 "הרב משה ויינברגר"
 ],
-"recs": [],
+"recs": [{"img": "line-1843", "title": "The family line as printed in Chazon LaMoed, Pressburg 1843", "src": "Reproduced in Olami, p. 154"}],
 "stories": [],
 "facts": [
 "Pupil of Rabbi Mordechai Benet; head of the rabbinical court of Shosburg (Sasvár, Šaštín); died 12 Shevat 5610 (25 Jan 1850). Children known to the family: a son who died in childhood, Rabbi Yehoshua Aharon Tzvi (the Mahariatz), Rabbi Pinchas, and by tradition a daughter who died young (Olami, pp. 151–152 [https://digitalcollections.nypl.org/items/971e4e80-3253-0133-ea90-58d385a7b928?canvasIndex=164 scan from p. 151])",
@@ -3367,7 +3367,7 @@ window.PEOPLE=[
 "Profile picture: cropped from the Philadelphia newspaper photo of 27 Nov 1940; the caption names “Alexander, 15” and “David, 11”, and he is the older of the two boys"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "alex-machzor", "title": "Inscription in Alex Bruckner’s bar mitzvah machzor, 4 March 1939", "src": "Family photograph"}, 
 {"img": "samaria-lines", "title": "Alex, 14, and David, 11, on the list of the Samaria, Liverpool, 7 November 1940. Their last address was 47 Langbourne Mansions, London.", "src": "The National Archives, BT27, digitised by Findmypast"}, {
 "img": "ship-samaria",
 "title": "The Cunard liner Samaria, on which Alex and David sailed from Liverpool to New York, 7–19 Nov 1940 (photo 1926)",
@@ -3985,7 +3985,7 @@ window.PEOPLE=[
 "Picture from a memorial book: Khust: the central synagogue. https://www.zikaron.tourolib.org/khust2007 (page 27)"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "moses-petition", "title": "Part of Moses Farkas’s petition for naturalization, 30 August 1954", "src": "National Archives, by way of Ancestry"}],
 "bio": [
 "Rav Moshe (Moses) Farkas was born in about 1908, the son of Lazar Farkas and Esther, née Rosenberg, of Khust in Subcarpathia. He married Ethel (Esther) in about the spring of 1931, and their son David was born in January 1932. In the hard Depression years he tried a business and a small restaurant, then traded second-hand rubber that a Budapest factory turned into shoe soles.",
 "In 1938 the family fled antisemitism to his parents in Khust, and during the Czech–Hungarian crisis that autumn Moses was called up into the army. In 1943 he got a 24-hour summons to forced labor at the front. In Budapest a doctor at St. John’s Hospital operated on his appendix to keep him out, but he was called up again and deported to Auschwitz. He knew German, and a cousin, Rifka (Mrs. Ros), got him work in the laundry, where he could stay clean. When the camp was evacuated he was forced on the death march, walking for days without food until he collapsed. The Allies found him among the “living dead”, and he spent about nine months recovering near Bergen-Belsen.",
@@ -4406,7 +4406,7 @@ window.PEOPLE=[
 "Photograph: speaking at a lectern marked “Kollel Shomrei HaChomos”, captioned in Yiddish “Rabbi Pinchas Weinberger, shlita, director”. A clipping supplied by the family; the original publication is not known"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "rec-pin-list", "title": "Pinchas’s line on the Mauthausen arrival list, 1944", "src": "Arolsen Archives"}, {"img": "rec-pin-card", "title": "Mauthausen prisoner card of Pinchas (Pal) Weinberger, Gusen, 19 June 1944", "src": "Arolsen Archives"}, 
 {
 "img": "yv-1998",
 "title": "Page of Testimony for his father, signed by him in 1998",
@@ -5009,7 +5009,7 @@ window.PEOPLE=[
 "Birth date from the JewishGen index of the Khust civil registers"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "census1950-irving-joe", "title": "1950 census: Irving Wolf and Joseph Farkas", "src": "National Archives, by way of Ancestry"}, {"img": "joe-khust-list", "title": "List of Jews back in Khust from the camps, 1945, with Joe as number 50", "src": "By way of Ancestry"}, 
 {
 "img": "yv-chana-farkas",
 "title": "Page of Testimony for Chana Farkas, wife of Joseph, filed in 1980 by Berta’s surviving daughter, “niece (mother’s brother’s wife)”",
@@ -5186,7 +5186,7 @@ window.PEOPLE=[
 "Born 1904, by Ethel’s interview index, which confirms her as Ethel’s sister"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "yv-sura-chaimovits", "title": "Page of Testimony for Szerene Chaimovits, by her son, 1956", "src": "Yad Vashem, Hall of Names"}, 
 {
 "img": "ethel-vha",
 "title": "Ethel Farkas’s USC Shoah Foundation testimony, Miami Beach, 13 Mar 1995 (with full transcript)",
@@ -5489,7 +5489,7 @@ window.PEOPLE=[
 "A distiller, about 32, he landed in New York on 14 September 1939 on the Statendam with his wife Matel, 25. The list names his father Moses (Moritz) Bruckner of Negerlegasse, Vienna"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "adalbert-manifest-2", "title": "Passenger list of the Statendam, September 1939, with Adalbert and Matel (second half)", "src": "National Archives, by way of Ancestry"}, {"img": "adalbert-manifest-1", "title": "Passenger list of the Statendam, September 1939, with Adalbert and Matel (first half)", "src": "National Archives, by way of Ancestry"}, 
 {
 "img": "bb-18",
 "title": "Statement of Leopold’s brother Adalbert (earlier read as Oswald), taken down by an official: Leopold held in Dachau/Buchenwald, Feb 1939",
@@ -5587,7 +5587,7 @@ window.PEOPLE=[
 "Wife of Adalbert: Matel, 25, landed with him in New York on 14 September 1939 on the Statendam. The community book names her Mattil Erdman and makes Adalbert Howard’s father. So the Martha the family remembers is this sister-in-law"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "adalbert-manifest-2", "title": "Passenger list of the Statendam, September 1939, with Adalbert and Matel (second half)", "src": "National Archives, by way of Ancestry"}, {"img": "adalbert-manifest-1", "title": "Passenger list of the Statendam, September 1939, with Adalbert and Matel (first half)", "src": "National Archives, by way of Ancestry"}],
 "sibling": true,
 "spouse": [
 "oswald-bruckner"
@@ -7012,7 +7012,7 @@ window.PEOPLE=[
 "A first cousin of Sara Hacker Bruckner (her father Shlomo and Max were brothers)"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "yv-rosa-dukes-4", "title": "Page of Testimony for Rivka Dukes, née Hacker, by her son, 1999", "src": "Yad Vashem, Hall of Names"}, {"img": "yv-rosa-dukes-3", "title": "Page of Testimony for Rosa Dukes, by Shimshon Hacker, 1957", "src": "Yad Vashem, Hall of Names"}, {"img": "yv-rosa-dukes-2", "title": "Page of Testimony for Rosa Dukes, née Hacker (another copy)", "src": "Yad Vashem, Hall of Names"}, 
 {
 "img": "yv-rosa-dukes",
 "title": "One of five Pages of Testimony for Rosa Dukes, née Hacker, naming her parents Max and Laura",
@@ -7989,7 +7989,7 @@ window.PEOPLE=[
 "Buried at Waldheim Cemetery, Forest Park, Illinois (Find a Grave), the same cemetery as their daughter Barbara and son-in-law David Farkas"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "census1920-ominsky", "title": "1920 census, Chicago: the Ominsky family", "src": "National Archives, by way of Ancestry"}, {"img": "census1910-ominsky", "title": "1910 census, Chicago: Lew Omens as Louis Ominsky with his parents", "src": "National Archives, by way of Ancestry"}, 
 {
 "img": "grave-omens",
 "title": "Headstone of Lew and Esther Omens",
@@ -8084,7 +8084,7 @@ window.PEOPLE=[
 "Picture from a memorial book: Borszczów: a house on the main street. https://www.zikaron.tourolib.org/borshchiv1960 (page 21)"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "census1930-sacks", "title": "1930 census, Chicago: David Sacks and four of his children", "src": "National Archives, by way of Ancestry"}, {"img": "esther-nat-1929", "title": "Ester Sass’s declaration of intention for naturalization, 1929", "src": "National Archives, by way of Ancestry"}, {"img": "esther-nat-1935", "title": "Esther (Ester Sass) Omens’s petition for naturalization, 1935", "src": "National Archives, by way of Ancestry"}, {"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-esther", "title": "Birth register entry of Ester Sass (Esther Omens), 19 July 1902", "src": "AGAD, Warsaw, fond 300"}, 
 {
 "img": "grave-omens",
 "title": "Headstone of Lew and Esther Omens",
@@ -8158,7 +8158,7 @@ window.PEOPLE=[
 "jennie-floss"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "census1920-ominsky", "title": "1920 census, Chicago: the Ominsky family", "src": "National Archives, by way of Ancestry"}, {"img": "census1910-ominsky", "title": "1910 census, Chicago: Lew Omens as Louis Ominsky with his parents", "src": "National Archives, by way of Ancestry"}, 
 {
 "img": "grave-omens",
 "title": "Headstone of Lew and Esther Omens",
@@ -8214,7 +8214,7 @@ window.PEOPLE=[
 "abraham-sacks"
 ],
 "stories": [],
-"recs": [
+"recs": [{"img": "census1930-sacks", "title": "1930 census, Chicago: David Sacks and four of his children", "src": "National Archives, by way of Ancestry"}, {"img": "sacks-death-1939", "title": "From the death certificate of David Sacks (Sass), 1939", "src": "State of Illinois"}, {"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, 
 {
 "img": "grave-omens",
 "title": "Headstone of Lew and Esther Omens",
@@ -13284,7 +13284,7 @@ window.PEOPLE=[
 "Brother of Leopold. He married Lea Katz, granddaughter of Max Hacker, and filed Pages of Testimony for the Hackers in 1957, including one for his father that names his mother née “Shusberg”"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "yv-lea-bruckner-3", "title": "Page of Testimony for Lea Bruckner, by her husband David Bruckner", "src": "Yad Vashem, Hall of Names"}, {"img": "yv-lea-bruckner-1", "title": "Page of Testimony for Lea Bruckner and her son Egon", "src": "Yad Vashem, Hall of Names"}],
 "photos": [],
 "spouse": [
 "lea-katz"
@@ -16339,7 +16339,7 @@ window.PEOPLE=[
 "Buried at Menorah Gardens, Broadview, Illinois"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1950-wolf-2", "title": "1950 census: Rabbi David Wolf’s household, second page", "src": "National Archives, by way of Ancestry"}, {"img": "census1950-wolf-1", "title": "1950 census: Rabbi David Wolf’s household, first page", "src": "National Archives, by way of Ancestry"}, {"img": "census1940-wolf", "title": "1940 census, Chicago: Rabbi David Wolf’s household with his niece Bertha", "src": "National Archives, by way of Ancestry"}],
 "spouse": [
 "eva-wolf"
 ],
@@ -16483,7 +16483,7 @@ window.PEOPLE=[
 "A woolen dealer in 1941; a welder in Chicago by his 1947 petition (no. 327789); later lived in Haifa (family recording, 2024)"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "leo-f-nat-1941", "title": "Leo Farkas’s declaration of intention for naturalization, with photograph, 1941", "src": "National Archives, by way of Ancestry"}, {"img": "leo-f-nat-1947", "title": "Leo Farkas’s petition for naturalization, 1947", "src": "National Archives, by way of Ancestry"}],
 "spouse": [
 "rivka-farkas"
 ],
@@ -16528,7 +16528,7 @@ window.PEOPLE=[
 "Came to New York with Leo and their son on 8 February 1941"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "rivka-f-nat-1941", "title": "Rivka (Regina) Farkas’s declaration of intention for naturalization, with photograph, 1941", "src": "National Archives, by way of Ancestry"}],
 "spouse": [
 "leo-farkas"
 ],
@@ -16623,7 +16623,7 @@ window.PEOPLE=[
 "His ship, the Désirade (Le Havre 8 June 1946 to New York 23 June 1946), on the French merchant seamen memorial site: https://memorial-national-des-marins.fr/f/3632-desirade"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1950-irving-joe", "title": "1950 census: Irving Wolf and Joseph Farkas", "src": "National Archives, by way of Ancestry"}, {"img": "irving-manifest-1946", "title": "Irving’s line on the passenger list of the Desirade, June 1946", "src": "National Archives, by way of Ancestry"}, {"img": "irving-linz-list", "title": "Survivors’ list from Linz, 1945, with Irving as number 519", "src": "By way of Ancestry"}],
 "spouse": [
 "sara-wolf"
 ],
@@ -16904,7 +16904,7 @@ window.PEOPLE=[
 "Married Abraham Ominsky on 30 April 1898 in Chicago"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1900-abrahams", "title": "1900 census, Chicago: Joseph and Rachel Abrahams", "src": "National Archives"}, {"img": "census1881-abrahams-2", "title": "1881 census, London: Esther Abrahams, age 5 (top line)", "src": "The National Archives"}, {"img": "census1920-ominsky", "title": "1920 census, Chicago: the Ominsky family", "src": "National Archives, by way of Ancestry"}, {"img": "census1910-ominsky", "title": "1910 census, Chicago: Lew Omens as Louis Ominsky with his parents", "src": "National Archives, by way of Ancestry"}],
 "spouse": [
 "abraham-omens"
 ]
@@ -16938,7 +16938,7 @@ window.PEOPLE=[
 "Very likely the Joseph Abrams who lived in Spitalfields, London, in 1881 with his wife Rachel, and died on 12 December 1918. No record names both that couple and Esther, so this is very likely, not proven"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1900-abrahams", "title": "1900 census, Chicago: Joseph and Rachel Abrahams", "src": "National Archives"}, {"img": "census1881-abrahams-2", "title": "1881 census, London: Esther Abrahams, age 5 (top line)", "src": "The National Archives"}, {"img": "census1881-abrahams-1", "title": "1881 census, London: Joseph and Rachel Abrahams (bottom of page)", "src": "The National Archives"}],
 "spouse": [
 "rachel-abrams"
 ]
@@ -17246,7 +17246,7 @@ window.PEOPLE=[
 "Picture from a memorial book: Borszczów: the Dolina (valley) quarter. https://www.zikaron.tourolib.org/borshchiv1960 (page 20)"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}],
 "spouse": [
 "david-esther-father"
 ],
@@ -17301,7 +17301,7 @@ window.PEOPLE=[
 "Open question: was it Toby? The book gives only the initial T"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1930-sacks", "title": "1930 census, Chicago: David Sacks and four of his children", "src": "National Archives, by way of Ancestry"}, {"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-toby", "title": "Birth register entry of Taube (Toby) Sass, 13 August 1894", "src": "AGAD, Warsaw, fond 300"}],
 "sibling": true,
 "spouse": [
 "chaim-weber"
@@ -17356,7 +17356,7 @@ window.PEOPLE=[
 "Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/1747/index.html"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-kalman", "title": "Birth register entry of Kalman Sass, 20 February 1897", "src": "AGAD, Warsaw, fond 300"}],
 "sibling": true,
 "spouse": [
 "shirley-sacks"
@@ -17411,7 +17411,7 @@ window.PEOPLE=[
 "Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1930-sacks", "title": "1930 census, Chicago: David Sacks and four of his children", "src": "National Archives, by way of Ancestry"}, {"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-simon", "title": "Birth register entry of Szymon (Simon) Sass, 2 December 1898", "src": "AGAD, Warsaw, fond 300"}],
 "sibling": true,
 "photos": [
 {
@@ -17463,7 +17463,7 @@ window.PEOPLE=[
 "Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2517/index.html"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-morris", "title": "Birth register entry of Mojzesz (Morris) Sass, 7 October 1900", "src": "AGAD, Warsaw, fond 300"}],
 "sibling": true,
 "photos": [
 {
@@ -17514,7 +17514,7 @@ window.PEOPLE=[
 "Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/2541/index.html"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1930-sacks", "title": "1930 census, Chicago: David Sacks and four of his children", "src": "National Archives, by way of Ancestry"}, {"img": "sass-manifest-1920", "title": "The Sass family on the passenger list of the Finland, November 1920", "src": "National Archives, by way of Ancestry"}, {"img": "birth-sophie", "title": "Birth register entry of Sprincie (Sophie) Sass, 10 June 1904", "src": "AGAD, Warsaw, fond 300"}],
 "sibling": true,
 "spouse": [
 "epstein-sophie"
@@ -17699,7 +17699,7 @@ window.PEOPLE=[
 "Married David (Desiderius) Bruckner, Leopold’s brother (not Leopold’s son David)"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "yv-lea-bruckner-3", "title": "Page of Testimony for Lea Bruckner, by her husband David Bruckner", "src": "Yad Vashem, Hall of Names"}, {"img": "yv-lea-bruckner-2", "title": "Page of Testimony for Lea Bruckner and her son Egon, by Rivka Bruck, 1999", "src": "Yad Vashem, Hall of Names"}, {"img": "yv-lea-bruckner-1", "title": "Page of Testimony for Lea Bruckner and her son Egon", "src": "Yad Vashem, Hall of Names"}],
 "sibling": true,
 "spouse": [
 "david-bruckner-moses"
@@ -18133,7 +18133,7 @@ window.PEOPLE=[
 "Source: birth register scans (AGAD) http://agadd2.home.net.pl/metrykalia/300_new/album/27/index.html"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "birth-milton", "title": "Birth register entry of Mordko Nussen (very likely Milton) Sass, 21 January 1890", "src": "AGAD, Warsaw, fond 300"}],
 "photos": [
 {
 "img": "g/doc-sass-milton",
@@ -18615,7 +18615,7 @@ window.PEOPLE=[
 "Wife of Joseph Abrams in Spitalfields, London, in 1881; very likely the mother of Esther Ominsky, née Abrams, but no record names both"
 ],
 "stories": [],
-"recs": [],
+"recs": [{"img": "census1900-abrahams", "title": "1900 census, Chicago: Joseph and Rachel Abrahams", "src": "National Archives"}, {"img": "census1881-abrahams-2", "title": "1881 census, London: Esther Abrahams, age 5 (top line)", "src": "The National Archives"}, {"img": "census1881-abrahams-1", "title": "1881 census, London: Joseph and Rachel Abrahams (bottom of page)", "src": "The National Archives"}],
 "photos": [],
 "placeholder": false,
 "spouse": [
@@ -18666,7 +18666,7 @@ window.PEOPLE=[
 "placeholder": false,
 "spouse": [],
 "stories": [],
-"recs": [],
+"recs": [{"img": "birth-boruch", "title": "Birth register entry of Boruch Leib Sass, 10 July 1891", "src": "AGAD, Warsaw, fond 300"}],
 "photos": [
 {
 "img": "g/doc-sass-boruch",
